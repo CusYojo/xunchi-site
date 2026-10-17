@@ -1,0 +1,187 @@
+{
+  "lang": "es",
+  "label": "Español",
+  "nav": {
+    "home": "Inicio",
+    "products": "Productos",
+    "factory": "Fabricación",
+    "guide": "Guía de compra",
+    "contact": "Contacto",
+    "languages": "Idiomas",
+    "menu": "Menú",
+    "closeMenu": "Cerrar menú"
+  },
+  "contact": {
+    "heading": "Hablemos de su proyecto textil",
+    "intro": "Envíe su consulta en inglés o chino a nuestro equipo comercial. Indique el producto, la cantidad y el país de entrega para que podamos preparar un presupuesto adecuado.",
+    "office": "Oficina",
+    "factory": "Fábrica",
+    "email": "Correo electrónico",
+    "phone": "Teléfono"
+  },
+  "common": {
+    "brandLine": "Confianza • Profesionalidad • Calidad superior",
+    "learnMore": "Más información",
+    "catalogLink": "Catálogo completo de imágenes en inglés",
+    "quote": "Solicitar presupuesto",
+    "since": "Desde 2010",
+    "faq": "Preguntas frecuentes"
+  },
+  "pages": {
+    "home": {
+      "title": "Fabricante de mantas en China | Marca privada | Xunchi Textiles",
+      "description": "Conozca las mantas y los textiles para el hogar de Shaoxing Xunchi Textiles, en China. Consulte opciones de personalización y solicite un presupuesto para su proyecto.",
+      "heading": "Fabricante de mantas para su marca",
+      "intro": "Shaoxing Xunchi Textiles Co., Ltd. se fundó en 2010 y está situada en Shaoxing, provincia de Zhejiang, China. Ofrecemos mantas y textiles para el hogar a compradores profesionales. Si busca ampliar una gama existente o desarrollar una colección con su propia marca, comparta sus requisitos para estudiar las opciones que encajan con su proyecto.",
+      "sections": [
+        {
+          "heading": "Elegir la textura y el uso",
+          "paragraphs": [
+            "Una manta debe responder a su uso previsto, al posicionamiento de la marca y a su presentación en tienda o por internet. Entre nuestras familias de productos encontrará mantas de franela, sherpa, tejido polar y doble capa, además de mantas de pícnic. Las fotografías ayudan a seleccionar colores y estampados. Para cada artículo también hay que confirmar la composición, el gramaje, las dimensiones y las indicaciones de cuidado."
+          ]
+        },
+        {
+          "heading": "Desarrollar una colección de marca propia",
+          "paragraphs": [
+            "Consulte con nuestro equipo las medidas, los colores, los diseños, las etiquetas y el embalaje que necesita. Indique el público al que se dirige, el canal de venta y el país de destino. Las posibilidades de personalización se estudian según el producto y el pedido. La cantidad mínima, el coste de las muestras, el plazo de fabricación y las condiciones de envío se concretan en el presupuesto correspondiente."
+          ]
+        },
+        {
+          "heading": "Un fabricante ubicado en China",
+          "paragraphs": [
+            "Nuestra empresa y nuestro centro de fabricación están en Shaoxing. La información sobre los talleres le permite preparar preguntas acerca de la producción de su colección. Si va a comercializar los productos en España o en otro país europeo, indique desde el principio los requisitos y los documentos necesarios. Nuestro equipo comercial se comunica en inglés o chino; estas páginas en español le ayudan a conocer la oferta antes de enviar su consulta."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "¿Dónde puedo ver más diseños?",
+          "a": "El catálogo completo de imágenes está disponible en inglés. Seleccione algunos ejemplos y adjúntelos a su consulta. También puede describir la textura, el estampado o el uso que necesita si busca una opción específica."
+        }
+      ]
+    },
+    "products": {
+      "title": "Mantas de franela, sherpa y tejido polar | Xunchi Textiles",
+      "description": "Compare seis familias de mantas y productos de pícnic. Confirme la composición, el gramaje, las medidas y los acabados del artículo seleccionado al solicitar presupuesto.",
+      "heading": "Encuentre la familia de productos adecuada",
+      "intro": "Las familias describen texturas y construcciones habituales. En este catálogo, los términos franela y polar pueden referirse a mantas de tejidos sintéticos; el nombre no determina que estén hechas de algodón o lana. Solicite la composición y los porcentajes de fibras del artículo concreto antes de decidir su compra.",
+      "families": [
+        {
+          "key": "flannel",
+          "name": "Mantas de franela",
+          "description": "Esta familia destaca por una superficie suave, perchada y a menudo aterciopelada. Compare el tacto, el resultado del estampado y el cuidado mediante una muestra. El término franela no confirma una composición de algodón."
+        },
+        {
+          "key": "sherpa",
+          "name": "Mantas sherpa",
+          "description": "La superficie rizada y voluminosa recuerda al borreguito. Valore el volumen, el reverso y el acabado de los bordes. Sherpa describe una apariencia y un tacto, sin confirmar un contenido de lana."
+        },
+        {
+          "key": "polar-fleece",
+          "name": "Mantas de tejido polar",
+          "description": "Su superficie perchada uniforme y las distintas opciones de gramaje permiten estudiar varios usos. Defina el tacto, la calidez deseada, los requisitos de formación de bolitas y las condiciones de cuidado."
+        },
+        {
+          "key": "coral-fleece",
+          "name": "Mantas de tejido coral",
+          "description": "Esta familia presenta una superficie fina, densa y esponjosa. La altura del pelo, el gramaje y el color influyen en el resultado; una muestra ayuda a valorar detalles difíciles de apreciar en fotografías."
+        },
+        {
+          "key": "double-ply",
+          "name": "Mantas de doble capa",
+          "description": "La unión de dos capas permite combinar distintas caras. Especifique la combinación deseada, el peso total y la terminación de los bordes, y confirme los materiales y la construcción propuestos."
+        },
+        {
+          "key": "picnic",
+          "name": "Mantas de pícnic",
+          "description": "Para el uso exterior conviene estudiar el tamaño, el material del reverso, el plegado y el transporte. Cualquier característica técnica, como la resistencia a la humedad, debe confirmarse para la versión solicitada."
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Pasar de las imágenes a las especificaciones",
+          "paragraphs": [
+            "El catálogo completo en inglés muestra más diseños. Utilice los ejemplos para explicar lo que busca y añada la composición deseada, el gramaje en g/m², las dimensiones finales y el embalaje. Las fotografías ofrecen una referencia visual; una muestra permite evaluar mejor el tacto, los colores y las costuras antes de aprobar un pedido."
+          ]
+        },
+        {
+          "heading": "Comparar opciones con los mismos criterios",
+          "paragraphs": [
+            "Indique la cantidad prevista, el país de entrega y los requisitos de sus clientes. Las etiquetas, las instrucciones de cuidado y los documentos de ensayo deben acordarse para el producto correspondiente. Confirme en el presupuesto la disponibilidad del diseño, las medidas y el acondicionamiento elegido. Así podrá comparar propuestas sobre una base común y definir qué aspectos requieren una comprobación adicional."
+          ]
+        }
+      ]
+    },
+    "factory": {
+      "title": "Fabricación textil en Shaoxing, China | Xunchi Textiles",
+      "description": "Conozca el centro de Xunchi en Shaoxing: talleres de tejido, teñido y confección, preparación del producto e información para organizar su consulta de fabricación.",
+      "heading": "Nuestra fabricación en Shaoxing",
+      "intro": "Shaoxing Xunchi Textiles Co., Ltd. está ubicada desde 2010 en Shaoxing, provincia de Zhejiang, China. La presentación de nuestra empresa describe talleres propios de tejido, teñido y confección. Esta información ofrece un punto de partida para hablar de las etapas que necesita su proyecto de mantas o textiles para el hogar.",
+      "sections": [
+        {
+          "heading": "Del tejido al producto terminado",
+          "paragraphs": [
+            "La textura, el color y la construcción influyen en la preparación de cada producto. Durante la confección deben definirse aspectos como el corte, las costuras, los ribetes y las etiquetas. Comparta las características que espera del artículo terminado junto con sus referencias visuales. Las etapas previstas para su pedido se concretan durante la coordinación técnica; las fotografías generales de los talleres ayudan a conocer el contexto de fabricación."
+          ]
+        },
+        {
+          "heading": "Muestras, acabados y embalaje",
+          "paragraphs": [
+            "Las imágenes de nuestra fábrica muestran, entre otras tareas, el embalaje de textiles. Para su pedido hay que acordar el plegado, el envase individual, el marcado y las cajas exteriores. Revisar una muestra permite evaluar el tacto y los acabados y proponer ajustes antes de la aprobación. Indique también los controles y los documentos que necesita, para estudiar su alcance en relación con el artículo y el mercado de destino."
+          ]
+        },
+        {
+          "heading": "Ubicación y planificación del envío",
+          "paragraphs": [
+            "La fábrica está en No. 8 Sanjiang East Road, Paojiang, Shaoxing, Zhejiang, China. Nuestra oficina se encuentra en Room 704, Huaxin Building, Paojiang, Shaoxing. La región está cerca de los puertos de Ningbo y Shanghái. El puerto utilizado, las condiciones de entrega y el coste del transporte se acuerdan para cada pedido. Comunique el destino y las necesidades logísticas para preparar esta parte del proyecto."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "¿Qué información debo enviar para consultar una fabricación?",
+          "a": "Indique el tipo de producto, la composición deseada, las medidas, el gramaje y la cantidad. Añada sus requisitos de diseño, etiquetado y embalaje, además del país de destino. El equipo comercial puede continuar la conversación en inglés o chino."
+        }
+      ]
+    },
+    "guide": {
+      "title": "Compra de mantas: cómo preparar su solicitud de presupuesto | Xunchi",
+      "description": "Prepare los datos de su proyecto textil: composición, gramaje, tamaño, cantidades, diseños, muestras, embalaje y requisitos del mercado de destino.",
+      "heading": "Prepare una solicitud de presupuesto clara",
+      "intro": "Una consulta bien definida facilita la selección de productos y la comparación de ofertas. Una fotografía transmite una idea, pero las características técnicas deben precisarse. Utilice esta guía para reunir los datos de su proyecto de mantas o textiles para el hogar y envíelos en inglés o chino a nuestro equipo comercial.",
+      "sections": [
+        {
+          "heading": "Definir el producto y su uso",
+          "paragraphs": [
+            "Empiece por el uso previsto y el tacto que busca. Los nombres franela, polar o sherpa no sustituyen la especificación de las fibras. El gramaje en g/m² sirve para comparar propuestas junto con la construcción y los acabados. Si todavía no tiene decidido algún valor, indique un intervalo o solicite varias opciones para estudiarlas."
+          ],
+          "bullets": [
+            "Familia de producto, composición deseada y gramaje en g/m²",
+            "Dimensiones finales, cantidades y posibles variantes de tamaño",
+            "Colores, estampados y archivos de impresión con derechos de uso",
+            "Etiquetas, instrucciones de cuidado, envase individual y cajas exteriores",
+            "País de destino, condiciones de entrega y documentos necesarios"
+          ]
+        },
+        {
+          "heading": "Organizar la aprobación de la muestra",
+          "paragraphs": [
+            "Acuerde qué tipo de muestra necesita para tomar una decisión. Revise la superficie, las dimensiones, el color, las costuras y el embalaje de la versión convenida. Deje constancia escrita de las modificaciones y de la aprobación final. Pregunte por el coste y el plazo de preparación de la muestra y concrete qué especificación servirá de referencia para el pedido posterior."
+          ]
+        },
+        {
+          "heading": "Aclarar requisitos y condiciones comerciales",
+          "paragraphs": [
+            "Las exigencias de etiquetado, seguridad y documentación dependen del producto, de su uso y del país donde se comercializará. Indique los justificantes requeridos y compruebe su alcance para el artículo seleccionado. La cantidad mínima, el precio, el plazo de producción y las condiciones de transporte se confirman mediante presupuesto. Revise también qué servicios y elementos de embalaje están incluidos para comparar ofertas equivalentes."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "¿Puedo empezar enviando solo una fotografía?",
+          "a": "Sí. Si es posible, añada las medidas deseadas, la cantidad y el país de entrega. Nuestro equipo podrá indicarle qué datos faltan para seleccionar una versión adecuada y preparar el presupuesto."
+        }
+      ]
+    }
+  }
+}

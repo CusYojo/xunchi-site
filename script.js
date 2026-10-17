@@ -545,7 +545,7 @@
     const setMenu = open => {
       header.classList.toggle('is-open', open);
       toggle.setAttribute('aria-expanded', String(open));
-      toggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+      toggle.setAttribute('aria-label', open ? (toggle.dataset.closeLabel || 'Close menu') : (toggle.dataset.openLabel || 'Open menu'));
     };
     setMenu(false);
     toggle.addEventListener('click', () => setMenu(!header.classList.contains('is-open')));
@@ -554,7 +554,7 @@
     document.addEventListener('keydown', event => {
       if (event.key === 'Escape' && header.classList.contains('is-open')) { setMenu(false); toggle.focus(); }
     });
-    window.matchMedia?.('(min-width: 901px)').addEventListener?.('change', event => { if (event.matches) setMenu(false); });
+    window.matchMedia?.('(min-width: 1101px)').addEventListener?.('change', event => { if (event.matches) setMenu(false); });
   }
 
   // footer year

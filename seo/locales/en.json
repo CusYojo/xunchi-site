@@ -1,0 +1,55 @@
+{
+  "lang": "en",
+  "label": "English",
+  "nav": {"home":"Home","products":"Catalog","factory":"Factory","guide":"Buyer guide","contact":"Contact","languages":"Languages","menu":"Open menu","closeMenu":"Close menu"},
+  "contact": {"heading":"Contact Xunchi Textiles","intro":"Send your product requirements to our sales team for a quotation. Business communication is available in English and Chinese. Please include your destination country, specifications and estimated quantity.","office":"Office address","factory":"Factory address","email":"Email","phone":"Telephone"},
+  "common": {"brandLine":"Trusted • Professional • Superior Quality","learnMore":"Learn more","catalogLink":"Complete image catalog (English)","quote":"Request a quotation","since":"Since 2010","faq":"Buyer questions"},
+  "pages": {
+    "home": {
+      "title":"China Blanket Manufacturer & Private Label Supplier | Xunchi Textiles",
+      "description":"Xunchi Textiles, a blanket manufacturer in Shaoxing, China since 2010. Explore flannel, sherpa and fleece blankets, custom manufacturing and private label supply.",
+      "heading":"Blanket manufacturing in Shaoxing, China",
+      "intro":"Shaoxing Xunchi Textiles Co., Ltd manufactures blankets and home textiles in Zhejiang, China. Established in 2010, we support wholesale sourcing, custom product development, labeling and packaging.",
+      "sections":[]
+    },
+    "products": {
+      "title":"Blanket Catalog: Flannel, Sherpa, Fleece & Picnic Mats | Xunchi Textiles",
+      "description":"Compare flannel, sherpa, polar fleece, coral fleece, double-ply blankets and picnic mats. Browse Xunchi's catalog and request specifications and custom options.",
+      "heading":"Blankets and home textiles for your collection",
+      "intro":"Choose a product family, then confirm the construction, fiber composition, dimensions and weight with our team. Gallery photographs show design references; availability and specifications are confirmed with each quotation.",
+      "sections":[],
+      "families":[
+        {"key":"flannel","name":"Flannel blankets","description":"A smooth, brushed surface for soft throws and printed designs. Share your preferred hand feel, print, fiber composition and weight in g/m² so we can propose a suitable sample."},
+        {"key":"sherpa","name":"Sherpa blankets","description":"A curled, fleece-like texture used for a cozy finish. Specify whether you need a single fabric or a two-layer construction, and confirm the backing, thickness and care instructions."},
+        {"key":"polar-fleece","name":"Polar fleece blankets","description":"A fleece category for throws and everyday blanket programs. Discuss the required weight, surface finish, edge treatment and washing requirements rather than comparing photographs alone."},
+        {"key":"coral-fleece","name":"Coral fleece blankets","description":"A plush surface with a distinct pile texture. Request a physical sample to compare the feel, pile appearance, shedding behavior and finished dimensions for your intended use."},
+        {"key":"double-ply","name":"Double-ply blankets","description":"Two layers allow different faces or textures in one blanket. Confirm each layer's fabric and weight, the joining method, edge finish and total packed dimensions."},
+        {"key":"picnic","name":"Picnic mats","description":"Outdoor textile formats for picnic collections. Specify the top fabric, backing, dimensions, folding method and carry packaging. Any water-resistance requirement needs separate confirmation and testing."}
+      ]
+    },
+    "factory": {
+      "title":"Blanket Factory in Shaoxing, China | Xunchi Textiles",
+      "description":"Explore Xunchi Textiles' Shaoxing factory, weaving, dyeing and ready-made workshops, packing photographs and export location near Ningbo and Shanghai ports.",
+      "heading":"Our factory in Shaoxing",
+      "intro":"Our factory is located at No. 8 Sanjiang East Road, Paojiang, Shaoxing, Zhejiang, China. The company has weaving, dyeing and ready-made workshops and supports custom home textile production.",
+      "sections":[]
+    },
+    "guide": {
+      "title":"Custom Blanket Manufacturing & Private Label Buyer Guide | Xunchi Textiles",
+      "description":"Prepare a custom blanket inquiry: material, g/m², dimensions, quantity, design, labels, packaging and destination. Learn what to confirm before sample approval.",
+      "heading":"Plan your custom blanket order",
+      "intro":"A clear specification makes supplier comparisons and sampling more useful. Xunchi Textiles supports custom blanket and private label projects from Shaoxing, China. Use this guide to prepare your inquiry and agree the details before ordering.",
+      "sections":[
+        {"heading":"1. Start with the product and its use","paragraphs":["Tell us whether the blanket is intended for a home textile collection, retail promotion, travel or outdoor use. Select a family such as flannel, sherpa, polar fleece, coral fleece or double-ply. These names describe product categories; they do not by themselves establish fiber composition or performance."],"bullets":["Fabric and fiber composition; weight in g/m² for each layer","Finished length and width, tolerances and edge finish","Estimated order quantity, colors and size breakdown","Reference photographs, artwork and print placement"]},
+        {"heading":"2. Define labels and packaging","paragraphs":["Share your brand artwork, care-label requirements and preferred individual packaging. Include barcode placement and carton requirements where relevant. Confirm who supplies the final translations and legally required label information for the destination market.","We will review the requested construction and presentation with you. Minimum order quantity, tooling or development charges, sample costs and production timing depend on the actual project and must be confirmed in the quotation."]},
+        {"heading":"3. Approve a representative sample","paragraphs":["Compare the physical sample with your specification, including color, texture, weight, measurements, seams or binding, print and packaging. Agree the acceptance criteria and the approved reference before bulk production.","For compliance reviews, request current supporting documents that apply to the specific fabric, product and destination. A logo or a photograph is not a substitute for verifying document scope and validity. Discuss any additional testing before the order is finalized."]},
+        {"heading":"4. Confirm the commercial and shipping details","paragraphs":["Provide the destination country and delivery location, requested trade terms and target delivery date. Our Shaoxing location is near Ningbo and Shanghai ports; the shipping route and freight arrangement need to be agreed for each order.","Before confirming an order, check the written product specification, approved sample, quantity, price, payment terms, packing, inspection arrangements and delivery schedule together. Email the specification to Leila Wang or Alisa Ping using the contact details below."]}
+      ],
+      "faq":[
+        {"q":"What is the minimum order quantity for custom blankets?","a":"Minimum order quantity depends on the material, construction, design and packaging. Send your specifications and estimated quantity to Xunchi for confirmation; there is no single published MOQ for every product."},
+        {"q":"Can Xunchi supply private label blankets?","a":"Yes. We support buyer-specific labels and packaging. Please share your artwork, packaging format and destination-market label requirements so the project can be quoted accurately."},
+        {"q":"How long does sampling or production take?","a":"Sample and production schedules are confirmed for each project after the specifications, materials, quantity and approval requirements are reviewed. Include your target delivery date in the inquiry."}
+      ]
+    }
+  }
+}

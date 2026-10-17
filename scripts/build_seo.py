@@ -1,0 +1,248 @@
+#!/usr/bin/env python3
+"""Build static translations and shared SEO from seo/locales/*.json. No dependencies."""
+import html
+import json
+import re
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+SITE = 'https://xunchitextile.com'
+LANGS = ['en', 'de', 'fr', 'es', 'ja', 'ko']
+ROUTES = {'home': '', 'products': 'products', 'factory': 'factory', 'guide': 'custom-blanket-manufacturing'}
+LABELS = ['English', 'Deutsch', 'Français', 'Español', '日本語', '한국어']
+PHOTOS = {
+    'flannel': '2020/flannel/69b030b50c86df7822c7fb14e2ffafdf.jpg',
+    'sherpa': '2021/sherpa/e786d6c4361c9d808489974c994f1ee2.jpg',
+    'polar-fleece': '2019/polar-fleece/a03cef2da542d745fda517bfb15439f5.jpg',
+    'coral-fleece': '2023/coral-fleece/f3bb2e735a87f786f2f060762937fbae.jpg',
+    'double-ply': '2024/double-ply/22b64fe5d9e3d4a4dd374909f7dbdd16.jpg',
+    'picnic': '2020/picnic/de0ada221d6c8d09cc980d262df0293a.jpg',
+}
+OFFICE = 'Room 704, Huaxin Building, Paojiang'
+FACTORY = 'No. 8 Sanjiang East Road, Paojiang'
+CITY = 'Shaoxing, Zhejiang, China'
+e = lambda value: html.escape(str(value), quote=True)
+
+
+def url(lang, page):
+    return SITE + ('/' if lang == 'en' else f'/{lang}/') + ROUTES[page]
+
+
+def href(lang, page):
+    # File links also work in a plain local static preview; production canonical URLs are clean.
+    return ('/' if lang == 'en' else f'/{lang}/') + (ROUTES[page] + '.html' if ROUTES[page] else '')
+
+
+def alternates(page):
+    versions = [(lang, url(lang, page)) for lang in LANGS] + [('x-default', url('en', page))]
+    return '\n'.join(f'<link rel="alternate" hreflang="{lang}" href="{target}" />' for lang, target in versions)
+
+
+def switcher(data, page):
+    links = []
+    for lang, label in zip(LANGS, LABELS):
+        current = ' aria-current="page"' if lang == data['lang'] else ''
+        links.append(f'<a lang="{lang}" hreflang="{lang}" href="{href(lang, page)}"{current}>{label}</a>')
+    return (f'<details class="language-switcher"><summary aria-label="{e(data["nav"]["languages"])}">'
+            f'{e(data["label"])}</summary><div class="language-options">{"".join(links)}</div></details>')
+
+
+def organization():
+    def address(street):
+        return {'@type': 'PostalAddress', 'streetAddress': street, 'addressLocality': 'Shaoxing',
+                'addressRegion': 'Zhejiang', 'addressCountry': 'CN'}
+    return {'@type': 'Organization', '@id': SITE + '/#organization',
+            'name': 'Shaoxing Xunchi Textiles Co., Ltd', 'alternateName': '绍兴迅驰纺织品有限公司',
+            'url': SITE + '/', 'logo': SITE + '/assets/img/logo.png', 'foundingDate': '2010',
+            'description': 'Blanket and home textile manufacturer in Shaoxing, Zhejiang, China.',
+            'telephone': '+8657588172981', 'email': 'xunwzy@zjxcfzp.com', 'address': address(OFFICE),
+            'location': {'@type': 'Place', 'name': 'Xunchi Textiles factory', 'address': address(FACTORY)},
+            'contactPoint': [{'@type': 'ContactPoint', 'contactType': 'sales', 'email': email,
+                              'telephone': '+8657588172981', 'availableLanguage': ['English', 'Chinese']}
+                             for email in ['xunwzy@zjxcfzp.com', 'xunpwy@zjxcfzp.com']]}
+
+
+def schema(data, page, faqs):
+    content = data['pages'][page]
+    website = {'@type': 'WebSite', '@id': SITE + '/#website', 'url': SITE + '/', 'name': 'Xunchi Textiles',
+               'publisher': {'@id': SITE + '/#organization'}, 'inLanguage': LANGS}
+    webpage = {'@type': 'CollectionPage' if page == 'products' else 'WebPage', '@id': url(data['lang'], page) + '#webpage',
+               'url': url(data['lang'], page), 'name': content['title'], 'description': content['description'],
+               'inLanguage': data['lang'], 'isPartOf': {'@id': SITE + '/#website'},
+               'about': {'@id': SITE + '/#organization'}}
+    graph = [organization(), website, webpage]
+    if page != 'home':
+        graph.append({'@type': 'BreadcrumbList', 'itemListElement': [
+            {'@type': 'ListItem', 'position': 1, 'name': data['nav']['home'], 'item': url(data['lang'], 'home')},
+            {'@type': 'ListItem', 'position': 2, 'name': data['nav'][page], 'item': url(data['lang'], page)}]})
+    if faqs:
+        graph.append({'@type': 'FAQPage', '@id': url(data['lang'], page) + '#faq', 'inLanguage': data['lang'],
+                      'mainEntity': [{'@type': 'Question', 'name': f['q'],
+                                      'acceptedAnswer': {'@type': 'Answer', 'text': f['a']}} for f in faqs]})
+    value = json.dumps({'@context': 'https://schema.org', '@graph': graph}, ensure_ascii=False, indent=2)
+    return '<script type="application/ld+json">\n' + value.replace('<', '\\u003c') + '\n</script>'
+
+
+def families(data):
+    cards = []
+    for family in data['pages']['products']['families']:
+        cards.append(f'<article class="seo-product"><img src="/assets/img/product-thumbs/{PHOTOS[family["key"]]}" '
+                     f'alt="{e(family["name"])} — Xunchi Textiles" width="480" height="320" loading="lazy" decoding="async" />'
+                     f'<div><h3>{e(family["name"])}</h3><p>{e(family["description"])}</p></div></article>')
+    return '<div class="seo-products">' + ''.join(cards) + '</div>'
+
+
+def sections(content):
+    result = []
+    for section in content['sections']:
+        body = ''.join(f'<p>{e(p)}</p>' for p in section.get('paragraphs', []))
+        if section.get('bullets'):
+            body += '<ul>' + ''.join(f'<li>{e(p)}</li>' for p in section['bullets']) + '</ul>'
+        result.append(f'<section class="seo-copy"><h2>{e(section["heading"])}</h2>{body}</section>')
+    return ''.join(result)
+
+
+def faq_html(data, content):
+    if not content.get('faq'):
+        return ''
+    questions = ''.join(f'<article class="faq-item"><h3>{e(f["q"])}</h3><p>{e(f["a"])}</p></article>' for f in content['faq'])
+    return f'<section id="faq" class="seo-copy"><h2>{e(data["common"]["faq"])}</h2><div class="faq-grid">{questions}</div></section>'
+
+
+def navigation(data, page):
+    items = []
+    for key in ROUTES:
+        current = ' aria-current="page"' if key == page else ''
+        items.append(f'<a href="{href(data["lang"], key)}"{current}>{e(data["nav"][key])}</a>')
+    return ''.join(items) + f'<a href="#contact">{e(data["nav"]["contact"])}</a>' + switcher(data, page)
+
+
+def contacts(data):
+    c = data['contact']
+    return f'''<section id="contact" class="section section-alt"><div class="container seo-copy">
+<h2>{e(c['heading'])}</h2><p>{e(c['intro'])}</p><div class="contact-cards">
+<div class="card"><strong>{e(c['email'])}</strong><span><a href="mailto:xunwzy@zjxcfzp.com">Leila Wang: xunwzy@zjxcfzp.com</a><br /><a href="mailto:xunpwy@zjxcfzp.com">Alisa Ping: xunpwy@zjxcfzp.com</a></span></div>
+<div class="card"><strong>{e(c['phone'])}</strong><a href="tel:+8657588172981">+86 575 88172981</a></div>
+<div class="card"><strong>{e(c['office'])}</strong><span>{OFFICE}, {CITY}</span></div>
+<div class="card"><strong>{e(c['factory'])}</strong><span>{FACTORY}, {CITY}</span></div>
+</div></div></section>'''
+
+
+def render(data, page):
+    c, lang = data['pages'][page], data['lang']
+    image = '/assets/img/factory.png'
+    body = sections(c)
+    if page == 'products':
+        body = f'<section><h2 class="section-title">{e(data["nav"]["products"])}</h2>' + families(data) + f'<p><a class="btn btn-ghost" href="/products.html#catalog" lang="en">{e(data["common"]["catalogLink"])}</a></p></section>' + body
+    elif page in ['home', 'factory']:
+        body = (f'<img class="seo-factory-photo" src="{image}" width="1024" height="477" '
+                f'alt="{e(data["pages"]["factory"]["heading"])}" decoding="async" />') + body
+        if page == 'factory':
+            body += ('<div class="seo-factory-gallery">' + ''.join(
+                f'<img src="/assets/img/factory/img_fac{idx}.jpg" alt="{e(c["heading"])} — {n}" '
+                'width="1024" height="768" loading="lazy" decoding="async" />'
+                for idx, n in [(0, 1), (1, 2), (2, 3)]) + '</div>')
+    body += faq_html(data, c)
+    related = ''.join(f'<a class="text-link" href="{href(lang, key)}">{e(data["nav"][key])} →</a>' for key in ROUTES if key != page)
+    return f'''<!doctype html>
+<html lang="{lang}">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>{e(c['title'])}</title>
+<meta name="description" content="{e(c['description'])}" />
+<meta name="robots" content="index,follow,max-image-preview:large" />
+<meta name="theme-color" content="#2b318a" />
+<link rel="canonical" href="{url(lang, page)}" />
+{alternates(page)}
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Xunchi Textiles" />
+<meta property="og:title" content="{e(c['title'])}" />
+<meta property="og:description" content="{e(c['description'])}" />
+<meta property="og:url" content="{url(lang, page)}" />
+<meta property="og:image" content="{SITE}{image}" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="{e(c['title'])}" />
+<meta name="twitter:description" content="{e(c['description'])}" />
+<meta name="twitter:image" content="{SITE}{image}" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;700&amp;family=Manrope:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/styles.css?v=6" />
+{schema(data, page, c.get('faq', []))}
+</head>
+<body class="localized-page">
+<div class="bg-noise" aria-hidden="true"></div>
+<header class="site-header"><a class="brand" href="{href(lang, 'home')}"><img src="/assets/img/logo.png" alt="XC" class="brand-logo" width="338" height="260" decoding="async" /><span class="brand-text"><strong>Xunchi Textiles</strong><small>{e(data['common']['brandLine'])}</small></span></a>
+<nav class="nav" id="site-nav" aria-label="{e(data['nav']['menu'])}">{navigation(data, page)}</nav>
+<button class="nav-toggle" type="button" aria-label="{e(data['nav']['menu'])}" data-open-label="{e(data['nav']['menu'])}" data-close-label="{e(data['nav'].get('closeMenu', data['nav']['menu']))}" aria-controls="site-nav" aria-expanded="false"><span></span><span></span><span></span></button></header>
+<main id="top">
+<section class="hero seo-hero"><div class="hero-media" aria-hidden="true"></div><div class="hero-overlay"></div><div class="container hero-content"><p class="kicker">Xunchi Textiles · {e(data['common']['since'])}</p><h1>{e(c['heading'])}</h1><p class="lead">{e(c['intro'])}</p><a class="btn btn-primary" href="#contact">{e(data['common']['quote'])}</a></div></section>
+<div class="container seo-body">{body}<nav class="seo-related" aria-label="{e(data['common']['learnMore'])}">{related}</nav></div>
+{contacts(data)}
+</main>
+<footer class="footer"><div class="container footer-inner"><span>© <span id="year">2026</span> Xunchi Textiles</span><span>Shaoxing Xunchi Textiles Co., Ltd</span></div></footer>
+<script src="/script.js?v=6" defer></script>
+</body></html>
+'''
+
+
+def update_english(data, page):
+    target = ROOT / (ROUTES[page] + '.html' if ROUTES[page] else 'index.html')
+    text = target.read_text()
+    content = data['pages'][page]
+    text = re.sub(r'<title>.*?</title>', f'<title>{e(content["title"])}</title>', text)
+    text = re.sub(r'(<meta name="description"\s+content=")[^"]*', lambda m: m[1] + e(content['description']), text)
+    text = re.sub(r'<link rel="alternate"[^>]*>\s*', '', text)
+    text = re.sub(r'<link rel="canonical"[^>]*>', f'<link rel="canonical" href="{url("en", page)}" />\n{alternates(page)}', text)
+    for name, value in [('og:title', content['title']), ('og:description', content['description']),
+                        ('og:url', url('en', page)), ('og:image', SITE + '/assets/img/factory.png'),
+                        ('twitter:title', content['title']), ('twitter:description', content['description']),
+                        ('twitter:image', SITE + '/assets/img/factory.png')]:
+        text = re.sub(r'(<meta (?:property|name)="' + name + r'"\s+content=")[^"]*', lambda m: m[1] + e(value), text)
+    text = re.sub(r'\s*<script type="application/ld\+json">[\s\S]*?</script>', '', text)
+    strip = lambda s: html.unescape(re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', ' ', s))).strip()
+    faqs = [{'q': strip(q), 'a': strip(a)} for q, a in re.findall(r'<article class="faq-item">\s*<h3>(.*?)</h3>\s*<p>(.*?)</p>', text, flags=re.S)]
+    text = text.replace('</head>', schema(data, page, faqs) + '\n</head>')
+    text = re.sub(r'<details class="language-switcher">[\s\S]*?</details>\s*', '', text)
+    nav_end = text.index('</nav>')
+    if 'href="/custom-blanket-manufacturing.html"' not in text[:nav_end]:
+        text = text[:nav_end] + '<a href="/custom-blanket-manufacturing.html">Buyer guide</a>\n' + text[nav_end:]
+        nav_end = text.index('</nav>')
+    text = text[:nav_end] + switcher(data, page) + '\n' + text[nav_end:]
+    block = '<!-- BEGIN SEO CONTENT -->'
+    text = re.sub(r'<!-- BEGIN SEO CONTENT -->[\s\S]*?<!-- END SEO CONTENT -->\s*', '', text)
+    if page == 'products':
+        extra = f'<h2 class="section-title">{e(data["pages"]["products"]["heading"])}</h2><p>{e(data["pages"]["products"]["intro"])}</p>{families(data)}'
+    else:
+        extra = '<h2 class="section-title">Preparing a custom blanket order?</h2><p>Compare materials, prepare your specification and learn what to confirm before approving a sample.</p>'
+    extra += '<p><a class="text-link" href="/custom-blanket-manufacturing.html">Custom blanket manufacturing &amp; private label buyer guide →</a></p>'
+    text = text.replace('<section id="contact"', block + '<section class="section"><div class="container">' + extra + '</div></section><!-- END SEO CONTENT -->\n<section id="contact"')
+    text = text.replace('styles.css?v=5', 'styles.css?v=6').replace('script.js?v=5', 'script.js?v=6')
+    target.write_text(text)
+
+
+def main():
+    locales = {}
+    for lang in LANGS:
+        data = json.loads((ROOT / 'seo' / 'locales' / f'{lang}.json').read_text())
+        if data['lang'] != lang or set(data['pages']) != set(ROUTES):
+            raise ValueError(f'Invalid locale: {lang}')
+        if {f['key'] for f in data['pages']['products']['families']} != set(PHOTOS):
+            raise ValueError(f'Invalid product families: {lang}')
+        locales[lang] = data
+    for lang, data in locales.items():
+        for page in ROUTES:
+            if lang == 'en' and page != 'guide':
+                update_english(data, page)
+            else:
+                folder = ROOT if lang == 'en' else ROOT / lang
+                folder.mkdir(exist_ok=True)
+                (folder / (ROUTES[page] + '.html' if ROUTES[page] else 'index.html')).write_text(render(data, page))
+    entries = '\n'.join(f'  <url><loc>{url(lang, page)}</loc></url>' for lang in LANGS for page in ROUTES)
+    (ROOT / 'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + entries + '\n</urlset>\n')
+    print('Built 24 core pages and sitemap. English layouts preserved.')
+
+
+if __name__ == '__main__':
+    main()

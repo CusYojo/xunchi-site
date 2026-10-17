@@ -1,0 +1,187 @@
+{
+  "lang": "de",
+  "label": "Deutsch",
+  "nav": {
+    "home": "Startseite",
+    "products": "Produkte",
+    "factory": "Fertigung",
+    "guide": "Einkaufsleitfaden",
+    "contact": "Kontakt",
+    "languages": "Sprachen",
+    "menu": "Menü",
+    "closeMenu": "Menü schließen"
+  },
+  "contact": {
+    "heading": "Besprechen Sie Ihr Textilprojekt mit uns",
+    "intro": "Senden Sie Ihre Anfrage auf Englisch oder Chinesisch an unser Vertriebsteam. Nennen Sie das gewünschte Produkt, die Menge und das Lieferland, damit wir ein passendes Angebot vorbereiten können.",
+    "office": "Büro",
+    "factory": "Werk",
+    "email": "E-Mail",
+    "phone": "Telefon"
+  },
+  "common": {
+    "brandLine": "Verlässlich • Professionell • Hervorragende Qualität",
+    "learnMore": "Mehr erfahren",
+    "catalogLink": "Vollständiger Bilderkatalog auf Englisch",
+    "quote": "Angebot anfragen",
+    "since": "Seit 2010",
+    "faq": "Häufige Fragen"
+  },
+  "pages": {
+    "home": {
+      "title": "Deckenhersteller in China | Private Label | Xunchi Textiles",
+      "description": "Decken und Heimtextilien von Shaoxing Xunchi Textiles in China. Entdecken Sie Produktfamilien und besprechen Sie individuelle Ausführungen für Ihre Marke.",
+      "heading": "Deckenhersteller für Ihre Marke",
+      "intro": "Shaoxing Xunchi Textiles Co., Ltd. wurde 2010 gegründet und hat seinen Sitz in Shaoxing, Zhejiang, China. Wir bieten Decken und Heimtextilien für gewerbliche Einkäufer an. Ob Sie eine bestehende Kollektion ergänzen oder ein Produkt unter eigener Marke entwickeln möchten: Eine klare Anfrage ist der erste Schritt zur passenden Ausführung.",
+      "sections": [
+        {
+          "heading": "Vom Materialeindruck zur Produktauswahl",
+          "paragraphs": [
+            "Eine Decke muss zum vorgesehenen Einsatz, zum Preisrahmen und zur Präsentation Ihrer Marke passen. Im Sortiment finden Sie unter anderem Flanell-, Sherpa-, Fleece- und zweilagige Decken sowie Picknickmatten. Bilder helfen beim Vergleich von Mustern und Oberflächen. Für die endgültige Auswahl sollten Sie zusätzlich die tatsächliche Faserzusammensetzung, das Flächengewicht, die Abmessungen und die Pflegeanforderungen prüfen."
+          ]
+        },
+        {
+          "heading": "Individuelle Ausführungen und Eigenmarken",
+          "paragraphs": [
+            "Sprechen Sie mit uns über Farben, Motive, Größen, Etiketten und Verpackungen für Ihr Projekt. Teilen Sie auch die Zielgruppe, den Absatzkanal und das geplante Lieferland mit. Welche Kombinationen umsetzbar sind, wird für die jeweilige Anfrage geklärt. Mindestbestellmenge, Musterkosten, Produktionszeit und Versandbedingungen ergeben sich aus dem konkreten Angebot; die Website ersetzt diese Abstimmung nicht."
+          ]
+        },
+        {
+          "heading": "Ein Hersteller in China für Ihren Einkauf",
+          "paragraphs": [
+            "Unser Unternehmensstandort befindet sich in Shaoxing, nicht in Europa. Der Überblick zur Fertigung zeigt den Hintergrund unseres Unternehmens und hilft Ihnen, Fragen zur Herstellung vorzubereiten. Für eine Beschaffung für den deutschen oder einen anderen europäischen Markt sollten Produktanforderungen und benötigte Unterlagen frühzeitig benannt werden. Unser Vertrieb kommuniziert auf Englisch oder Chinesisch; diese deutschsprachigen Seiten erleichtern die erste Orientierung."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Wo kann ich weitere Produktbilder sehen?",
+          "a": "Der vollständige Bilderkatalog ist auf Englisch verfügbar. Wählen Sie dort passende Beispiele aus und nennen Sie diese in Ihrer Anfrage. Falls Sie eine bestimmte Ausführung suchen, beschreiben Sie Ihre Anforderungen möglichst genau."
+        }
+      ]
+    },
+    "products": {
+      "title": "Flanell-, Sherpa- und Fleecedecken im Überblick | Xunchi Textiles",
+      "description": "Vergleichen Sie sechs Produktfamilien von Xunchi: Oberflächen, Aufbau und Einsatzmöglichkeiten. Zusammensetzung, Flächengewicht und Maße werden im Angebot bestätigt.",
+      "heading": "Die passende Deckenart auswählen",
+      "intro": "Die Produktfamilien beschreiben typische Oberflächen und Konstruktionen. Sie legen nicht automatisch eine bestimmte Faserzusammensetzung fest. Bei Flanell- und Fleecedecken für den Heimtextilbereich können synthetische Ausführungen gemeint sein; die Bezeichnungen allein belegen weder Baumwolle noch Wolle. Lassen Sie die Zusammensetzung jedes ausgewählten Artikels im Angebot bestätigen.",
+      "families": [
+        {
+          "key": "flannel",
+          "name": "Flanelldecken",
+          "description": "Eine weich aufgeraute, häufig glatte und flauschige Oberfläche steht bei dieser Familie im Vordergrund. Vergleichen Sie Griff, Druckwirkung und Pflegeverhalten anhand eines Musters; die Bezeichnung Flanell bestätigt keine Baumwollzusammensetzung."
+        },
+        {
+          "key": "sherpa",
+          "name": "Sherpadecken",
+          "description": "Die bauschige, gelockte Oberfläche erinnert optisch an Schaffell. Prüfen Sie Volumen, Rückseite und Kantenverarbeitung. Sherpa beschreibt die Optik und Haptik und ist kein Nachweis für einen Wollanteil."
+        },
+        {
+          "key": "polar-fleece",
+          "name": "Polarfleecedecken",
+          "description": "Polarfleece wird für eine gleichmäßig aufgeraute Oberfläche und unterschiedliche Gewichtsklassen ausgewählt. Stimmen Sie gewünschte Wärme, Griff, Pillinganforderungen und Pflege mit dem konkreten Artikel ab."
+        },
+        {
+          "key": "coral-fleece",
+          "name": "Korallfleecedecken",
+          "description": "Eine feine, dichte und flauschige Oberfläche prägt diese Produktfamilie. Florhöhe, Materialgewicht und Farbe beeinflussen den Eindruck; Bilder allein zeigen diese Eigenschaften nur eingeschränkt."
+        },
+        {
+          "key": "double-ply",
+          "name": "Zweilagige Decken",
+          "description": "Zwei miteinander verarbeitete Lagen ermöglichen unterschiedliche Vorder- und Rückseiten. Besprechen Sie die gewünschte Kombination, das Gesamtgewicht und die Kantenverarbeitung, statt von einer einheitlichen Materialkonstruktion auszugehen."
+        },
+        {
+          "key": "picnic",
+          "name": "Picknickmatten",
+          "description": "Für den Einsatz im Freien sind Größe, Rückseitenmaterial, Faltung und Transport wichtig. Wasserabweisende oder andere technische Eigenschaften müssen für die angefragte Ausführung ausdrücklich bestätigt werden."
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Fotos vergleichen, Spezifikationen bestätigen",
+          "paragraphs": [
+            "Der vollständige Bilderkatalog auf Englisch zeigt weitere Muster und Ausführungen. Nutzen Sie Bilder als Ausgangspunkt, nicht als alleinige technische Beschreibung. Nennen Sie in Ihrer Anfrage die ausgewählten Beispiele und klären Sie Material, Flächengewicht in g/m², Fertigmaß, Toleranzen und Verpackung. Ein freigegebenes Muster hilft, Erwartungen an Farbe, Griff und Verarbeitung vor einer Bestellung festzuhalten."
+          ]
+        },
+        {
+          "heading": "Eine Auswahl für Ihren Absatzmarkt",
+          "paragraphs": [
+            "Teilen Sie uns die geplante Menge, das Lieferland und besondere Anforderungen Ihrer Kunden mit. Etikettierung, Pflegehinweise und benötigte Prüfunterlagen sind produktbezogen abzustimmen. Ob eine bestimmte Größe, ein Motiv oder eine Verpackung verfügbar ist, wird im Angebot geklärt. So vergleichen Sie Produkte auf derselben Grundlage und vermeiden Annahmen, die nur aus ähnlichen Fotos entstehen."
+          ]
+        }
+      ]
+    },
+    "factory": {
+      "title": "Textilfertigung in Shaoxing, China | Xunchi Textiles",
+      "description": "Lernen Sie den Fertigungsstandort von Xunchi in Shaoxing kennen: Weberei, Färberei und Konfektion sowie Hinweise zur Vorbereitung Ihrer Beschaffungsanfrage.",
+      "heading": "Unser Fertigungsstandort in Shaoxing",
+      "intro": "Shaoxing Xunchi Textiles Co., Ltd. ist seit 2010 in Shaoxing in der chinesischen Provinz Zhejiang ansässig. Auf unserer Unternehmenswebsite stellen wir eigene Werkstätten für Weberei, Färberei und Konfektion vor. Dieser Überblick gibt Ihnen einen Ausgangspunkt, um den Produktionsablauf und die Anforderungen Ihres konkreten Decken- oder Heimtextilprojekts mit uns zu besprechen.",
+      "sections": [
+        {
+          "heading": "Von der Textilfläche zum fertigen Produkt",
+          "paragraphs": [
+            "Die Auswahl von Oberfläche, Farbe und Konstruktion wirkt sich auf die weiteren Arbeitsschritte aus. Bei der Konfektion spielen Zuschnitt, Nähte, Einfassungen und Etiketten eine Rolle. Besprechen Sie deshalb nicht nur ein gewünschtes Design, sondern auch die Eigenschaften des fertigen Produkts. Welche Fertigungsschritte für Ihren Artikel vorgesehen sind, sollte in der Projektabstimmung festgehalten werden. Allgemeine Werkfotos sind kein verbindlicher Ablaufplan für jede Ausführung."
+          ]
+        },
+        {
+          "heading": "Muster und Verpackung gemeinsam abstimmen",
+          "paragraphs": [
+            "Unsere Werkbilder zeigen unter anderem die Verpackung von Textilien. Für Ihre Bestellung müssen die gewünschte Faltung, Einzelverpackung, Kennzeichnung und Umkartons gesondert festgelegt werden. Ein Muster bietet die Möglichkeit, Griff und Verarbeitung zu beurteilen und Änderungen vor der Freigabe zu besprechen. Benennen Sie zudem erforderliche Kontrollen und Dokumente. Ihr Angebot sollte die vereinbarte Ausführung, den benötigten Nachweisumfang und den vorgesehenen Zeitrahmen für die Bestellung eindeutig benennen."
+          ]
+        },
+        {
+          "heading": "Standort und Versandplanung",
+          "paragraphs": [
+            "Das Werk befindet sich an der Adresse No. 8 Sanjiang East Road, Paojiang, Shaoxing, Zhejiang, China. Unser Büro liegt in Room 704, Huaxin Building, Paojiang, Shaoxing. Die Region liegt nahe den Häfen Ningbo und Shanghai. Der tatsächlich genutzte Hafen, Lieferbedingungen und Versandkosten werden für die Bestellung vereinbart; aus der Lage allein ergibt sich keine feste Transportdauer."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Welche Angaben helfen bei einer Anfrage zur Fertigung?",
+          "a": "Senden Sie Produktart, Materialwunsch, Maße, Flächengewicht, Menge sowie Angaben zu Motiv, Etikett und Verpackung. Nennen Sie das Lieferland und benötigte Unterlagen. Unser Vertrieb kann diese Punkte auf Englisch oder Chinesisch mit Ihnen abstimmen."
+        }
+      ]
+    },
+    "guide": {
+      "title": "Decken beschaffen: Spezifikationen und Angebotsanfrage | Xunchi",
+      "description": "Bereiten Sie eine Anfrage für Decken und Heimtextilien vor: Material, Flächengewicht, Größe, Menge, Muster, Verpackung und Anforderungen des Zielmarkts.",
+      "heading": "So bereiten Sie eine klare Angebotsanfrage vor",
+      "intro": "Je genauer Ihre Anfrage ist, desto besser lassen sich Ausführungen und Angebote vergleichen. Ein Produktfoto vermittelt eine Idee, ersetzt aber keine Spezifikation. Nutzen Sie diesen Leitfaden, um die wichtigsten Angaben für eine Decke oder ein anderes Heimtextil zusammenzustellen. Senden Sie Ihre Informationen anschließend auf Englisch oder Chinesisch an unseren Vertrieb.",
+      "sections": [
+        {
+          "heading": "Die Eckdaten des Produkts festhalten",
+          "paragraphs": [
+            "Beginnen Sie mit Einsatzbereich und gewünschter Haptik. Begriffe wie Flanell, Fleece oder Sherpa beschreiben die Produktfamilie; bestätigen Sie die Faserzusammensetzung zusätzlich. Das Flächengewicht in g/m² ist eine nützliche Vergleichsgröße, ersetzt aber nicht die Beurteilung von Konstruktion, Griff und Verarbeitung. Wenn einzelne Werte noch offen sind, nennen Sie einen Zielbereich und bitten Sie um passende Optionen."
+          ],
+          "bullets": [
+            "Produktart, gewünschte Faserzusammensetzung und Flächengewicht in g/m²",
+            "Fertigmaße, benötigte Mengen und gegebenenfalls Größenvarianten",
+            "Farben, Muster oder druckfähige Motivdateien mit Nutzungsrechten",
+            "Etiketten, Pflegehinweise, Einzelverpackung und Umkartons",
+            "Lieferland, gewünschte Lieferbedingungen und benötigte Dokumente"
+          ]
+        },
+        {
+          "heading": "Muster vor der Bestellung prüfen",
+          "paragraphs": [
+            "Stimmen Sie ab, welches Muster Sie für Ihre Entscheidung benötigen. Prüfen Sie Oberfläche, Maße, Farbe, Nähte und Verpackung möglichst anhand der vereinbarten Ausführung. Halten Sie Änderungen und die spätere Freigabe schriftlich fest. Fragen Sie nach Musterkosten und dem dafür vorgesehenen Zeitrahmen. Eine Musterfreigabe sollte auch klarstellen, welche Spezifikation für die nachfolgende Bestellung maßgeblich ist."
+          ]
+        },
+        {
+          "heading": "Marktanforderungen und kaufmännische Bedingungen klären",
+          "paragraphs": [
+            "Etikettierung, Sicherheit und Prüfunterlagen hängen vom Produkt, seiner Verwendung und dem Absatzmarkt ab. Benennen Sie benötigte Nachweise frühzeitig und prüfen Sie deren Geltungsbereich für den konkreten Artikel. Mindestmenge, Preis, Produktionszeit und Transportbedingungen werden im Angebot bestätigt. Fragen Sie ausdrücklich, welche Leistungen und Verpackungsbestandteile im Preis enthalten sind, damit Sie verschiedene Angebote auf vergleichbarer Grundlage bewerten können."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Kann ich zunächst nur ein Bild senden?",
+          "a": "Ja, ein Bild ist ein hilfreicher Ausgangspunkt. Ergänzen Sie nach Möglichkeit Größe, Menge und Lieferland. Unser Vertrieb kann anschließend erläutern, welche weiteren Angaben für eine belastbare Produktauswahl und Angebotsvorbereitung fehlen."
+        }
+      ]
+    }
+  }
+}

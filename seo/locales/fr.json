@@ -1,0 +1,187 @@
+{
+  "lang": "fr",
+  "label": "Français",
+  "nav": {
+    "home": "Accueil",
+    "products": "Produits",
+    "factory": "Fabrication",
+    "guide": "Guide d’achat",
+    "contact": "Contact",
+    "languages": "Langues",
+    "menu": "Menu",
+    "closeMenu": "Fermer le menu"
+  },
+  "contact": {
+    "heading": "Parlons de votre projet textile",
+    "intro": "Adressez votre demande en anglais ou en chinois à notre équipe commerciale. Précisez le produit recherché, la quantité et le pays de livraison pour préparer un devis adapté.",
+    "office": "Bureau",
+    "factory": "Usine",
+    "email": "E-mail",
+    "phone": "Téléphone"
+  },
+  "common": {
+    "brandLine": "Fiabilité • Professionnalisme • Qualité supérieure",
+    "learnMore": "En savoir plus",
+    "catalogLink": "Catalogue complet en images, en anglais",
+    "quote": "Demander un devis",
+    "since": "Depuis 2010",
+    "faq": "Questions fréquentes"
+  },
+  "pages": {
+    "home": {
+      "title": "Fabricant de couvertures en Chine | Xunchi Textiles",
+      "description": "Découvrez les couvertures et textiles de maison de Shaoxing Xunchi Textiles, en Chine. Étudiez les possibilités de personnalisation et demandez un devis.",
+      "heading": "Fabricant de couvertures pour votre marque",
+      "intro": "Fondée en 2010, Shaoxing Xunchi Textiles Co., Ltd. est située à Shaoxing, dans la province du Zhejiang, en Chine. Nous proposons des couvertures et des textiles de maison aux acheteurs professionnels. Vous souhaitez compléter une gamme ou développer une collection sous votre marque ? Présentez-nous votre projet pour étudier les options correspondantes.",
+      "sections": [
+        {
+          "heading": "Choisir une texture et un usage",
+          "paragraphs": [
+            "L’aspect d’une couverture doit s’accorder avec son usage, votre positionnement et sa présentation en magasin ou en ligne. Nos familles de produits comprennent notamment les couvertures flanelle, sherpa, polaires, double épaisseur et les tapis de pique-nique. Les photos facilitent une première sélection de couleurs et de motifs. La composition réelle, le grammage, les dimensions et les conditions d’entretien doivent ensuite être précisés pour chaque article."
+          ]
+        },
+        {
+          "heading": "Développer un produit sous votre marque",
+          "paragraphs": [
+            "Discutez avec notre équipe des dimensions, des couleurs, des motifs, des étiquettes et de l’emballage souhaités. Indiquez le public visé, votre circuit de distribution et le pays de destination. Les possibilités de personnalisation sont étudiées selon le produit et la commande. La quantité minimale, le coût des échantillons, le délai de fabrication et les conditions d’expédition sont définis dans le devis, à partir de vos besoins."
+          ]
+        },
+        {
+          "heading": "Un interlocuteur industriel basé en Chine",
+          "paragraphs": [
+            "Notre entreprise et notre site de fabrication se trouvent à Shaoxing. Les informations sur les ateliers vous aident à préparer vos questions sur la réalisation de votre collection. Pour une commercialisation en France ou dans un autre pays européen, précisez dès le départ les exigences du produit et les documents attendus. Notre équipe commerciale échange en anglais ou en chinois ; ces pages en français vous permettent de découvrir l’offre avant de prendre contact."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Où consulter davantage de modèles ?",
+          "a": "Le catalogue complet en images est disponible en anglais. Repérez les exemples qui vous intéressent et joignez-les à votre demande. Vous pouvez également décrire une texture, un motif ou un usage que vous recherchez."
+        }
+      ]
+    },
+    "products": {
+      "title": "Couvertures flanelle, sherpa et polaires | Xunchi Textiles",
+      "description": "Comparez six familles de couvertures et de tapis de pique-nique. Faites confirmer la composition, le grammage, les dimensions et les finitions dans votre devis.",
+      "heading": "Trouver la bonne famille de produits",
+      "intro": "Chaque famille désigne des textures ou des constructions courantes. Dans ce catalogue de couvertures, les termes flanelle et polaire peuvent concerner des textiles synthétiques ; ils n’indiquent pas à eux seuls une composition en coton ou en laine. Faites préciser les fibres et leurs proportions pour l’article qui vous intéresse.",
+      "families": [
+        {
+          "key": "flannel",
+          "name": "Couvertures flanelle",
+          "description": "Cette famille privilégie une surface douce, grattée et souvent veloutée. Comparez le toucher, le rendu des motifs et l’entretien sur un échantillon. Le terme flanelle ne garantit pas une composition en coton."
+        },
+        {
+          "key": "sherpa",
+          "name": "Couvertures sherpa",
+          "description": "La surface bouclée et volumineuse évoque l’aspect d’une peau de mouton. Examinez le gonflant, le revers et les finitions. Cette appellation décrit une texture, sans confirmer la présence de laine."
+        },
+        {
+          "key": "polar-fleece",
+          "name": "Couvertures polaires",
+          "description": "Une surface grattée régulière et plusieurs niveaux de grammage permettent d’explorer différents usages. Définissez le toucher, la chaleur recherchée, les critères de boulochage et les conditions d’entretien de l’article."
+        },
+        {
+          "key": "coral-fleece",
+          "name": "Couvertures polaire corail",
+          "description": "Cette famille se distingue par un aspect fin, dense et duveteux. La hauteur du poil, le grammage et la couleur influencent le résultat ; un échantillon complète utilement les images."
+        },
+        {
+          "key": "double-ply",
+          "name": "Couvertures double épaisseur",
+          "description": "L’assemblage de deux couches permet d’associer différentes faces. Précisez la combinaison souhaitée, le poids total et la finition des bords, puis faites confirmer la construction et les matériaux."
+        },
+        {
+          "key": "picnic",
+          "name": "Tapis de pique-nique",
+          "description": "Pour un usage extérieur, étudiez les dimensions, le dessous, le pliage et le transport. Toute propriété technique, notamment la résistance à l’humidité, doit être confirmée pour la version proposée."
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Passer des images à une spécification",
+          "paragraphs": [
+            "Le catalogue complet en anglais présente davantage de modèles. Sélectionnez quelques exemples pour expliquer votre recherche, puis indiquez la composition souhaitée, le grammage en g/m², les dimensions finies et l’emballage. Les photos donnent une orientation visuelle ; un échantillon permet de mieux apprécier le toucher, les couleurs et les coutures avant de valider une commande."
+          ]
+        },
+        {
+          "heading": "Préparer une comparaison cohérente",
+          "paragraphs": [
+            "Communiquez la quantité envisagée, le pays de livraison et les exigences de vos clients. Les étiquettes, les consignes d’entretien et les documents d’essai se définissent pour le produit concerné. Vérifiez dans le devis la disponibilité du motif, les options de dimensions et le conditionnement retenu. Vous pourrez ainsi comparer plusieurs propositions à partir des mêmes critères."
+          ]
+        }
+      ]
+    },
+    "factory": {
+      "title": "Fabrication textile à Shaoxing, en Chine | Xunchi Textiles",
+      "description": "Découvrez le site de Xunchi à Shaoxing : ateliers de tissage, de teinture et de confection, préparation des produits et informations pour organiser votre demande.",
+      "heading": "Notre fabrication à Shaoxing",
+      "intro": "Shaoxing Xunchi Textiles Co., Ltd. est implantée depuis 2010 à Shaoxing, dans le Zhejiang, en Chine. Notre présentation d’entreprise décrit nos propres ateliers de tissage, de teinture et de confection. Ces informations vous donnent un premier aperçu de notre activité pour discuter des étapes nécessaires à votre projet de couvertures ou de textiles de maison.",
+      "sections": [
+        {
+          "heading": "De la surface textile au produit fini",
+          "paragraphs": [
+            "Le choix de la texture, de la couleur et de la construction influence la préparation du produit. La confection comprend des points à définir, comme la coupe, les coutures, les bordures et les étiquettes. Présentez les caractéristiques attendues de l’article fini avec vos références visuelles. Les étapes prévues pour votre commande doivent être précisées lors des échanges techniques ; les photos générales des ateliers servent à situer le contexte de fabrication."
+          ]
+        },
+        {
+          "heading": "Échantillons, finitions et conditionnement",
+          "paragraphs": [
+            "Nos photos d’usine montrent notamment le conditionnement de textiles. Pour votre projet, définissez le pliage, l’emballage individuel, le marquage et les cartons extérieurs. L’examen d’un échantillon permet d’évaluer le toucher et la réalisation des finitions, puis de convenir des ajustements avant validation. Précisez également les contrôles et les documents attendus, afin que leur contenu et leur portée puissent être étudiés pour le produit et sa destination."
+          ]
+        },
+        {
+          "heading": "Adresse et préparation de l’expédition",
+          "paragraphs": [
+            "L’usine se situe au No. 8 Sanjiang East Road, Paojiang, Shaoxing, Zhejiang, Chine. Notre bureau est installé au Room 704, Huaxin Building, Paojiang, Shaoxing. La région est proche des ports de Ningbo et de Shanghai. Le port retenu, les conditions de livraison et le coût du transport sont à convenir pour chaque commande. Communiquez votre destination et vos contraintes logistiques pour préparer cette discussion."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Que faut-il envoyer pour étudier une fabrication ?",
+          "a": "Précisez le type de produit, la matière souhaitée, les dimensions, le grammage et la quantité. Ajoutez vos besoins de motif, d’étiquetage et d’emballage, ainsi que le pays de destination. Notre équipe commerciale peut poursuivre les échanges en anglais ou en chinois."
+        }
+      ]
+    },
+    "guide": {
+      "title": "Acheter des couvertures : préparer votre demande de devis | Xunchi",
+      "description": "Réunissez les informations utiles à votre projet textile : matière, grammage, dimensions, quantités, visuels, échantillons, emballage et exigences du marché visé.",
+      "heading": "Préparer une demande de devis précise",
+      "intro": "Une demande bien définie facilite le choix des produits et la comparaison des offres. Une photo explique une intention, mais les caractéristiques techniques restent à préciser. Utilisez ce guide pour réunir les informations de votre projet de couvertures ou de textiles de maison, puis transmettez-les en anglais ou en chinois à notre équipe commerciale.",
+      "sections": [
+        {
+          "heading": "Décrire le produit et son usage",
+          "paragraphs": [
+            "Commencez par l’utilisation prévue et le toucher recherché. Les appellations flanelle, polaire ou sherpa ne remplacent pas la composition en fibres. Le grammage en g/m² est utile pour comparer des propositions, tout en tenant compte de la construction et des finitions. Si une valeur reste à déterminer, indiquez une fourchette ou demandez plusieurs options."
+          ],
+          "bullets": [
+            "Famille de produit, composition souhaitée et grammage en g/m²",
+            "Dimensions finies, quantités et éventuelles variantes de taille",
+            "Couleurs, motifs et fichiers d’impression avec droits d’utilisation",
+            "Étiquettes, entretien, emballage individuel et cartons extérieurs",
+            "Pays de destination, conditions de livraison et documents nécessaires"
+          ]
+        },
+        {
+          "heading": "Organiser la validation d’un échantillon",
+          "paragraphs": [
+            "Définissez le type d’échantillon dont vous avez besoin. Examinez la surface, les dimensions, la couleur, les coutures et l’emballage selon la version convenue. Conservez une trace écrite des modifications et de l’accord final. Demandez le coût et le délai de préparation de l’échantillon, et précisez quelle spécification fera référence pour la commande à suivre."
+          ]
+        },
+        {
+          "heading": "Clarifier les exigences et les conditions commerciales",
+          "paragraphs": [
+            "Les exigences d’étiquetage, de sécurité et de documentation dépendent du produit, de son usage et du pays de commercialisation. Indiquez les justificatifs demandés et vérifiez qu’ils concernent bien l’article sélectionné. La quantité minimale, le prix, le délai de production et les conditions de transport sont confirmés par devis. Vérifiez aussi les prestations et les éléments d’emballage inclus pour comparer des offres équivalentes."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Puis-je commencer avec une simple photo ?",
+          "a": "Oui. Joignez si possible les dimensions souhaitées, la quantité et le pays de livraison. Notre équipe pourra ensuite préciser les informations encore nécessaires pour sélectionner une version adaptée et préparer le devis."
+        }
+      ]
+    }
+  }
+}
