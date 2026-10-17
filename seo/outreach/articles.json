@@ -1,0 +1,211 @@
+{
+  "articles": [
+    {
+      "slug": "blanket-gsm-dimensions-finished-weight-buying-guide",
+      "title": "Blanket GSM, Dimensions and Finished Weight: How to Compare Supplier Quotes",
+      "description": "A practical explanation of blanket GSM, size and finished weight, with illustrative calculations and a checklist for comparing like-for-like quotations.",
+      "author": "Xunchi Textiles",
+      "language": "en",
+      "intro": "A blanket quotation becomes much easier to assess when weight and size are written separately. A heavier piece may simply be larger, while two blankets with the same GSM may have different constructions. This buyer guide is written by Xunchi Textiles, a blanket and home textile manufacturer established in 2010 in Shaoxing, China. The calculations below are educational examples, not specifications or performance claims for Xunchi products.",
+      "sections": [
+        {
+          "heading": "Keep four measurements separate",
+          "paragraphs": [
+            "GSM means grams per square metre: mass divided by fabric area. It describes how much fabric mass occupies a given area, rather than the total weight of a blanket. [ASTM D3776/D3776M](https://store.astm.org/d3776_d3776m-20r25.html) addresses fabric mass per unit area. Its public description also distinguishes sampling options, so a quotation should identify what was measured and how.",
+            "Finished dimensions describe the usable article. Finished net weight describes the blanket itself, including its construction and attached components. Packed gross weight includes the packaging being weighed. Ask suppliers to identify these quantities individually. A number described only as weight leaves too much room for different interpretations."
+          ]
+        },
+        {
+          "heading": "Use a simple calculation as a consistency check",
+          "paragraphs": [
+            "For an illustrative single-layer fabric, theoretical fabric mass in grams equals length in metres × width in metres × GSM. Imagine a nominal 150 × 200 cm blanket made from 280 g/m² fabric. The area is 1.50 × 2.00 = 3.00 m², giving 3.00 × 280 = 840 g of theoretical fabric mass.",
+            "At the same GSM, a 130 × 170 cm piece has an area of 2.21 m² and a theoretical fabric mass of 618.8 g, approximately 619 g. The roughly 221 g difference follows from size alone. It does not establish which product is better made.",
+            "For a separate two-layer example, assume both layers cover the same 3.00 m² area, with a 220 g/m² face and a 180 g/m² reverse. The theoretical fabric total is 3.00 × (220 + 180) = 1,200 g. These simplified estimates exclude edge construction, seams, labels and other additions or allowances. Confirm actual finished weight on the representative sample."
+          ]
+        },
+        {
+          "heading": "Use GSM to describe a product, not to rank every quality",
+          "paragraphs": [
+            "GSM does not identify the fibre composition, surface finish, durability or complete construction. Treat those as separate specification fields. If a supplier offers a higher GSM, ask what changes in the material, finished dimensions, handling and packed volume before deciding whether it suits your collection.",
+            "A warmth claim also needs its own evidence. [ISO 11092](https://www.iso.org/standard/85998.html) describes thermal-resistance and water-vapour-resistance measurements under controlled conditions. Our practical inference is straightforward: a mass figure alone cannot stand in for a thermal test result. Ask a suitable laboratory which method and specimen are relevant if a measured thermal claim matters to your brief."
+          ]
+        },
+        {
+          "heading": "Put the comparison basis into the RFQ",
+          "paragraphs": [
+            "Give every supplier the same information, and ask them to flag assumptions rather than silently substitute a different size or construction. A useful comparison block contains the following fields."
+          ],
+          "bullets": [
+            "Fibre composition and construction, with each layer identified where applicable.",
+            "Target GSM for each fabric and the agreed measurement and tolerance basis.",
+            "Finished length and width, edge finish and dimensional tolerances.",
+            "Sample net weight, individual packed dimensions and carton quantity.",
+            "Price basis, included packaging and any proposed material or size alternatives."
+          ]
+        },
+        {
+          "heading": "Check the sample in the condition that matters",
+          "paragraphs": [
+            "Record whether dimensions and weight describe an unwashed sample or another agreed condition. [ISO 6330](https://www.iso.org/standard/75934.html) describes domestic washing and drying procedures for textile testing. Its public abstract notes that procedure parameters can affect results. Agree the washing and drying procedure and acceptance criteria with the laboratory before comparing wash-related measurements. Keep the approved sample, measurement record and quotation revision together. That small discipline makes a later product discussion much more precise."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "ASTM D3776/D3776M — Fabric mass per unit area",
+          "url": "https://store.astm.org/d3776_d3776m-20r25.html"
+        },
+        {
+          "title": "ISO 11092 — Thermal and water-vapour resistance",
+          "url": "https://www.iso.org/standard/85998.html"
+        },
+        {
+          "title": "ISO 6330:2021 — Domestic washing and drying procedures for textile testing",
+          "url": "https://www.iso.org/standard/75934.html"
+        }
+      ],
+      "cta": "Planning a blanket collection? Explore [Xunchi’s image catalog](https://xunchitextile.com/products), then [send your specifications to our sales team](https://xunchitextile.com/#contact). Include size, composition, GSM, estimated quantity and destination so the proposed product can be quoted on a clear basis.",
+      "disclosure": "Prepared with AI assistance for Xunchi Textiles. Educational examples are illustrative; standards are referenced through their public descriptions.",
+      "published": "2026-10-17"
+    },
+    {
+      "slug": "private-label-blanket-rfq-sample-approval-checklist",
+      "title": "A Practical RFQ and Sample-Approval Checklist for Private-Label Blankets",
+      "description": "A reusable brief for private-label blanket sourcing, covering specifications, artwork, sample review, care information, packaging and written approval.",
+      "author": "Xunchi Textiles",
+      "language": "en",
+      "intro": "A useful private-label brief connects the product customers will receive with the details a supplier must quote. It also gives both sides a record of what has been approved. This article is written by Xunchi Textiles, a manufacturer in Shaoxing, China supporting custom blankets, labels and packaging. The workflow is a suggested buyer checklist; commercial terms and project-specific steps should be agreed in writing.",
+      "sections": [
+        {
+          "heading": "Start with the intended product and customer",
+          "paragraphs": [
+            "Describe where the blanket will be sold, how it will be used and which destination market it will enter. A sofa throw, a gift item and a travel blanket can call for different dimensions, presentation and handling. Give the supplier a reference image, but explain which features matter: the colour combination, surface texture, print scale or edge finish. That is more actionable than asking for something similar without a specification."
+          ]
+        },
+        {
+          "heading": "Copy this specification block into your RFQ",
+          "paragraphs": [
+            "Use one row or field for each item below. Write to be confirmed where a decision is open, and ask for alternatives to be quoted separately. The following template is reusable; it does not prescribe an actual product, minimum quantity or universal tolerance."
+          ],
+          "bullets": [
+            "Project name and specification revision: [name / revision / date].",
+            "Product and use: [blanket family / intended use / destination market].",
+            "Construction: [fibre composition / fabric structure / face and reverse details].",
+            "Weight and size: [GSM per layer / finished dimensions / agreed tolerances].",
+            "Design: [colour reference / artwork filename / print placement / edge finish].",
+            "Branding: [label artwork / label position / required languages / barcode file].",
+            "Quantity: [total units / units per colour and size / proposed alternatives].",
+            "Packing: [folding / individual pack / units per carton / carton markings].",
+            "Review: [sample required / checks or documents requested / approving person].",
+            "Commercial basis: [delivery location / requested trade terms / target date / quote validity]."
+          ]
+        },
+        {
+          "heading": "Separate a visual reference from an approved sample",
+          "paragraphs": [
+            "A stock swatch can help select a texture or colour. A later sample may need to represent the proposed construction, dimensions, labels and packaging. Ask the supplier exactly what each sample represents and which elements remain provisional. If an existing fabric is used only to demonstrate print placement, record that limitation so the sample is not mistaken for final material approval.",
+            "Keep filenames and versions consistent across the specification, artwork and sample photographs. Ask for written confirmation that the quotation reflects the same revision. Establish who pays for sampling, what revisions are included and when a production schedule can be confirmed."
+          ]
+        },
+        {
+          "heading": "Review measurable points and the customer experience",
+          "paragraphs": [
+            "Check dimensions, weight, construction, seams, binding, print placement and labels against the brief. Assess the hand feel and presentation alongside those measurements. Where laundering is part of the review, agree how it will be performed and what will be recorded. [ISO 6330](https://www.iso.org/standard/75934.html) describes domestic washing and drying procedures for textile testing; choose the appropriate procedure, specimen and assessment method with the laboratory for the product being evaluated.",
+            "Review the care instructions for the complete article, including different fabrics and attached components. [GINETEX’s care-labelling guidance](https://www.ginetex.net/en/care-labelling/) explains that care information must account for the article’s relevant components and treatments. Ask who will confirm the instructions and supply the final destination-language copy. For any requested compliance document, check the specific product, material, scope and validity with the responsible party."
+          ]
+        },
+        {
+          "heading": "Make approval specific enough to use later",
+          "paragraphs": [
+            "An approval record should name the sample identifier, specification revision, artwork revision, acceptance criteria, approving person and date. List open points and state whether they block production. Retain a matching reference with both buyer and supplier where practical. Approval of appearance does not automatically approve a different composition, size or packing arrangement.",
+            "Before ordering, review the approved specification with quantity, price, payment terms, packing, inspection arrangements and delivery schedule. Agree how substitutions or later artwork changes require approval. Xunchi’s published company information identifies weaving, dyeing and ready-made workshops in Shaoxing; ask our team to explain the proposed construction and production steps for your particular brief."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "ISO 6330:2021 — Domestic washing and drying procedures for textile testing",
+          "url": "https://www.iso.org/standard/75934.html"
+        },
+        {
+          "title": "GINETEX — Principles of care labelling",
+          "url": "https://www.ginetex.net/en/care-labelling/"
+        },
+        {
+          "title": "Xunchi Textiles — Company and manufacturing information",
+          "url": "https://xunchitextile.com/"
+        }
+      ],
+      "cta": "Use the checklist to [send Xunchi Textiles a project brief](https://xunchitextile.com/#contact). Our sales team communicates in English and Chinese. Minimum order quantity, development and sample costs, production timing and shipping arrangements are confirmed for the actual project.",
+      "disclosure": "Prepared with AI assistance for Xunchi Textiles. Educational examples are illustrative; standards are referenced through their public descriptions.",
+      "published": "2026-10-17"
+    },
+    {
+      "slug": "choose-blanket-textures-construction-retail-packaging",
+      "title": "Choosing Blanket Textures, Construction and Packaging for a Retail Collection",
+      "description": "Compare flannel, sherpa, polar fleece and double-ply blanket options through samples, construction details, care requirements and realistic retail packaging choices.",
+      "author": "Xunchi Textiles",
+      "language": "en",
+      "intro": "A strong retail blanket collection combines an appealing first impression with a clearly specified product. Texture names are a helpful starting point, but buyers still need to compare the complete construction and presentation. This guide is written by Xunchi Textiles, a blanket and home textile manufacturer in Shaoxing, China. It draws on our published product-family descriptions and official care and shipping guidance; it makes no universal performance ranking between fabrics.",
+      "sections": [
+        {
+          "heading": "Define what the collection should offer",
+          "paragraphs": [
+            "Start with the intended use, retail channel, target price range and season. Then decide what role each item plays: a printed design, a textured neutral, a compact throw or a two-sided option. Keep comparable sample sizes together when judging the range. Otherwise a larger or more elaborately packed piece can influence the comparison before you have assessed the fabric itself.",
+            "Write fibre composition, construction, GSM, dimensions and care requirements as separate fields. In this blanket context, terms such as flannel and fleece can describe synthetic products; a category name alone does not establish cotton or wool content. Confirm the exact composition of the proposed article."
+          ]
+        },
+        {
+          "heading": "Compare four options through the right questions",
+          "paragraphs": [
+            "These are selection considerations based on the families in [Xunchi’s product catalog](https://xunchitextile.com/products), rather than promises that every article in a category behaves the same way. Ask for the actual proposed construction and assess a sample."
+          ],
+          "bullets": [
+            "Flannel blankets: a smooth, brushed surface can support a soft visual direction and printed designs. Compare the proposed print at actual scale, check the reverse and edge finish, and decide whether the colour and hand feel suit the collection.",
+            "Sherpa blankets: the curled texture provides a visibly different surface. Compare pile appearance and volume, then examine the backing and how the edges are finished. Confirm whether the quotation covers one fabric or a layered construction.",
+            "Polar fleece blankets: evaluate the requested weight, surface finish and edge treatment together. A simpler-looking item still needs clear criteria for laundering and appearance. Ask which checks are appropriate for the proposed fabric rather than assuming the category is maintenance-free.",
+            "Double-ply blankets: two layers let you combine different faces or textures. They also introduce decisions about each layer’s GSM, the joining method and the finished edge. Confirm total finished weight and packed dimensions instead of comparing only the face fabric."
+          ]
+        },
+        {
+          "heading": "Assess care and appearance on the complete article",
+          "paragraphs": [
+            "Review how the sample looks and feels after the agreed care process, including the edges, printed areas and labels. Record the procedure and observations so another reviewer can understand the result. Avoid treating a photograph or a texture name as evidence of a specific washing performance.",
+            "[GINETEX](https://www.ginetex.net/en/care-labelling/) explains that care guidance needs to consider the relevant parts of the textile article, including finishing and accessories. For a two-layer blanket, therefore, review care for the combined product rather than copying an instruction from one fabric. Confirm the final wording, symbols and destination-market requirements with the responsible parties."
+          ]
+        },
+        {
+          "heading": "Choose packaging with a physical mock-up",
+          "paragraphs": [
+            "A belly band exposes more fabric for viewing and touching, but it needs a separate plan for keeping the item protected in storage and delivery. A bag encloses the article, while a box gives more surface for presentation and occupies its own space. Compare the actual formats for your retail process rather than assuming one format is always more premium or economical.",
+            "Check the fold, label visibility, barcode position, opening experience and ease of repacking. If compression is proposed, inspect the real sample after unpacking before approving that packing method. Measure the final packed unit and carton rather than estimating them from an unwrapped sample.",
+            "For parcel shipments, occupied space can affect the charged weight: [FedEx’s dimensional-weight explanation](https://www.fedex.com/en-us/shipping/packaging/what-is-dimensional-weight.html) describes comparing dimensional and actual package weight. Confirm the applicable carrier, service and rating basis for your route. A packed-volume comparison is useful; it is not a freight quotation."
+          ]
+        },
+        {
+          "heading": "Approve a collection that can be reproduced",
+          "paragraphs": [
+            "Keep a simple record for every selected item: approved sample, composition, layer details, dimensions, finish, artwork and packing revision. Request any alternative construction or packaging as a separate option. This helps you see what changes in the product and what changes in the commercial offer, while keeping the collection’s visual direction coherent."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Xunchi Textiles — Product catalog and blanket families",
+          "url": "https://xunchitextile.com/products"
+        },
+        {
+          "title": "GINETEX — Principles of care labelling",
+          "url": "https://www.ginetex.net/en/care-labelling/"
+        },
+        {
+          "title": "FedEx — What is dimensional weight?",
+          "url": "https://www.fedex.com/en-us/shipping/packaging/what-is-dimensional-weight.html"
+        }
+      ],
+      "cta": "Build your shortlist from [Xunchi’s image catalog](https://xunchitextile.com/products), then [contact our team](https://xunchitextile.com/#contact) with the preferred construction, size, quantity, packaging and destination. We can review custom and private-label requirements and prepare a project-specific quotation.",
+      "disclosure": "Prepared with AI assistance for Xunchi Textiles. Educational examples are illustrative; standards are referenced through their public descriptions.",
+      "published": "2026-10-17"
+    }
+  ]
+}

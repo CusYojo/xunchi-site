@@ -31,7 +31,9 @@ test('all 24 core pages have self canonicals and reciprocal six-language alterna
 test('sitemap contains exactly the final canonical URLs and robots exposes it', () => {
   const sitemap = fs.readFileSync(path.join(root, 'sitemap.xml'), 'utf8');
   const urls = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m => m[1]);
-  const expected = languages.flatMap(lang => routes.map(route => urlFor(lang, route)));
+  const articles = JSON.parse(fs.readFileSync(path.join(root, 'seo/outreach/articles.json'), 'utf8')).articles;
+  const expected = languages.flatMap(lang => routes.map(route => urlFor(lang, route))).concat(
+    `${domain}/resources/`, ...articles.map(a => `${domain}/resources/${a.slug}`));
   assert.deepEqual(urls.sort(), expected.sort());
   assert.match(fs.readFileSync(path.join(root, 'robots.txt'), 'utf8'), /Sitemap: https:\/\/xunchitextile.com\/sitemap.xml/);
 });

@@ -1,0 +1,100 @@
+#!/usr/bin/env python3
+"""Render original buyer articles and a public RSS feed; share existing site styling."""
+import html
+import json
+from pathlib import Path
+import re
+import xml.etree.ElementTree as ET
+
+ROOT = Path(__file__).resolve().parents[1]
+SITE = 'https://xunchitextile.com'
+e = lambda s: html.escape(str(s), quote=True)
+
+
+def rich(text):
+    """Only explicit HTTPS Markdown links are rendered; other content remains text."""
+    parts, last = [], 0
+    for match in re.finditer(r'\[([^\]]+)\]\((https://[^\s)]+)\)', text):
+        parts += [e(text[last:match.start()]), f'<a class="text-link" href="{e(match[2])}">{e(match[1])}</a>']
+        last = match.end()
+    return ''.join(parts) + e(text[last:])
+
+
+def article_body(article):
+    output = []
+    for section in article['sections']:
+        body = ''.join(f'<p>{rich(p)}</p>' for p in section.get('paragraphs', []))
+        if section.get('bullets'):
+            body += '<ul>' + ''.join(f'<li>{rich(p)}</li>' for p in section['bullets']) + '</ul>'
+        output.append(f'<section class="seo-copy"><h2>{e(section["heading"])}</h2>{body}</section>')
+    references = ''.join(f'<li><a class="text-link" href="{e(s["url"])}">{e(s["title"])}</a></li>' for s in article['sources'])
+    return ''.join(output) + f'<section class="seo-copy"><h2>References</h2><ul>{references}</ul><p>{rich(article["cta"])}</p></section>'
+
+
+def page(title, description, route, body, organization, article=None):
+    source = (ROOT / 'factory.html').read_text()
+    header = re.search(r'<header class="site-header">[\s\S]*?</header>', source)[0]
+    header = re.sub(r'<details class="language-switcher">[\s\S]*?</details>', '', header)
+    header = header.replace(' class="active"', '')
+    for filename in ['index.html', 'factory.html', 'products.html']:
+        header = header.replace(f'href="{filename}', f'href="/{filename}')
+    header = header.replace('src="assets/', 'src="/assets/').replace('href="#contact"', 'href="/#contact"')
+    graph = [organization, {'@type': 'WebPage', '@id': SITE + route + '#webpage', 'url': SITE + route,
+                           'name': title, 'description': description, 'inLanguage': 'en',
+                           'about': {'@id': SITE + '/#organization'}}]
+    if article:
+        graph.append({'@type': 'Article', '@id': SITE + route + '#article', 'headline': title,
+                      'description': description, 'inLanguage': 'en', 'datePublished': article['published'],
+                      'dateModified': article['published'], 'author': {'@id': SITE + '/#organization'},
+                      'publisher': {'@id': SITE + '/#organization'}, 'mainEntityOfPage': {'@id': SITE + route + '#webpage'}})
+    schema = json.dumps({'@context': 'https://schema.org', '@graph': graph}, ensure_ascii=False).replace('<', '\\u003c')
+    languages = ' · '.join(f'<a href="/{lang}/" lang="{lang}">{label}</a>' for lang, label in
+                           [('de', 'Deutsch'), ('fr', 'Français'), ('es', 'Español'), ('ja', '日本語'), ('ko', '한국어')])
+    disclosure = f'<p class="muted">{e(article["disclosure"])}</p>' if article else ''
+    return f'''<!doctype html>
+<html lang="en"><head><meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>{e(title)} | Xunchi Textiles</title><meta name="description" content="{e(description)}" />
+<meta name="robots" content="index,follow,max-image-preview:large" /><link rel="canonical" href="{SITE}{route}" />
+<meta property="og:type" content="{'article' if article else 'website'}" /><meta property="og:title" content="{e(title)}" />
+<meta property="og:description" content="{e(description)}" /><meta property="og:url" content="{SITE}{route}" />
+<meta property="og:image" content="{SITE}/assets/img/factory.png" /><meta property="og:site_name" content="Xunchi Textiles" />
+<meta name="twitter:card" content="summary_large_image" /><meta name="twitter:title" content="{e(title)}" />
+<meta name="twitter:description" content="{e(description)}" /><meta name="twitter:image" content="{SITE}/assets/img/factory.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" /><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;700&amp;family=Manrope:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/styles.css?v=6" /><link rel="alternate" type="application/rss+xml" title="Xunchi buyer resources" href="/resources/feed.xml" />
+<script type="application/ld+json">{schema}</script></head><body class="localized-page">{header}
+<main><section class="hero seo-hero"><div class="hero-overlay"></div><div class="container hero-content">
+<p class="kicker">Xunchi Textiles · Buyer resources</p><h1>{e(title)}</h1><p class="lead">{e(description)}</p></div></section>
+<div class="container"><article class="seo-copy">{disclosure}{body}</article>
+<nav class="seo-related" aria-label="Buyer resources"><a class="text-link" href="/resources/">All buyer resources →</a><a class="text-link" href="/custom-blanket-manufacturing.html">Custom blanket buyer guide →</a><a class="text-link" href="/#contact">Contact Xunchi →</a></nav>
+<p>Company information in other languages: {languages}</p></div></main>
+<footer class="footer"><div class="container footer-inner"><span>© <span id="year">2026</span> Xunchi Textiles</span><span>Shaoxing Xunchi Textiles Co., Ltd</span></div></footer><script src="/script.js?v=6" defer></script></body></html>'''
+
+
+def build(organization):
+    articles = json.loads((ROOT / 'seo/outreach/articles.json').read_text())['articles']
+    folder = ROOT / 'resources'
+    folder.mkdir(exist_ok=True)
+    cards, urls = [], [SITE + '/resources/']
+    rss = ET.Element('rss', {'version': '2.0'})
+    channel = ET.SubElement(rss, 'channel')
+    for tag, value in [('title', 'Xunchi Textiles buyer resources'), ('link', SITE + '/resources/'),
+                       ('description', 'Practical blanket sourcing, specifications and private-label guides.'), ('language', 'en')]:
+        ET.SubElement(channel, tag).text = value
+    for article in articles:
+        if not re.fullmatch(r'[a-z0-9]+(?:-[a-z0-9]+)*', article['slug']):
+            raise ValueError('Invalid article slug')
+        route = '/resources/' + article['slug']
+        body = f'<p>Published by Xunchi Textiles · <time datetime="{article["published"]}">{article["published"]}</time></p><p>{rich(article["intro"])}</p>' + article_body(article)
+        (folder / (article['slug'] + '.html')).write_text(page(article['title'], article['description'], route, body, organization, article))
+        cards.append(f'<section class="seo-copy"><h2><a class="text-link" href="/resources/{article["slug"]}.html">{e(article["title"])}</a></h2><p>{e(article["description"])}</p></section>')
+        item = ET.SubElement(channel, 'item')
+        for tag, value in [('title', article['title']), ('link', SITE + route), ('guid', SITE + route),
+                           ('description', article['intro'])]:
+            ET.SubElement(item, tag).text = value
+        urls.append(SITE + route)
+    (folder / 'index.html').write_text(page('Blanket sourcing resources', 'Practical guides to blanket specifications, private-label sampling and retail presentation, published by Xunchi Textiles in Shaoxing, China.', '/resources/', ''.join(cards), organization))
+    ET.indent(rss, space='  ')
+    ET.ElementTree(rss).write(folder / 'feed.xml', encoding='utf-8', xml_declaration=True)
+    return urls

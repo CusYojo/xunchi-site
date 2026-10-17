@@ -217,6 +217,7 @@ def update_english(data, page):
     else:
         extra = '<h2 class="section-title">Preparing a custom blanket order?</h2><p>Compare materials, prepare your specification and learn what to confirm before approving a sample.</p>'
     extra += '<p><a class="text-link" href="/custom-blanket-manufacturing.html">Custom blanket manufacturing &amp; private label buyer guide →</a></p>'
+    extra += '<p><a class="text-link" href="/resources/">Blanket sourcing articles and sample-approval checklists →</a></p>'
     text = text.replace('<section id="contact"', block + '<section class="section"><div class="container">' + extra + '</div></section><!-- END SEO CONTENT -->\n<section id="contact"')
     text = text.replace('styles.css?v=5', 'styles.css?v=6').replace('script.js?v=5', 'script.js?v=6')
     target.write_text(text)
@@ -239,9 +240,12 @@ def main():
                 folder = ROOT if lang == 'en' else ROOT / lang
                 folder.mkdir(exist_ok=True)
                 (folder / (ROUTES[page] + '.html' if ROUTES[page] else 'index.html')).write_text(render(data, page))
-    entries = '\n'.join(f'  <url><loc>{url(lang, page)}</loc></url>' for lang in LANGS for page in ROUTES)
+    from build_outreach import build
+    resource_urls = build(organization())
+    urls = [url(lang, page) for lang in LANGS for page in ROUTES] + resource_urls
+    entries = '\n'.join(f'  <url><loc>{target}</loc></url>' for target in urls)
     (ROOT / 'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + entries + '\n</urlset>\n')
-    print('Built 24 core pages and sitemap. English layouts preserved.')
+    print('Built 24 core pages, buyer resources and sitemap. English layouts preserved.')
 
 
 if __name__ == '__main__':

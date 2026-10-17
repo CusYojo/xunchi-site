@@ -1,0 +1,29 @@
+{
+  "status": "prepared_not_registered",
+  "name": "Shaoxing Xunchi Textiles Co., Ltd",
+  "brand": "Xunchi Textiles",
+  "chineseName": "绍兴迅驰纺织品有限公司",
+  "website": "https://xunchitextile.com/",
+  "headline": "Blanket and home textile manufacturer in Shaoxing, China",
+  "description": "Xunchi Textiles is a blanket and home textile manufacturer established in 2010 in Shaoxing, Zhejiang, China. We support wholesale collections, custom product development, buyer-specific labels and packaging. Our product families include flannel, sherpa, polar fleece, coral fleece and double-ply blankets, picnic mats and related home textiles. The company has weaving, dyeing and ready-made workshops in Shaoxing, near Ningbo and Shanghai ports. Buyers can review our factory photographs, product catalog and practical sourcing guides on our official website. For a project quotation, send the intended use, fiber composition, weight in g/m², dimensions, quantity, artwork, packaging and destination. Product specifications, minimum quantities, sample costs and delivery schedules are confirmed for each project. Sales communication is available in English and Chinese.",
+  "founded": 2010,
+  "country": "China",
+  "city": "Shaoxing, Zhejiang",
+  "officeAddress": "Room 704, Huaxin Building, Paojiang, Shaoxing, Zhejiang, China",
+  "factoryAddress": "No. 8 Sanjiang East Road, Paojiang, Shaoxing, Zhejiang, China",
+  "phone": "+8657588172981",
+  "publicSalesContacts": [
+    {"name": "Leila Wang", "email": "xunwzy@zjxcfzp.com"},
+    {"name": "Alisa Ping", "email": "xunpwy@zjxcfzp.com"}
+  ],
+  "specialties": ["Blankets", "Home textiles", "Custom blanket manufacturing", "Private label blankets", "Flannel blankets", "Sherpa blankets", "Polar fleece blankets", "Coral fleece blankets", "Double-ply blankets", "Picnic mats"],
+  "publicRecords": [{
+    "title": "Messe Frankfurt official 2026 Intertextile Shanghai Home Textiles Spring exhibitor directory",
+    "url": "https://intertextile-shanghai-hometextiles-spring.hk.messefrankfurt.com/content/dam/messefrankfurt-redaktion/intertextile_shanghai_hometextiles_spring/download/ITSHS26-ExhibitorList-MF-byCompanyName-0306.pdf",
+    "asOf": "2026-03-06",
+    "listedName": "Shaoxing Xunchi Textile Co Ltd / 绍兴迅驰纺织品有限公司",
+    "scope": "An official exhibitor listing; not a product certification or organizer endorsement."
+  }],
+  "suppliedAssets": ["assets/img/logo.png", "assets/img/factory.png", "assets/img/factory/img_fac0.jpg"],
+  "registrationStillNeeds": ["An account email address controlled by the business", "The actual authorized representative where required", "Any mandatory platform-specific company identification", "User completion of new credentials and any required verification or agreement acceptance"]
+}
