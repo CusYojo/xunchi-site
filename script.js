@@ -1,8 +1,40 @@
 (() => {
-  const gallery = Array.isArray(window.__GALLERY__) ? window.__GALLERY__ : [];
+  const sourceGallery = Array.isArray(window.__GALLERY__) ? window.__GALLERY__ : [];
+  const gallery = [...new Map(sourceGallery.map(item => [item.src, item])).values()];
   const grid = document.getElementById('grid');
   const searchInput = document.getElementById('search-input');
   const THUMB_BASE_PATH = 'assets/img/product-thumbs/';
+  const PAGE_SIZE = 24;
+  let currentItems = [];
+  let renderedCount = 0;
+  let yearNotice = '';
+  let pagination, resultCount, moreButton;
+  const updatePagination = () => {
+    if (!grid || grid.dataset.limit) return;
+    if (!pagination) {
+      pagination = document.createElement('div');
+      pagination.className = 'catalog-progress';
+      resultCount = document.createElement('p');
+      resultCount.id = 'catalog-results';
+      resultCount.className = 'catalog-result-count';
+      resultCount.setAttribute('role', 'status');
+      resultCount.setAttribute('aria-live', 'polite');
+      moreButton = document.createElement('button');
+      moreButton.id = 'catalog-more';
+      moreButton.type = 'button';
+      moreButton.className = 'btn btn-ghost';
+      moreButton.addEventListener('click', () => {
+        const firstNew = renderedCount;
+        buildTiles(currentItems, true);
+        grid.children[firstNew]?.focus({ preventScroll: true });
+      });
+      pagination.append(resultCount, moreButton);
+      grid.after(pagination);
+    }
+    resultCount.textContent = `Showing ${renderedCount} of ${currentItems.length} products.${yearNotice ? ` ${yearNotice}` : ''}`;
+    moreButton.hidden = renderedCount >= currentItems.length;
+    moreButton.textContent = `Show ${Math.min(PAGE_SIZE, currentItems.length - renderedCount)} more products`;
+  };
 
   // State for filters
   let activeFilters = new Set(['all']);
@@ -76,59 +108,37 @@
     return item.src;
   };
 
-  // Check if an item matches current filters
-  const matchesFilter = (item) => {
-    // 1. Search Check
-    if (searchTerm) {
-      const haystack = [
-        getDisplayTitle(item),
-        getCategoryLabel(classify(item)),
-        item.title || ''
-      ].join(' ').toLowerCase();
-
-      if (!haystack.includes(searchTerm)) {
-        return false;
-      }
-    }
-
-    // 2. Year Check
-    if (activeYear !== 'all') {
-      if (String(item.year) !== activeYear) {
-        return false;
-      }
-    }
-
-    // 3. Category Check
-    if (activeFilters.has('all')) return true;
-    const cat = classify(item);
-    return activeFilters.has(cat);
-  };
-
-  const buildTiles = (items) => {
+  const buildTiles = (items, append = false, notice = '') => {
     if (!grid) return;
-    grid.innerHTML = '';
+    if (!append) {
+      grid.querySelectorAll('.reveal').forEach(el => io?.unobserve(el));
+      grid.replaceChildren();
+      currentItems = items;
+      renderedCount = 0;
+      yearNotice = notice;
+    }
 
     // Check for data-limit attribute (for Homepage Showcase)
     const limit = grid.dataset.limit ? parseInt(grid.dataset.limit, 10) : null;
-    let displayItems = items;
-
-    if (limit && limit > 0) {
-      displayItems = items.slice(0, limit);
-    }
+    const start = renderedCount;
+    const end = limit && limit > 0 ? Math.min(limit, items.length) : Math.min(start + PAGE_SIZE, items.length);
+    const displayItems = items.slice(start, end);
+    renderedCount = end;
+    updatePagination();
 
     // If empty
     if (displayItems.length === 0) {
       grid.innerHTML = `<div style="grid-column: 1/-1; text-align: center; padding: 60px 20px; color: var(--text-light);">
-        <p style="font-size: 18px; margin-bottom: 16px;">Due to copyright protection, some exclusive designs are not displayed publicly.</p>
+        <p style="font-size: 18px; margin-bottom: 16px;">No products match your search or filters.</p>
         <a href="#contact" class="btn btn-primary">Contact us for full catalog</a>
       </div>`;
       return;
     }
 
-    displayItems.forEach((item, idx) => {
-      // Find original index in full gallery for lightbox to work correctly with full list?
-      // Actually, for lightbox, we usually want to scroll through the *filtered* list.
-      // So let's pass the 'displayItems' to the lightbox, but we need to know WHICH item index in 'displayItems' was clicked.
+    const fragment = document.createDocumentFragment();
+    const newTiles = [];
+    displayItems.forEach((item, offset) => {
+      const idx = start + offset;
 
       const type = classify(item);
       const displayTitle = getDisplayTitle(item);
@@ -141,7 +151,7 @@
 
       el.innerHTML = `
         <span class="badge">${getCategoryLabel(type)}</span>
-        <img src="${thumbSrc}" alt="${getDisplayAlt(item)}" loading="lazy" decoding="async" />
+        <img src="${thumbSrc}" alt="${getDisplayAlt(item)}" width="480" height="320" loading="lazy" decoding="async" />
         <div class="meta">
           <strong>${displayTitle}</strong>
           <span>${item.year || ''}</span>
@@ -151,17 +161,20 @@
       const tileImg = el.querySelector('img');
       if (tileImg && thumbSrc !== item.src) {
         tileImg.addEventListener('error', () => {
-          tileImg.src = item.src;
+          tileImg.src = `data:image/svg+xml,${encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" width="480" height="320"><rect width="480" height="320" fill="#f2f1ee"/><text x="240" y="165" text-anchor="middle" fill="#666" font-family="sans-serif" font-size="18">Preview unavailable</text></svg>')}`;
+          el.classList.add('preview-unavailable');
         }, { once: true });
       }
 
       // Pass the CURRENT filtered list to the lightbox
-      el.addEventListener('click', () => openLightbox(displayItems, idx));
-      grid.appendChild(el);
+      el.addEventListener('click', () => openLightbox(limit ? items.slice(0, limit) : items, idx));
+      fragment.appendChild(el);
+      newTiles.push(el);
     });
 
-    // hook new tiles into reveal observer
-    revealObserve();
+    grid.appendChild(fragment);
+    // Observe only the new tiles; existing cards keep their image and focus state.
+    revealObserve(newTiles);
   };
 
   const CATEGORY_PRIORITY = [
@@ -192,7 +205,7 @@
   // If "All" years/categories: Group by Category Priority, then Year Desc.
   // Else: Just Year Desc.
   const sortItems = (items) => {
-    return items.sort((a, b) => {
+    return [...items].sort((a, b) => {
       // 1. If "All Categories" is active, prioritize by Category Order
       if (activeFilters.has('all')) {
         const idxA = CATEGORY_PRIORITY.indexOf(a.category);
@@ -248,9 +261,6 @@
 
         if (fallback) {
           effectiveYear = String(fallback);
-          console.log(`Fallback: No items for ${activeYear}, showing ${effectiveYear}`);
-          // Optional: Update UI to show we fell back?
-          // For now, silent fallback as requested ("User just sees photos")
         } else {
           // If no previous year (e.g. we are at oldest), maybe show *any* newest?
           // Or just let it be empty. Requirement said "Show previous", if undefined, maybe Show Newest?
@@ -290,7 +300,8 @@
     });
 
     const sorted = sortItems(filtered);
-    buildTiles(sorted);
+    const notice = effectiveYear !== activeYear ? `No products match ${activeYear}; showing the ${effectiveYear} collection instead.` : '';
+    buildTiles(sorted, false, notice);
   };
 
   // ----- Lightbox -----
@@ -303,6 +314,20 @@
   let currentList = [];
   let currentIndex = 0;
   let lightboxRequestId = 0;
+  let pendingImage;
+  let previousFocus;
+  let previousOverflow = '';
+  let backgroundState = [];
+  const invalidateImage = () => {
+    lightboxRequestId += 1;
+    if (pendingImage) { pendingImage.onload = null; pendingImage.onerror = null; }
+    pendingImage = null;
+  };
+  const toggleZoom = () => {
+    const zoomed = lbImg.classList.toggle('is-zoom');
+    zoomBtn?.setAttribute('aria-pressed', String(zoomed));
+    lbImg.parentElement?.classList.toggle('is-zoomed', zoomed);
+  };
 
   const setImage = (list, index) => {
     currentList = list;
@@ -311,11 +336,15 @@
 
     if (!item) return;
 
-    lightboxRequestId += 1;
+    invalidateImage();
+    lbImg.onload = null;
+    lbImg.onerror = null;
     const requestId = lightboxRequestId;
     const thumbSrc = getThumbnailSrc(item);
 
     lbImg.classList.remove('is-zoom');
+    lbImg.parentElement?.classList.remove('is-zoomed');
+    zoomBtn?.setAttribute('aria-pressed', 'false');
     lbImg.alt = getDisplayAlt(item);
     lbCap.textContent = getDisplayTitle(item);
     dl.href = item.src;
@@ -323,17 +352,15 @@
     if (thumbSrc && thumbSrc !== item.src) {
       lbImg.src = thumbSrc;
       const fullImage = new Image();
+      pendingImage = fullImage;
       fullImage.decoding = 'async';
       fullImage.onload = () => {
-        if (requestId === lightboxRequestId) {
+        if (requestId === lightboxRequestId && lb.classList.contains('is-open')) {
           lbImg.src = item.src;
         }
       };
-      fullImage.onerror = () => {
-        if (requestId === lightboxRequestId) {
-          lbImg.src = item.src;
-        }
-      };
+      // Keep the usable local preview if the original is slow or unavailable.
+      fullImage.onerror = () => {};
       fullImage.src = item.src;
       return;
     }
@@ -342,22 +369,33 @@
   };
 
   const openLightbox = (list, index) => {
-    setImage(list, index);
+    if (!lb || !lbImg) return;
+    previousFocus = document.activeElement;
+    previousOverflow = document.documentElement.style.overflow;
+    backgroundState = Array.from(document.body.children).filter(el => el !== lb && el.tagName !== 'SCRIPT').map(el => ({ el, inert: el.inert }));
+    backgroundState.forEach(({ el }) => { el.inert = true; });
     lb.classList.add('is-open');
+    setImage(list, index);
     lb.setAttribute('aria-hidden', 'false');
     document.documentElement.style.overflow = 'hidden';
+    lb.querySelector('button[data-close]')?.focus();
   };
 
   const closeLightbox = () => {
+    invalidateImage();
     lb.classList.remove('is-open');
     lb.setAttribute('aria-hidden', 'true');
-    document.documentElement.style.overflow = '';
+    document.documentElement.style.overflow = previousOverflow;
+    backgroundState.forEach(({ el, inert }) => { el.inert = inert; });
+    previousFocus?.focus({ preventScroll: true });
   };
 
   const prev = () => setImage(currentList, currentIndex - 1);
   const next = () => setImage(currentList, currentIndex + 1);
 
   if (lb) {
+    lb.setAttribute('aria-modal', 'true');
+    zoomBtn?.setAttribute('aria-pressed', 'false');
     lb.addEventListener('click', (e) => {
       const t = e.target;
       if (t && t.hasAttribute && t.hasAttribute('data-close')) closeLightbox();
@@ -365,26 +403,36 @@
     document.querySelector('[data-prev]')?.addEventListener('click', prev);
     document.querySelector('[data-next]')?.addEventListener('click', next);
 
-    zoomBtn?.addEventListener('click', () => lbImg.classList.toggle('is-zoom'));
-    lbImg?.addEventListener('click', () => lbImg.classList.toggle('is-zoom'));
+    zoomBtn?.addEventListener('click', toggleZoom);
+    lbImg?.addEventListener('click', toggleZoom);
 
     document.addEventListener('keydown', (e) => {
       if (!lb.classList.contains('is-open')) return;
-      if (e.key === 'Escape') closeLightbox();
-      if (e.key === 'ArrowLeft') prev();
-      if (e.key === 'ArrowRight') next();
+      if (e.key === 'Escape') { e.preventDefault(); closeLightbox(); }
+      if (e.key === 'ArrowLeft') { e.preventDefault(); prev(); }
+      if (e.key === 'ArrowRight') { e.preventDefault(); next(); }
+      if (e.key === 'Tab') {
+        const controls = Array.from(lb.querySelectorAll('button:not([disabled]), a[href]')).filter(el => el.getClientRects().length);
+        const first = controls[0], last = controls[controls.length - 1];
+        if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last?.focus(); }
+        else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first?.focus(); }
+      }
     });
 
     // touch swipe
     let x0 = null;
+    let y0 = null;
     lbImg.addEventListener('touchstart', (e) => {
       x0 = e.touches?.[0]?.clientX ?? null;
+      y0 = e.touches?.[0]?.clientY ?? null;
     }, { passive: true });
     lbImg.addEventListener('touchend', (e) => {
       const x1 = e.changedTouches?.[0]?.clientX ?? null;
-      if (x0 == null || x1 == null) return;
+      const y1 = e.changedTouches?.[0]?.clientY ?? null;
+      if (x0 == null || x1 == null || y0 == null || y1 == null) return;
       const dx = x1 - x0;
-      if (Math.abs(dx) > 40) (dx > 0 ? prev : next)();
+      const dy = y1 - y0;
+      if (!lbImg.classList.contains('is-zoom') && Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy)) (dx > 0 ? prev : next)();
       x0 = null;
     }, { passive: true });
   }
@@ -420,6 +468,7 @@
       const f = c.dataset.filter;
       const isActive = activeFilters.has(f);
       c.classList.toggle('is-active', isActive);
+      c.setAttribute('aria-pressed', String(isActive));
     });
   };
 
@@ -438,6 +487,7 @@
       const y = c.dataset.year;
       const isActive = (y === activeYear);
       c.classList.toggle('is-active', isActive);
+      c.setAttribute('aria-pressed', String(isActive));
     });
   };
 
@@ -445,37 +495,66 @@
 
   // ----- Search -----
   if (searchInput) {
+    let searchTimer;
     searchInput.addEventListener('input', (e) => {
-      searchTerm = e.target.value.toLowerCase().trim();
-      updateGrid();
+      clearTimeout(searchTimer);
+      searchTimer = setTimeout(() => {
+        searchTerm = e.target.value.toLowerCase().trim();
+        updateGrid();
+      }, 180);
     });
   }
 
   // ----- Reveal animations -----
   let io;
-  const revealObserve = () => {
-    if (io) io.disconnect();
-    const els = document.querySelectorAll('.reveal');
-    io = new IntersectionObserver((entries) => {
-      entries.forEach(en => {
-        if (en.isIntersecting) en.target.classList.add('is-in');
+  const observed = new WeakSet();
+  const revealObserve = (root = document) => {
+    const els = Array.isArray(root) ? root : root.querySelectorAll('.reveal:not(.is-in)');
+    const reducedMotion = window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
+    if (!('IntersectionObserver' in window) || reducedMotion) {
+      els.forEach(el => { el.classList.add('is-in'); el.classList.remove('reveal-pending'); });
+      return;
+    }
+    if (!io) io = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (!entry.isIntersecting) return;
+        entry.target.classList.add('is-in');
+        entry.target.classList.remove('reveal-pending');
+        io.unobserve(entry.target);
       });
-    }, { threshold: 0.12, rootMargin: '0px 0px -10% 0px' });
-    els.forEach(el => io.observe(el));
+    }, { threshold: 0.08, rootMargin: '0px' });
+    els.forEach(el => {
+      if (observed.has(el)) return;
+      const bounds = el.getBoundingClientRect();
+      const viewportHeight = window.innerHeight || document.documentElement.clientHeight || 800;
+      if (bounds.top < viewportHeight && bounds.bottom > 0) {
+        el.classList.add('is-in'); el.classList.remove('reveal-pending'); io.unobserve(el);
+      } else if (!observed.has(el)) {
+        observed.add(el); el.classList.add('reveal-pending'); io.observe(el);
+      }
+    });
   };
 
   // ----- Mobile nav -----
   const header = document.querySelector('.site-header');
   const toggle = document.querySelector('.nav-toggle');
   if (toggle && header) {
-    toggle.addEventListener('click', () => {
-      const open = header.classList.toggle('is-open');
-      toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    const nav = header.querySelector('.nav');
+    if (nav && !nav.id) nav.id = 'site-nav';
+    if (nav) toggle.setAttribute('aria-controls', nav.id);
+    const setMenu = open => {
+      header.classList.toggle('is-open', open);
+      toggle.setAttribute('aria-expanded', String(open));
+      toggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+    };
+    setMenu(false);
+    toggle.addEventListener('click', () => setMenu(!header.classList.contains('is-open')));
+    document.querySelectorAll('.nav a').forEach(a => a.addEventListener('click', () => setMenu(false)));
+    document.addEventListener('click', event => { if (!header.contains(event.target)) setMenu(false); });
+    document.addEventListener('keydown', event => {
+      if (event.key === 'Escape' && header.classList.contains('is-open')) { setMenu(false); toggle.focus(); }
     });
-    document.querySelectorAll('.nav a').forEach(a => a.addEventListener('click', () => {
-      header.classList.remove('is-open');
-      toggle.setAttribute('aria-expanded', 'false');
-    }));
+    window.matchMedia?.('(min-width: 901px)').addEventListener?.('change', event => { if (event.matches) setMenu(false); });
   }
 
   // footer year
@@ -484,51 +563,20 @@
 
   // init
   // Sort gallery initially
-  gallery.sort((a, b) => (parseInt(b.year) || 0) - (parseInt(a.year) || 0));
-  buildTiles(gallery); // Initial build with full gallery
+  const initialItems = [...gallery].sort((a, b) => (parseInt(b.year) || 0) - (parseInt(a.year) || 0));
+  buildTiles(initialItems); // Initial build with full gallery
   revealObserve();
 
-  // ----- Homepage Rotation Logic -----
-  // Check if we are on the homepage showcase (has data-limit)
-  const isShowcase = grid && grid.dataset.limit;
-  if (isShowcase) {
-    let showcaseInterval;
-
-    // Function to refresh showcase products
-    const refreshShowcase = () => {
-      const shuffled = [...gallery].sort(() => 0.5 - Math.random());
+  // Homepage images change only when requested, keeping reading and network traffic stable.
+  if (grid?.dataset.limit) {
+    document.getElementById('refresh-showcase')?.addEventListener('click', () => {
+      const shuffled = [...gallery];
+      for (let i = shuffled.length - 1; i > 0; i -= 1) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];
+      }
       buildTiles(shuffled);
-
-      // Slow down animation for showcase tiles
-      const tiles = grid.querySelectorAll('.tile');
-      tiles.forEach(t => {
-        t.style.transition = 'all 1.5s ease-in-out';
-      });
-    };
-
-    const startRotation = () => {
-      showcaseInterval = setInterval(refreshShowcase, 9000); // 9s interval
-    };
-
-    // Start rotation
-    startRotation();
-
-    // Manual refresh button
-    const refreshBtn = document.getElementById('refresh-showcase');
-    if (refreshBtn) {
-      refreshBtn.addEventListener('click', () => {
-        // Clear existing interval
-        clearInterval(showcaseInterval);
-        // Immediately refresh
-        refreshShowcase();
-        // Restart rotation timer
-        startRotation();
-      });
-    }
-
-    // Optional: Pause on hover? User didn't ask, but good UX.
-    // grid.addEventListener('mouseenter', () => clearInterval(showcaseInterval));
-    // grid.addEventListener('mouseleave', startRotation);
+    });
   }
 
   // ----- Copy to clipboard (Robust) -----
