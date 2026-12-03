@@ -96,25 +96,17 @@ def schema(data, page, faqs):
             {'@type': 'ListItem', 'position': 1, 'name': data['nav']['home'], 'item': url(data['lang'], 'home')},
             {'@type': 'ListItem', 'position': 2, 'name': data['nav'][page], 'item': url(data['lang'], page)}]})
     if page == 'products':
-        items = []
-        for idx, family in enumerate(content['families'], 1):
-            product_url = (f'{SITE}/products?category={family["key"]}'
-                           if data['lang'] == 'en' else url(data['lang'], 'products') + f'#{family["key"]}')
-            items.append({
-                '@type': 'ListItem',
-                'position': idx,
-                'item': {
-                    '@type': 'Product',
-                    'name': family['name'],
-                    'description': family['description'],
-                    'image': f'{SITE}/assets/img/product-thumbs/{PHOTOS[family["key"]]}',
-                    'url': product_url,
-                    'brand': {'@id': SITE + '/#organization'},
-                    'manufacturer': {'@id': SITE + '/#organization'}
-                }
-            })
-        graph.append({'@type': 'ItemList', '@id': url(data['lang'], page) + '#families',
-                      'name': content['heading'], 'itemListElement': items})
+        collection_url = url(data['lang'], 'products')
+        list_id = collection_url + '#families'
+        webpage['mainEntity'] = {'@id': list_id}
+        graph.append({'@type': 'ItemList', '@id': list_id, 'name': content['heading'],
+                      'itemListElement': [
+                          {'@type': 'ListItem', 'position': idx, 'name': family['name'],
+                           'description': family['description'],
+                           'image': f'{SITE}/assets/img/product-thumbs/{PHOTOS[family["key"]]}',
+                           'url': collection_url + f'#{family["key"]}'}
+                          for idx, family in enumerate(content['families'], 1)
+                      ]})
     if faqs:
         graph.append({'@type': 'FAQPage', '@id': url(data['lang'], page) + '#faq', 'inLanguage': data['lang'],
                       'mainEntity': [{'@type': 'Question', 'name': f['q'],
@@ -252,9 +244,41 @@ def render(data, page):
 '''
 
 
+def showcase_cards():
+    gallery = (ROOT / 'home-gallery.js').read_text()
+    selection = re.search(r'window\.__GALLERY__\s*=\s*(\[[\s\S]*\]);', gallery)
+    if selection is None:
+        raise ValueError('Invalid homepage gallery source')
+    curated = {item['src']: item for item in json.loads(selection[1])}
+    labels = {'double-ply': 'Double Ply Blanket', 'flannel': 'Flannel Blanket',
+              'composite-blanket': 'Composite Blanket', 'jacquard-polar-fleece': 'Jacquard Polar Fleece Blanket'}
+    cards = []
+    for item in list(curated.values())[:5]:
+        category = item['category']
+        label = labels.get(category, category.replace('-', ' ').title())
+        anchor = category if category in PHOTOS else 'product-families'
+        catalogue = f'{href("en", "products")}?category={category}#{anchor}'
+        image = item.get('showcaseImage') or item.get('thumb')
+        if not image:
+            thumb = re.search(r'/img/products/(.+?)\.(?:jpe?g|png|webp)$', item['src'], re.I)
+            image = f'assets/img/product-thumbs/{thumb[1]}.jpg' if thumb else item['src']
+        if not image.startswith(('/', 'https://', 'http://')):
+            image = '/' + image
+        cards.append(f'          <a class="tile" href="{e(catalogue)}">\n'
+                     f'            <img src="{e(image)}" alt="{e(item.get("alt") or label)}" width="480" height="320" loading="lazy" decoding="async" />\n'
+                     f'            <div class="meta"><strong>{e(label)}</strong></div>\n'
+                     '          </a>')
+    return '\n'.join(cards)
+
+
 def update_english(data, page):
     target = ROOT / (ROUTES[page] + '.html' if ROUTES[page] else 'index.html')
     text = target.read_text()
+    if page == 'home':
+        text, count = re.subn(r'(<!-- BEGIN SHOWCASE CARDS -->)[\s\S]*?(<!-- END SHOWCASE CARDS -->)',
+                              lambda match: f'{match[1]}\n{showcase_cards()}\n          {match[2]}', text)
+        if count != 1:
+            raise ValueError('Expected one homepage showcase block')
     content = data['pages'][page]
     text = re.sub(r'<title>.*?</title>', f'<title>{e(content["title"])}</title>', text)
     text = re.sub(r'(<meta name="description"\s+content=")[^"]*', lambda m: m[1] + e(content['description']), text)
@@ -287,7 +311,8 @@ def update_english(data, page):
     extra += '<p><a class="text-link" href="/fabrics-and-textiles.html">Knit fleece fabrics, Shaoxing hub &amp; retail/gift programs →</a></p>'
     extra += '<p><a class="text-link" href="/custom-blanket-manufacturing.html">Custom blanket manufacturing &amp; private label buyer guide →</a></p>'
     extra += '<p><a class="text-link" href="/resources/">Blanket sourcing articles and sample-approval checklists →</a></p>'
-    text = text.replace('<section id="contact"', block + '<section class="section"><div class="container">' + extra + '</div></section><!-- END SEO CONTENT -->\n<section id="contact"')
+    section_id = ' id="product-families"' if page == 'products' else ''
+    text = text.replace('<section id="contact"', block + f'<section{section_id} class="section"><div class="container">' + extra + '</div></section><!-- END SEO CONTENT -->\n<section id="contact"')
     text = re.sub(r'styles\.css(?:\?v=\d+)?', 'styles.css?v=9', text)
     text = re.sub(r'script\.js(?:\?v=\d+)?', 'script.js?v=9', text)
     target.write_text(text)

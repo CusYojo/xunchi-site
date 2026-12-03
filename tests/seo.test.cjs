@@ -89,7 +89,36 @@ test('GEO assets: llms.txt exists and product and fabric pages expose comparison
     const entities = blocks.flatMap(m => { const data = JSON.parse(m[1]); return data['@graph'] || [data]; });
     const itemList = entities.find(e => e['@type'] === 'ItemList');
     assert.ok(itemList && itemList.itemListElement.length === 6, `${lang}/products missing 6-family ItemList`);
+    const collection = entities.find(e => e['@type'] === 'CollectionPage');
+    assert.equal(collection.mainEntity['@id'], itemList['@id']);
+    for (const [i, entry] of itemList.itemListElement.entries()) {
+      assert.equal(entry['@type'], 'ListItem');
+      assert.equal(entry.position, i + 1);
+      assert.ok(entry.name && entry.description && entry.image && entry.url);
+      assert.equal(entry.item?.['@type'], undefined, 'Category lists must name product families');
+      const familyUrl = new URL(entry.url);
+      assert.equal(familyUrl.origin + familyUrl.pathname, urlFor(lang, 'products'));
+      assert.ok(html.includes(`id="${familyUrl.hash.slice(1)}"`), entry.url);
+    }
     const fabricsHtml = read(lang, 'fabrics-and-textiles');
     assert.match(fabricsHtml, /<table class="seo-table">/);
+  }
+});
+
+test('homepage HTML exposes the first five curated showcase images and category links', () => {
+  const source = fs.readFileSync(path.join(root, 'home-gallery.js'), 'utf8');
+  const curated = JSON.parse(source.match(/window\.__GALLERY__\s*=\s*(\[[\s\S]*\]);/)[1]).slice(0, 5);
+  const showcase = read('en', '').match(/<section id="catalog"[\s\S]*?<\/section>/)[0];
+  const cards = [...showcase.matchAll(/<a class="tile" href="([^"]+)">\s*<img src="([^"]+)" alt="([^"]+)"[^>]*>\s*<div class="meta"><strong>([^<]+)<\/strong><\/div>\s*<\/a>/g)];
+  assert.equal(cards.length, 5);
+  for (const [i, [, href, src, alt, caption]] of cards.entries()) {
+    const item = curated[i];
+    const categoryUrl = new URL(href, domain);
+    assert.equal(categoryUrl.pathname, '/products.html');
+    assert.equal(categoryUrl.searchParams.get('category'), item.category);
+    const expectedPhoto = item.showcaseImage || 'assets/img/product-thumbs/' + item.src.split('/img/products/')[1];
+    assert.equal(src, '/' + expectedPhoto);
+    assert.equal(alt, item.alt);
+    assert.ok(caption.trim());
   }
 });

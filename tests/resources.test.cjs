@@ -49,3 +49,11 @@ test('resources have no broken local asset/navigation links and expose the readi
   }
   assert.match(fs.readFileSync(path.join(root, 'index.html'), 'utf8'), /href="\/resources\/"/);
 });
+
+test('the Cloudflare not-found page is noindex and links to the homepage and catalog', () => {
+  const source = fs.readFileSync(path.join(root, '404.html'), 'utf8');
+  assert.match(source, /<meta name="robots" content="noindex"/);
+  assert.match(source, /<h1[^>]*>Page not found<\/h1>/);
+  assert.match(source, /<a[^>]*href="\/"/);
+  assert.match(source, /<a[^>]*href="\/products\.html"/);
+});
