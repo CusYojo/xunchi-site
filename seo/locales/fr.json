@@ -4,6 +4,7 @@
   "nav": {
     "home": "Accueil",
     "products": "Produits",
+    "fabrics": "Tissus & Canaux",
     "factory": "Fabrication",
     "guide": "Guide d’achat",
     "contact": "Contact",
@@ -97,6 +98,18 @@
           "description": "Pour un usage extérieur, étudiez les dimensions, le dessous, le pliage et le transport. Toute propriété technique, notamment la résistance à l’humidité, doit être confirmée pour la version proposée."
         }
       ],
+      "comparisonTable": {
+        "caption": "Tableau comparatif des six familles de produits pour vos demandes de devis",
+        "headers": ["Famille de produits", "Surface et construction", "Usages courants", "Critères à préciser", "Finitions et emballage"],
+        "rows": [
+          ["Couvertures flanelle", "Surface lisse et grattée, adaptée aux motifs imprimés", "Plaids de salon, collections imprimées, cadeaux et voyage", "Composition, g/m², procédé d’impression, dimensions finies", "Ourlet ou surjet ; bandeau, sachet polyéthylène ou compression"],
+          ["Couvertures sherpa", "Aspect bouclé et gonflant, en une ou deux couches", "Collections d’hiver, coffrets cadeaux, literie de saison", "Structure simple ou double couche, envers, g/m², entretien", "Vérifier la tenue du poil et les coutures sur l’échantillon"],
+          ["Couvertures polaires", "Polaire grattée régulière pour un usage quotidien", "Plaids polyvalents, hôtellerie, voyage et opérations promotionnelles", "Composition, g/m², critères de boulochage et de lavage", "Surjet, point fantaisie ou ourlet ; plat ou compressé"],
+          ["Couvertures polaire corail", "Surface dense et pelucheuse à poil doux", "Plaids cocooning, ensembles maison et grande distribution", "Hauteur de poil, composition, g/m², essai sur échantillon", "Bandeau, ruban, sachet PE ou boîte de présentation"],
+          ["Couvertures double épaisseur", "Deux couches assemblées offrant deux faces distinctes", "Couvertures épaisses de détail, gammes à marque propre", "Composition et g/m² par face, assemblage, finition des bords", "Valider le poids fini total et le volume des cartons"],
+          ["Tapis de pique-nique", "Face textile associée à un dessous pour l’extérieur", "Plein air, camping, loisirs et campagnes promotionnelles", "Tissu supérieur, dessous, format ouvert/plié, poignée", "Toute résistance à l’humidité doit être confirmée et testée"]
+        ]
+      },
       "sections": [
         {
           "heading": "Passer des images à une spécification",
@@ -109,6 +122,56 @@
           "paragraphs": [
             "Communiquez la quantité envisagée, le pays de livraison et les exigences de vos clients. Les étiquettes, les consignes d’entretien et les documents d’essai se définissent pour le produit concerné. Vérifiez dans le devis la disponibilité du motif, les options de dimensions et le conditionnement retenu. Vous pourrez ainsi comparer plusieurs propositions à partir des mêmes critères."
           ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Quelles informations envoyer pour obtenir un devis de couvertures ?",
+          "a": "Indiquez la famille de produit, la composition souhaitée, le grammage en g/m², les dimensions finies, la quantité, l’emballage et le pays de livraison. La quantité minimale et les délais sont confirmés pour chaque projet."
+        },
+        {
+          "q": "Xunchi propose-t-il l’impression personnalisée, l’étiquetage privé et la mise sous vide ?",
+          "a": "Oui. Xunchi prend en charge les étiquettes de marque, l’emballage sur mesure et le conditionnement compressé selon les besoins du projet."
+        }
+      ]
+    },
+    "fabrics": {
+      "title": "Tissus polaires au mètre & sourcing textile à Shaoxing | Xunchi Textiles",
+      "description": "Approvisionnez-vous en tissus flanelle, sherpa, polaire, couvertures cadeaux de saison, supports blancs DIY et programmes grande distribution directement depuis Shaoxing (près de Keqiao China Textile City).",
+      "heading": "Tissus tricotés, textiles en gros et programmes d’exportation depuis Shaoxing",
+      "intro": "Implantée à Paojiang, Shaoxing (Zhejiang) — au cœur du bassin textile de Keqiao et à proximité des ports de Ningbo et de Shanghai — Xunchi Textiles fournit à la fois des tissus polaires en rouleaux et des couvertures finies pour les supermarchés, enseignes de détail, cadeaux saisonniers, projets DIY et campagnes promotionnelles.",
+      "comparisonTable": {
+        "caption": "Formats d’approvisionnement : tissus au mètre, couvertures finies et circuits",
+        "headers": ["Programme", "Produits fournis", "Contexte industriel et commercial", "Informations clés pour le devis"],
+        "rows": [
+          ["Tissus polaires et flanelle en rouleaux", "Flanelle, polaire, polaire corail, sherpa et tissus contrecollés", "Directement des ateliers de tissage et de teinture de Shaoxing pour confectionneurs et grossistes", "Composition, grammage g/m², laize, référence couleur, métrage ou poids"],
+          ["Couvertures finies pour grande distribution", "Plaids simples, double épaisseur, jacquard, impression numérique, coussins et serviettes", "Programmes sous marque propre pour supermarchés, grands magasins et e-commerce", "Famille, g/m² par couche, dimensions finies, finitions, bandeau/carton"],
+          ["Cadeaux de fin d’année & articles promotionnels", "Couvertures Noël, Halloween, voyage, hôtellerie et lots cadeaux", "Adapté aux importateurs de cadeaux et têtes de gondole saisonnières", "Budget unitaire cible, visuel, ruban/bandeau ou compression, date d’expédition"],
+          ["Supports blancs DIY & sublimation", "Couvertures blanches imprimables pour personnalisation et loisirs créatifs", "Pour impression à la demande, cadeaux photo et boutiques créatives", "Format, douceur de surface, face imprimable, surjet et colisage"]
+        ]
+      },
+      "sections": [
+        {
+          "heading": "Fabrication directe au sein du pôle textile de Shaoxing et Keqiao",
+          "paragraphs": [
+            "Shaoxing et Keqiao (China Textile City) forment un pôle majeur pour les mailles grattées et couvertures. Grâce à ses propres ateliers de tissage, teinture et confection depuis 2010, Xunchi permet aux acheteurs de sourcer des rouleaux de tissu ou des articles finis prêts à exporter via Ningbo ou Shanghai."
+          ]
+        },
+        {
+          "heading": "Emballage et conformité pour supermarchés, cadeaux et DIY",
+          "paragraphs": [
+            "Les enseignes de grande distribution privilégient la lisibilité des codes-barres, les bandeaux de présentation et l’accès aux documents de conformité applicables (OEKO-TEX® STANDARD 100 ou audits amfori BSCI sur demande). Les importateurs de cadeaux ou d’e-commerce optent souvent pour le conditionnement sous vide afin d’optimiser le volume en conteneur."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Xunchi fournit-il des tissus polaires en rouleaux en plus des couvertures finies ?",
+          "a": "Oui. Grâce à ses ateliers de tissage et de teinture à Shaoxing, Xunchi traite aussi bien les commandes de tissus en rouleaux (flanelle, polaire, sherpa, corail) que les couvertures finies."
+        },
+        {
+          "q": "Pouvez-vous accompagner des projets supermarchés, cadeaux saisonniers ou blancs DIY ?",
+          "a": "Oui. Précisez votre circuit de distribution, le conditionnement souhaité, les documents requis, la quantité et le pays de livraison afin d’obtenir un devis ciblé."
         }
       ]
     },

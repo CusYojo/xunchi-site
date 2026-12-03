@@ -4,6 +4,7 @@
   "nav": {
     "home": "Inicio",
     "products": "Productos",
+    "fabrics": "Tejidos y Canales",
     "factory": "Fabricación",
     "guide": "Guía de compra",
     "contact": "Contacto",
@@ -97,6 +98,18 @@
           "description": "Para el uso exterior conviene estudiar el tamaño, el material del reverso, el plegado y el transporte. Cualquier característica técnica, como la resistencia a la humedad, debe confirmarse para la versión solicitada."
         }
       ],
+      "comparisonTable": {
+        "caption": "Tabla comparativa de las seis familias de productos para solicitudes de presupuesto",
+        "headers": ["Familia de producto", "Superficie y construcción", "Usos habituales", "Datos a confirmar en la consulta", "Bordes y embalaje"],
+        "rows": [
+          ["Mantas de franela", "Superficie lisa y perchada, apta para diseños estampados", "Mantas de sofá, colecciones de temporada, promociones y viaje", "Composición de fibras, g/m², tipo de estampado, medidas finales", "Dobladillo o remallado; faja de papel, bolsa PE o compresión"],
+          ["Mantas sherpa", "Superficie rizada de gran volumen (una o dos capas)", "Colecciones de invierno, artículos de regalo y hogar", "Estructura simple o doble capa, reverso, g/m², cuidado", "Revisar la recuperación del pelo y las costuras en muestra"],
+          ["Mantas de tejido polar", "Tejido perchado uniforme para uso diario y promocional", "Uso cotidiano, hostelería, kits de viaje y pedidos promocionales", "Composición, g/m², requisitos de lavado y formación de bolitas", "Remallado, pespunte o dobladillo; plano o comprimido"],
+          ["Mantas de tejido coral", "Pelo denso y esponjoso con tacto suave", "Mantas acogedoras de hogar y líneas de distribución minorista", "Altura del pelo, composición, g/m², revisión de muestra física", "Faja, lazo, bolsa individual o caja de presentación"],
+          ["Mantas de doble capa", "Dos capas unidas para combinar dos caras o texturas", "Mantas gruesas de venta minorista y colecciones de marca propia", "Composición y g/m² por capa, unión y acabado de bordes", "Confirmar el peso total terminado y el volumen de cada caja"],
+          ["Mantas de pícnic", "Cara textil superior con reverso pensado para exterior", "Venta exterior, camping, ocio y campañas promocionales", "Tejido superior, reverso, tamaño abierto/plegado, asa o correa", "Confirmar y ensayar por separado cualquier resistencia a la humedad"]
+        ]
+      },
       "sections": [
         {
           "heading": "Pasar de las imágenes a las especificaciones",
@@ -109,6 +122,56 @@
           "paragraphs": [
             "Indique la cantidad prevista, el país de entrega y los requisitos de sus clientes. Las etiquetas, las instrucciones de cuidado y los documentos de ensayo deben acordarse para el producto correspondiente. Confirme en el presupuesto la disponibilidad del diseño, las medidas y el acondicionamiento elegido. Así podrá comparar propuestas sobre una base común y definir qué aspectos requieren una comprobación adicional."
           ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "¿Qué datos necesita Xunchi para cotizar mantas al por mayor?",
+          "a": "Envíe la familia de producto, composición, g/m², dimensiones finales, cantidad estimada, embalaje y país de destino. La cantidad mínima y el plazo se confirman según el proyecto."
+        },
+        {
+          "q": "¿Ofrecen estampación personalizada, marca privada y embalaje al vacío?",
+          "a": "Sí. Xunchi admite etiquetas propias, embalaje a medida y opciones de plegado o compresión adaptadas a cada pedido."
+        }
+      ]
+    },
+    "fabrics": {
+      "title": "Tejidos de punto polar por metros y suministro textil en Shaoxing | Xunchi Textiles",
+      "description": "Compre tejidos de franela, sherpa, polar y coral en rollos, mantas para regalos navideños, mantas blancas para sublimación DIY y programas para supermercados directamente desde Shaoxing, Zhejiang.",
+      "heading": "Tejidos de punto, textiles al por mayor y programas de exportación desde Shaoxing",
+      "intro": "Situada en Paojiang, Shaoxing (Zhejiang), en el cinturón textil de Keqiao (China Textile City) y cerca de los puertos de Ningbo y Shanghái, Xunchi Textiles suministra tanto tejidos polares en rollos como mantas terminadas para supermercados, comercio minorista, regalos de temporada, personalización DIY y promociones.",
+      "comparisonTable": {
+        "caption": "Formatos de suministro mayorista: tejidos en rollo, mantas terminadas y canales",
+        "headers": ["Programa", "Qué adquiere el comprador", "Contexto industrial y comercial", "Datos clave para la cotización"],
+        "rows": [
+          ["Tejidos polares y de franela por metros", "Franela, tejido polar, coral, sherpa y tejidos compuestos", "Directo de talleres propios de tejido y teñido en Shaoxing para confeccionistas y mayoristas", "Composición, g/m², ancho de rollo, referencia de color, metros o kilos"],
+          ["Mantas terminadas para retail y supermercados", "Mantas simples, doble capa, jacquard, impresión digital, cojines y toallas", "Programas de marca propia para supermercados, grandes almacenes y comercio electrónico", "Familia, g/m² por capa, medidas finales, bordes, faja/cajas"],
+          ["Regalos festivos y artículos promocionales", "Mantas de Navidad, Halloween, viaje, hostelería y regalos corporativos", "Ideal para importadores de regalos y campañas estacionales de gran consumo", "Presupuesto objetivo, diseño, lazo/faja o bolsa comprimida, fecha de envío"],
+          ["Mantas blancas DIY y sublimación", "Mantas blancas imprimibles de franela o polar para estampación bajo demanda", "Pensado para impresión personalizada, regalos con foto y manualidades", "Formato, suavidad de superficie, cara imprimible, remallado y embalaje"]
+        ]
+      },
+      "sections": [
+        {
+          "heading": "Fabricación directa en el núcleo textil de Shaoxing y Keqiao",
+          "paragraphs": [
+            "Shaoxing y la vecina Keqiao (China Textile City) concentran una de las mayores cadenas mundiales de tejido de punto y mantas. Con talleres propios de tejido, teñido y confección desde 2010, Xunchi permite adquirir rollos de tela o mantas terminadas listas para exportar por Ningbo o Shanghái."
+          ]
+        },
+        {
+          "heading": "Embalaje y documentación para supermercados, regalos y DIY",
+          "paragraphs": [
+            "Los programas de supermercados y retail suelen requerir ubicación precisa de códigos de barras, fajas expositoras y revisión documental aplicable (como OEKO-TEX® STANDARD 100 o información de auditoría amfori BSCI bajo consulta). Por su parte, los importadores de regalos y e-commerce aprovechan el envasado al vacío para maximizar la carga por contenedor."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "¿Xunchi suministra rollos de tejido polar además de mantas terminadas?",
+          "a": "Sí. Gracias a nuestros talleres propios de tejido y teñido en Shaoxing, atendemos tanto pedidos de tejidos polares y franela por metros como mantas terminadas."
+        },
+        {
+          "q": "¿Atienden pedidos para supermercados, regalos de temporada o mantas blancas DIY?",
+          "a": "Sí. Indíquenos su canal de venta, formato de embalaje, documentos requeridos, cantidad estimada y país de destino para preparar una cotización a medida."
         }
       ]
     },

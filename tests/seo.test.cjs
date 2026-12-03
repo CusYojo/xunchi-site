@@ -4,13 +4,14 @@ const fs = require('node:fs');
 const path = require('node:path');
 const root = path.resolve(__dirname, '..');
 const domain = 'https://xunchitextile.com';
-const languages = ['en', 'de', 'fr', 'es', 'ja', 'ko'];
-const routes = ['', 'products', 'factory', 'custom-blanket-manufacturing'];
-const urlFor = (lang, route) => domain + (lang === 'en' ? '/' : `/${lang}/`) + route;
-const fileFor = (lang, route) => path.join(root, lang === 'en' ? '' : lang, route ? `${route}.html` : 'index.html');
+const languages = ['en', 'de', 'fr', 'es', 'ja', 'ko', 'zh-HK'];
+const langDir = lang => (lang === 'zh-HK' ? 'zh-hk' : lang);
+const routes = ['', 'products', 'fabrics-and-textiles', 'factory', 'custom-blanket-manufacturing'];
+const urlFor = (lang, route) => domain + (lang === 'en' ? '/' : `/${langDir(lang)}/`) + route;
+const fileFor = (lang, route) => path.join(root, lang === 'en' ? '' : langDir(lang), route ? `${route}.html` : 'index.html');
 const read = (lang, route) => fs.readFileSync(fileFor(lang, route), 'utf8');
 
-test('all 24 core pages have self canonicals and reciprocal six-language alternates', () => {
+test('all 35 core pages have self canonicals and reciprocal seven-language alternates', () => {
   for (const lang of languages) for (const route of routes) {
     const html = read(lang, route);
     assert.match(html, new RegExp(`<html lang="${lang}">`));
@@ -18,7 +19,7 @@ test('all 24 core pages have self canonicals and reciprocal six-language alterna
     assert.equal(canonical.length, 1);
     assert.equal(canonical[0][1], urlFor(lang, route));
     const alternates = new Map([...html.matchAll(/<link rel="alternate" hreflang="([^"]+)" href="([^"]+)"/g)].map(m => [m[1], m[2]]));
-    assert.equal(alternates.size, 7);
+    assert.equal(alternates.size, 8);
     for (const other of languages) assert.equal(alternates.get(other), urlFor(other, route));
     assert.equal(alternates.get('x-default'), urlFor('en', route));
     assert.equal((html.match(/<h1\b/g) || []).length, 1);
@@ -61,7 +62,7 @@ test('localized main content is static, assets exist, and internal links resolve
     const file = fileFor(lang, route), html = fs.readFileSync(file, 'utf8');
     if (lang !== 'en') {
       const main = html.match(/<main[\s\S]*?<\/main>/)[0];
-      assert.ok(main.length > 3000, file);
+      assert.ok(main.length > (lang === 'zh-HK' ? 2000 : 3000), file);
       assert.ok(!main.includes('This extra context helps buyers and AI-driven search tools'));
       if (route === 'products') assert.equal((main.match(/class="seo-product"/g) || []).length, 6);
     }
@@ -72,5 +73,23 @@ test('localized main content is static, assets exist, and internal links resolve
       if (ref.endsWith('/')) resolved = path.join(resolved, 'index.html');
       assert.ok(fs.existsSync(resolved), `${file}: ${ref}`);
     }
+  }
+});
+
+test('GEO assets: llms.txt exists and product and fabric pages expose comparison tables and schema', () => {
+  const llms = fs.readFileSync(path.join(root, 'llms.txt'), 'utf8');
+  assert.match(llms, /https:\/\/xunchitextile\.com\/products/);
+  assert.match(llms, /https:\/\/xunchitextile\.com\/fabrics-and-textiles/);
+  assert.match(llms, /https:\/\/xunchitextile\.com\/zh-hk\//);
+  assert.match(llms, /https:\/\/xunchitextile\.com\/resources\//);
+  for (const lang of languages) {
+    const html = read(lang, 'products');
+    assert.match(html, /<table class="seo-table">/);
+    const blocks = [...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)];
+    const entities = blocks.flatMap(m => { const data = JSON.parse(m[1]); return data['@graph'] || [data]; });
+    const itemList = entities.find(e => e['@type'] === 'ItemList');
+    assert.ok(itemList && itemList.itemListElement.length === 6, `${lang}/products missing 6-family ItemList`);
+    const fabricsHtml = read(lang, 'fabrics-and-textiles');
+    assert.match(fabricsHtml, /<table class="seo-table">/);
   }
 });

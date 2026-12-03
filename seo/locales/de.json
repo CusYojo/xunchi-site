@@ -4,6 +4,7 @@
   "nav": {
     "home": "Startseite",
     "products": "Produkte",
+    "fabrics": "Stoffe & Kanäle",
     "factory": "Fertigung",
     "guide": "Einkaufsleitfaden",
     "contact": "Kontakt",
@@ -97,6 +98,18 @@
           "description": "Für den Einsatz im Freien sind Größe, Rückseitenmaterial, Faltung und Transport wichtig. Wasserabweisende oder andere technische Eigenschaften müssen für die angefragte Ausführung ausdrücklich bestätigt werden."
         }
       ],
+      "comparisonTable": {
+        "caption": "Vergleichsübersicht der sechs Produktfamilien für Ihre Angebotsanfrage",
+        "headers": ["Produktfamilie", "Oberfläche & Aufbau", "Typische Einsatzbereiche", "Zu bestätigende Angaben", "Kanten & Verpackung"],
+        "rows": [
+          ["Flanelldecken", "Glatte, weich aufgeraute Oberfläche für Uni oder Druck", "Wohndecken, bedruckte Kollektionen, Aktions- und Reiseartikel", "Faserzusammensetzung, g/m², Druckverfahren, Fertigmaße", "Saum oder Overlock; Banderole, Polybeutel oder Vakuumverpackung"],
+          ["Sherpadecken", "Gelockte, voluminöse Oberfläche (ein- oder zweilagig)", "Winterkollektionen, Geschenksets, gemütliche Heimtextilien", "Einzel- oder Doppellage, Rückseite, g/m², Pflegehinweise", "Florverhalten und Einfassung am Muster prüfen"],
+          ["Polarfleecedecken", "Gleichmäßig aufgerauter Fleece mit praktischer Struktur", "Alltagsdecken, Hotellerie, Reise- und Werbeprojekte", "Faserzusammensetzung, g/m², Wasch- und Pillingvorgaben", "Overlock, Zierstich oder Saum; flach oder komprimiert"],
+          ["Korallfleecedecken", "Dichter, weicher Flor mit markanter Plüschoptik", "Kuscheldecken, Wohn- und Geschenkprogramme", "Florhöhe, Faserzusammensetzung, g/m², Mustervergleich", "Banderole, Geschenkband, PE-Beutel oder Kartonbox"],
+          ["Zweilagige Decken", "Zwei verbundene Lagen für unterschiedliche Seiten", "Schwere Einzelhandelsdecken, Eigenmarken mit zwei Haptiken", "Ober- und Unterseite, g/m² je Lage, Verbindung, Einfassung", "Gesamtgewicht und komprimiertes Kartonvolumen abstimmen"],
+          ["Picknickmatten", "Textile Oberseite mit funktionaler Unterseite für draußen", "Outdoor-Handel, Camping, Freizeit und Promotion", "Oberstoff, Rückseite, offenes/gefaltetes Maß, Tragegriff", "Wasserabweisung oder Prüfnachweise gesondert vereinbaren"]
+        ]
+      },
       "sections": [
         {
           "heading": "Fotos vergleichen, Spezifikationen bestätigen",
@@ -109,6 +122,56 @@
           "paragraphs": [
             "Teilen Sie uns die geplante Menge, das Lieferland und besondere Anforderungen Ihrer Kunden mit. Etikettierung, Pflegehinweise und benötigte Prüfunterlagen sind produktbezogen abzustimmen. Ob eine bestimmte Größe, ein Motiv oder eine Verpackung verfügbar ist, wird im Angebot geklärt. So vergleichen Sie Produkte auf derselben Grundlage und vermeiden Annahmen, die nur aus ähnlichen Fotos entstehen."
           ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Welche Angaben braucht Xunchi für ein Decken-Angebot?",
+          "a": "Nennen Sie Produktfamilie, gewünschte Faserzusammensetzung, Flächengewicht in g/m², Fertigmaße, Menge, Verpackung und Lieferland. Mindestmenge und Lieferzeit werden je Projekt im Angebot bestätigt."
+        },
+        {
+          "q": "Unterstützt Xunchi Eigenmarken, individuelle Drucke und Vakuumverpackung?",
+          "a": "Ja. Xunchi unterstützt kundenspezifische Etiketten, Verpackungen sowie Falt- und Kompressionslösungen. Teilen Sie Ihre Druckdaten und Verpackungswünsche für die projektbezogene Prüfung mit."
+        }
+      ]
+    },
+    "fabrics": {
+      "title": "Strickstoffe, Meterware & Textilbeschaffung in Shaoxing | Xunchi Textiles",
+      "description": "Beziehen Sie Flanell-, Sherpa-, Polarfleece- und Korallfleecestoffe, Saison-Geschenkdecken, DIY-Rohlinge und Handelsprogramme direkt aus Shaoxing (nahe Keqiao China Textile City) in Zhejiang.",
+      "heading": "Stoffe, Großhandels-Textilien & Handelsprogramme aus Shaoxing",
+      "intro": "Mit Sitz in Paojiang, Shaoxing (Zhejiang) – Teil der Textilregion rund um die Keqiao China Textile City nahe den Häfen Ningbo und Shanghai – liefert Xunchi Textiles sowohl gestrickte Plüschstoffe als Rollenware als auch konfektionierte Decken für Supermärkte, Einzelhandel, Saisongeschenke, DIY-Druck und Werbeartikel.",
+      "comparisonTable": {
+        "caption": "Beschaffungsformate: Stoffrollen, Fertigdecken & Vertriebskanäle",
+        "headers": ["Programm", "Was Einkäufer beziehen", "Standort- & Marktkontext", "Wichtige Angaben für die Anfrage"],
+        "rows": [
+          ["Strick- und Fleecestoffe (Meterware)", "Flanell-, Polarfleece-, Korallfleece-, Sherpa- und Verbundstoffe", "Direkt aus eigener Weberei & Färberei in Shaoxing; passend für Konfektionäre und Großhändler", "Faserart, g/m², Warenbreite, Farbstandard (Pantone/Muster), Menge in Metern/kg"],
+          ["Fertige Decken für Handel & Supermärkte", "Einlagige Decken, zweilagige Decken, Jacquard, Digitaldruck, Kissen & Handtücher", "Eigenmarken für Supermärkte, Kaufhäuser und Online-Händler inkl. Audit-Unterlagen auf Anfrage", "Produktfamilie, g/m² je Lage, Fertigmaße, Kanten, Banderole/Kartonmarkierung"],
+          ["Saisongeschenke & Aktionsartikel", "Weihnachts-, Halloween-, Reise-, Hotel- und Werbedecken", "Optimiert für Geschenkimporteure und Saisonflächen im Einzelhandel", "Zielbudget, Motivdatei, Schleife/Banderole oder Vakuumbeutel, Zieltermin"],
+          ["DIY- & Sublimations-Rohlinge", "Bedruckbare weiße Flanell- und Fleecedecken für individuelle Veredelung", "Für Print-on-Demand, Fotogeschenke und Bastelbedarf", "Größe, Oberflächenstruktur, Druckseite, Nahtart und Verpackungseinheit"]
+        ]
+      },
+      "sections": [
+        {
+          "heading": "Direkte Fertigung im Textilcluster Shaoxing & Keqiao",
+          "paragraphs": [
+            "Shaoxing und das nahe Keqiao (China Textile City) zählen zu den wichtigsten Zentren für Wirk- und Fleecestoffe. Durch eigene Werkstätten für Weberei, Färberei und Konfektion in Shaoxing begleitet Xunchi sowohl reine Stoffbestellungen als auch komplett verpackte Deckenprogramme für Exportkunden mit Verladung über Ningbo oder Shanghai."
+          ]
+        },
+        {
+          "heading": "Verpackung und Nachweise für Supermärkte, Geschenke & DIY",
+          "paragraphs": [
+            "Für Supermärkte und Handelsketten stehen Barcode-Platzierung, verkaufsfertige Banderolen oder Displays sowie projektbezogene Unterlagen (z. B. OEKO-TEX® STANDARD 100 oder amfori BSCI) im Fokus. Für Aktions- und Saisongeschäfte optimieren platzsparende Falzungen oder Vakuumverpackungen das Containervolumen."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Liefert Xunchi auch Fleece- und Flanellstoffe als Rollenware statt fertiger Decken?",
+          "a": "Ja. Neben fertigen Decken und Heimtextilien unterstützt Xunchi dank eigener Weberei und Färberei in Shaoxing auch Anfragen zu gestrickten Fleecestoffen nach g/m², Breite und Wunschfarbe."
+        },
+        {
+          "q": "Eignet sich Xunchi für Supermarkt-Aktionen, Saisongeschenke oder DIY-Rohlinge?",
+          "a": "Ja. Teilen Sie uns einfach Ihren Absatzkanal, die gewünschte Verpackung, benötigte Prüf- oder Auditunterlagen sowie Menge und Lieferland für ein passendes Angebot mit."
         }
       ]
     },

@@ -7,9 +7,10 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 SITE = 'https://xunchitextile.com'
-LANGS = ['en', 'de', 'fr', 'es', 'ja', 'ko']
-ROUTES = {'home': '', 'products': 'products', 'factory': 'factory', 'guide': 'custom-blanket-manufacturing'}
-LABELS = ['English', 'Deutsch', 'Français', 'Español', '日本語', '한국어']
+LANGS = ['en', 'de', 'fr', 'es', 'ja', 'ko', 'zh-HK']
+LANG_DIRS = {'zh-HK': 'zh-hk'}
+ROUTES = {'home': '', 'products': 'products', 'fabrics': 'fabrics-and-textiles', 'factory': 'factory', 'guide': 'custom-blanket-manufacturing'}
+LABELS = ['English', 'Deutsch', 'Français', 'Español', '日本語', '한국어', '粵語 / 繁體中文']
 PHOTOS = {
     'flannel': '2020/flannel/69b030b50c86df7822c7fb14e2ffafdf.jpg',
     'sherpa': '2021/sherpa/e786d6c4361c9d808489974c994f1ee2.jpg',
@@ -24,13 +25,17 @@ CITY = 'Shaoxing, Zhejiang, China'
 e = lambda value: html.escape(str(value), quote=True)
 
 
+def lang_dir(lang):
+    return LANG_DIRS.get(lang, lang)
+
+
 def url(lang, page):
-    return SITE + ('/' if lang == 'en' else f'/{lang}/') + ROUTES[page]
+    return SITE + ('/' if lang == 'en' else f'/{lang_dir(lang)}/') + ROUTES[page]
 
 
 def href(lang, page):
     # File links also work in a plain local static preview; production canonical URLs are clean.
-    return ('/' if lang == 'en' else f'/{lang}/') + (ROUTES[page] + '.html' if ROUTES[page] else '')
+    return ('/' if lang == 'en' else f'/{lang_dir(lang)}/') + (ROUTES[page] + '.html' if ROUTES[page] else '')
 
 
 def alternates(page):
@@ -55,6 +60,21 @@ def organization():
             'name': 'Shaoxing Xunchi Textiles Co., Ltd', 'alternateName': '绍兴迅驰纺织品有限公司',
             'url': SITE + '/', 'logo': SITE + '/assets/img/logo.png', 'foundingDate': '2010',
             'description': 'Blanket and home textile manufacturer in Shaoxing, Zhejiang, China.',
+            'numberOfEmployees': {'@type': 'QuantitativeValue', 'minValue': 200},
+            'knowsAbout': [
+                'Custom blanket manufacturing',
+                'Knit fleece fabrics and piece goods',
+                'Private label home textiles',
+                'Shaoxing and Keqiao China Textile City sourcing',
+                'Flannel blankets',
+                'Sherpa blankets',
+                'Polar fleece blankets',
+                'Coral fleece blankets',
+                'Double-ply blankets',
+                'Picnic mats',
+                'Holiday gift and promotional blankets',
+                'DIY sublimation printable white blankets'
+            ],
             'telephone': '+8657588172981', 'email': 'xunwzy@zjxcfzp.com', 'address': address(OFFICE),
             'location': {'@type': 'Place', 'name': 'Xunchi Textiles factory', 'address': address(FACTORY)},
             'contactPoint': [{'@type': 'ContactPoint', 'contactType': 'sales', 'email': email,
@@ -75,6 +95,26 @@ def schema(data, page, faqs):
         graph.append({'@type': 'BreadcrumbList', 'itemListElement': [
             {'@type': 'ListItem', 'position': 1, 'name': data['nav']['home'], 'item': url(data['lang'], 'home')},
             {'@type': 'ListItem', 'position': 2, 'name': data['nav'][page], 'item': url(data['lang'], page)}]})
+    if page == 'products':
+        items = []
+        for idx, family in enumerate(content['families'], 1):
+            product_url = (f'{SITE}/products?category={family["key"]}'
+                           if data['lang'] == 'en' else url(data['lang'], 'products') + f'#{family["key"]}')
+            items.append({
+                '@type': 'ListItem',
+                'position': idx,
+                'item': {
+                    '@type': 'Product',
+                    'name': family['name'],
+                    'description': family['description'],
+                    'image': f'{SITE}/assets/img/product-thumbs/{PHOTOS[family["key"]]}',
+                    'url': product_url,
+                    'brand': {'@id': SITE + '/#organization'},
+                    'manufacturer': {'@id': SITE + '/#organization'}
+                }
+            })
+        graph.append({'@type': 'ItemList', '@id': url(data['lang'], page) + '#families',
+                      'name': content['heading'], 'itemListElement': items})
     if faqs:
         graph.append({'@type': 'FAQPage', '@id': url(data['lang'], page) + '#faq', 'inLanguage': data['lang'],
                       'mainEntity': [{'@type': 'Question', 'name': f['q'],
@@ -85,11 +125,31 @@ def schema(data, page, faqs):
 
 def families(data):
     cards = []
+    cta = data['pages']['products'].get('filterCta')
     for family in data['pages']['products']['families']:
-        cards.append(f'<article class="seo-product"><img src="/assets/img/product-thumbs/{PHOTOS[family["key"]]}" '
+        filter_link = (f'<a class="text-link seo-product-link" href="/products.html?category={e(family["key"])}#catalog">'
+                       f'{e(cta)} →</a>' if data['lang'] == 'en' and cta else '')
+        cards.append(f'<article id="{e(family["key"])}" class="seo-product"><img src="/assets/img/product-thumbs/{PHOTOS[family["key"]]}" '
                      f'alt="{e(family["name"])} — Xunchi Textiles" width="480" height="320" loading="lazy" decoding="async" />'
-                     f'<div><h3>{e(family["name"])}</h3><p>{e(family["description"])}</p></div></article>')
+                     f'<div><h3>{e(family["name"])}</h3><p>{e(family["description"])}</p>{filter_link}</div></article>')
     return '<div class="seo-products">' + ''.join(cards) + '</div>'
+
+
+def comparison_table(data, page='products'):
+    table = data['pages'][page].get('comparisonTable')
+    if not table:
+        return ''
+    caption = f'<caption>{e(table["caption"])}</caption>' if table.get('caption') else ''
+    headers = ''.join(f'<th scope="col">{e(col)}</th>' for col in table['headers'])
+    rows = []
+    for row in table['rows']:
+        cells = ''.join(
+            f'<th scope="row">{e(cell)}</th>' if idx == 0 else f'<td>{e(cell)}</td>'
+            for idx, cell in enumerate(row)
+        )
+        rows.append(f'<tr>{cells}</tr>')
+    return (f'<div class="seo-table-wrap"><table class="seo-table">{caption}'
+            f'<thead><tr>{headers}</tr></thead><tbody>{"".join(rows)}</tbody></table></div>')
 
 
 def sections(content):
@@ -133,7 +193,12 @@ def render(data, page):
     image = '/assets/img/factory.png'
     body = sections(c)
     if page == 'products':
-        body = f'<section><h2 class="section-title">{e(data["nav"]["products"])}</h2>' + families(data) + f'<p><a class="btn btn-ghost" href="/products.html#catalog" lang="en">{e(data["common"]["catalogLink"])}</a></p></section>' + body
+        body = (f'<section><h2 class="section-title">{e(data["nav"]["products"])}</h2>'
+                + families(data) + comparison_table(data, 'products')
+                + f'<p><a class="btn btn-ghost" href="/products.html#catalog" lang="en">{e(data["common"]["catalogLink"])}</a></p></section>'
+                + body)
+    elif page == 'fabrics':
+        body = comparison_table(data, 'fabrics') + body
     elif page in ['home', 'factory']:
         body = (f'<img class="seo-factory-photo" src="{image}" width="1024" height="477" '
                 f'alt="{e(data["pages"]["factory"]["heading"])}" decoding="async" />') + body
@@ -168,7 +233,7 @@ def render(data, page):
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;700&amp;family=Manrope:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="/styles.css?v=6" />
+<link rel="stylesheet" href="/styles.css?v=9" />
 {schema(data, page, c.get('faq', []))}
 </head>
 <body class="localized-page">
@@ -182,7 +247,7 @@ def render(data, page):
 {contacts(data)}
 </main>
 <footer class="footer"><div class="container footer-inner"><span>© <span id="year">2026</span> Xunchi Textiles</span><span>Shaoxing Xunchi Textiles Co., Ltd</span></div></footer>
-<script src="/script.js?v=6" defer></script>
+<script src="/script.js?v=9" defer></script>
 </body></html>
 '''
 
@@ -206,6 +271,9 @@ def update_english(data, page):
     text = text.replace('</head>', schema(data, page, faqs) + '\n</head>')
     text = re.sub(r'<details class="language-switcher">[\s\S]*?</details>\s*', '', text)
     nav_end = text.index('</nav>')
+    if 'href="/fabrics-and-textiles.html"' not in text[:nav_end]:
+        text = text[:nav_end] + '<a href="/fabrics-and-textiles.html">Fabrics &amp; Hubs</a>\n' + text[nav_end:]
+        nav_end = text.index('</nav>')
     if 'href="/custom-blanket-manufacturing.html"' not in text[:nav_end]:
         text = text[:nav_end] + '<a href="/custom-blanket-manufacturing.html">Buyer guide</a>\n' + text[nav_end:]
         nav_end = text.index('</nav>')
@@ -213,13 +281,15 @@ def update_english(data, page):
     block = '<!-- BEGIN SEO CONTENT -->'
     text = re.sub(r'<!-- BEGIN SEO CONTENT -->[\s\S]*?<!-- END SEO CONTENT -->\s*', '', text)
     if page == 'products':
-        extra = f'<h2 class="section-title">{e(data["pages"]["products"]["heading"])}</h2><p>{e(data["pages"]["products"]["intro"])}</p>{families(data)}'
+        extra = f'<h2 class="section-title">{e(data["pages"]["products"]["heading"])}</h2><p>{e(data["pages"]["products"]["intro"])}</p>{families(data)}{comparison_table(data, "products")}'
     else:
-        extra = '<h2 class="section-title">Preparing a custom blanket order?</h2><p>Compare materials, prepare your specification and learn what to confirm before approving a sample.</p>'
+        extra = '<h2 class="section-title">Preparing a custom blanket or fabric order?</h2><p>Compare knit fleece fabrics and blanket constructions, explore Shaoxing (near Keqiao China Textile City) manufacturing for retail, supermarket, holiday gift, small-commodity and DIY printable programs, and learn what to confirm before approving a sample.</p>'
+    extra += '<p><a class="text-link" href="/fabrics-and-textiles.html">Knit fleece fabrics, Shaoxing hub &amp; retail/gift programs →</a></p>'
     extra += '<p><a class="text-link" href="/custom-blanket-manufacturing.html">Custom blanket manufacturing &amp; private label buyer guide →</a></p>'
     extra += '<p><a class="text-link" href="/resources/">Blanket sourcing articles and sample-approval checklists →</a></p>'
     text = text.replace('<section id="contact"', block + '<section class="section"><div class="container">' + extra + '</div></section><!-- END SEO CONTENT -->\n<section id="contact"')
-    text = text.replace('styles.css?v=5', 'styles.css?v=6').replace('script.js?v=5', 'script.js?v=6')
+    text = re.sub(r'styles\.css(?:\?v=\d+)?', 'styles.css?v=9', text)
+    text = re.sub(r'script\.js(?:\?v=\d+)?', 'script.js?v=9', text)
     target.write_text(text)
 
 
@@ -234,10 +304,10 @@ def main():
         locales[lang] = data
     for lang, data in locales.items():
         for page in ROUTES:
-            if lang == 'en' and page != 'guide':
+            if lang == 'en' and page not in {'guide', 'fabrics'}:
                 update_english(data, page)
             else:
-                folder = ROOT if lang == 'en' else ROOT / lang
+                folder = ROOT if lang == 'en' else ROOT / lang_dir(lang)
                 folder.mkdir(exist_ok=True)
                 (folder / (ROUTES[page] + '.html' if ROUTES[page] else 'index.html')).write_text(render(data, page))
     from build_outreach import build
@@ -245,7 +315,7 @@ def main():
     urls = [url(lang, page) for lang in LANGS for page in ROUTES] + resource_urls
     entries = '\n'.join(f'  <url><loc>{target}</loc></url>' for target in urls)
     (ROOT / 'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + entries + '\n</urlset>\n')
-    print('Built 24 core pages, buyer resources and sitemap. English layouts preserved.')
+    print(f'Built {len(LANGS) * len(ROUTES)} core pages, buyer resources and sitemap. English layouts preserved.')
 
 
 if __name__ == '__main__':

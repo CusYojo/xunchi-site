@@ -1,7 +1,7 @@
 {
   "lang": "en",
   "label": "English",
-  "nav": {"home":"Home","products":"Catalog","factory":"Factory","guide":"Buyer guide","contact":"Contact","languages":"Languages","menu":"Open menu","closeMenu":"Close menu"},
+  "nav": {"home":"Home","products":"Catalog","fabrics":"Fabrics & Hubs","factory":"Factory","guide":"Buyer guide","contact":"Contact","languages":"Languages","menu":"Open menu","closeMenu":"Close menu"},
   "contact": {"heading":"Contact Xunchi Textiles","intro":"Send your product requirements to our sales team for a quotation. Business communication is available in English and Chinese. Please include your destination country, specifications and estimated quantity.","office":"Office address","factory":"Factory address","email":"Email","phone":"Telephone"},
   "common": {"brandLine":"Trusted • Professional • Superior Quality","learnMore":"Learn more","catalogLink":"Complete image catalog (English)","quote":"Request a quotation","since":"Since 2010","faq":"Buyer questions"},
   "pages": {
@@ -25,6 +25,44 @@
         {"key":"coral-fleece","name":"Coral fleece blankets","description":"A plush surface with a distinct pile texture. Request a physical sample to compare the feel, pile appearance, shedding behavior and finished dimensions for your intended use."},
         {"key":"double-ply","name":"Double-ply blankets","description":"Two layers allow different faces or textures in one blanket. Confirm each layer's fabric and weight, the joining method, edge finish and total packed dimensions."},
         {"key":"picnic","name":"Picnic mats","description":"Outdoor textile formats for picnic collections. Specify the top fabric, backing, dimensions, folding method and carry packaging. Any water-resistance requirement needs separate confirmation and testing."}
+      ],
+      "filterCta":"Browse category samples",
+      "comparisonTable":{
+        "caption":"Blanket & Home Textile Family Comparison Matrix for Custom RFQs",
+        "headers":["Product Family","Surface & Construction","Common Buyer Uses","Specification Fields to Confirm","Edge & Packing Options"],
+        "rows":[
+          ["Flannel blankets","Smooth, brushed fleece surface for solid or printed designs","Sofa throws, printed retail collections, promotional & travel blankets","Fiber composition, GSM, print method, finished dimensions","Hemmed or overlock edges; belly band, polybag or vacuum pack"],
+          ["Sherpa blankets","Curled, shearling-style lofty pile (single or two-layer)","Winter home throws, giftable bedding, cold-weather retail","Single vs. layered structure, backing fabric, GSM, care rules","Check pile recovery and seam binding on thick edges"],
+          ["Polar fleece blankets","Evenly brushed fleece with practical everyday structure","Promotional bulk orders, hospitality, travel and casual throws","Fiber composition, GSM, washing/pilling criteria, color standard","Overlock, whipstitch or hemmed edges; flat or compressed pack"],
+          ["Coral fleece blankets","Dense, plush high-pile surface with soft loft","Cozy home throws, bath/home textile sets, retail programs","Pile appearance, fiber composition, GSM, shedding check on sample","Belly band, ribbon roll, PE bag or retail gift box"],
+          ["Double-ply blankets","Two fabric layers joined into one heavyweight blanket","Heavyweight retail blankets, dual-texture private-label lines","Face & reverse composition, per-layer GSM, joining & edge finish","Confirm total finished weight and compressed carton cube"],
+          ["Picnic mats","Top textile face paired with outdoor-ready backing","Outdoor retail, camping promotions, travel & park sets","Top fabric, backing material, open/folded size, strap or carry bag","Water-resistance or outdoor claims confirmed by separate testing"]
+        ]
+      }
+    },
+    "fabrics": {
+      "title":"Knit Fleece Fabrics, Piece Goods & Textile Sourcing in Shaoxing | Xunchi Textiles",
+      "description":"Source knit fleece fabrics, flannel, sherpa, polar fleece, DIY sublimation blanks, seasonal gift throws and retail-ready textiles directly from Shaoxing, Zhejiang near Keqiao China Textile City.",
+      "heading":"Knit Fabrics, Wholesale Textiles & Export Programs from Shaoxing",
+      "intro":"Located in Paojiang, Shaoxing, Zhejiang—part of China's Keqiao textile hub and connected to Ningbo and Shanghai ports—Xunchi Textiles supplies both knit plush fabric piece goods and finished custom blankets for global retail, supermarket, holiday gift, DIY craft and promotional buyers.",
+      "comparisonTable":{
+        "caption":"Wholesale Supply Formats: Knit Fabrics, Finished Blankets & Channel Programs",
+        "headers":["Supply Program","What Buyers Source","Industrial & Market Context","Key Specs to Include in RFQ"],
+        "rows":[
+          ["Knit Fleece Fabric Rolls (Piece Goods)","Flannel, polar fleece, coral fleece, sherpa, brushed & composite knit fabrics","Direct from Shaoxing weaving & dyeing workshops; serves garment makers, Guangzhou Zhongda & export converters","Fiber blend, target GSM, roll width, color standard (Pantone/swatch), total meters or weight"],
+          ["Finished Wholesale & Retail Blankets","Single-layer throws, double-ply, jacquard, digital print, TV blankets, cushions & towels","Private-label programs for supermarkets, department stores, warehouse clubs and e-commerce brands","Blanket family, GSM per layer, finished dimensions, edge finish, belly band/box & carton markings"],
+          ["Holiday Gifts & Small-Commodity Throws","Seasonal Christmas, Halloween, Valentine's, travel, hotel and promotional giveaway sets","Popular with Yiwu export buyers, corporate gift distributors and seasonal retail endcaps","Target unit budget, seasonal artwork, ribbon/belly-band or compressed pouch, target ship date"],
+          ["DIY & Sublimation Printable Blanks","DIY printable white flannel/fleece blankets and craft-ready textile blanks","Built for print-on-demand (POD) brands, personalized gift sellers and craft retailers","Blank size, surface smoothness preference, printable face side, edge stitching, carton pack"]
+        ]
+      },
+      "sections":[
+        {"heading":"Direct Shaoxing & Keqiao Textile Belt Manufacturing","paragraphs":["Shaoxing and Keqiao (home to China Textile City / 轻纺城) form one of the world's deepest knit-fabric and blanket supply clusters. Because Xunchi operates in-house weaving, dyeing and ready-made workshops in Paojiang, Shaoxing since 2010, buyers can source either bulk fabric rolls or finished sewn products under coordinated quality control.","For trading companies and converters active in Guangzhou Zhongda fabric markets or Yiwu small-commodity export hubs, working directly with a Shaoxing mill helps align custom dyeing shades, consistent GSM, and export-port logistics via nearby Ningbo and Shanghai."]},
+        {"heading":"Retail, Supermarket, Holiday Gift & DIY Programs","paragraphs":["Different distribution channels require very different presentation and documentation. Big-box retail and supermarket programs often specify barcode placement, retail-ready belly bands or display trays, and social/chemical compliance reviews such as amfori BSCI or OEKO-TEX STANDARD 100 documentation applicable to the fabric and order.","Promotional, small-commodity and holiday gift importers focus on compact folding, ribbon or card inserts, or vacuum-compressed cartons to maximize container capacity, while DIY and custom-printing brands prioritize clean printable white surfaces and stable edge stitching."]}
+      ],
+      "faq":[
+        {"q":"Does Xunchi supply knit fabric rolls as well as finished blankets?","a":"Yes. Since 2010, Xunchi has operated weaving, dyeing and ready-made workshops in Shaoxing, Zhejiang, supporting both knit fleece fabric orders and finished blankets, cushions, bath towels and picnic mats."},
+        {"q":"How does sourcing from Shaoxing compare with Guangzhou Zhongda or Yiwu markets?","a":"Wholesale markets are useful for spot assortments, while a Shaoxing factory near Keqiao China Textile City supports custom-dyed colors, tailored GSM, private-label packaging and export-port consolidation near Ningbo and Shanghai."},
+        {"q":"Can Xunchi support supermarket, holiday gift, or DIY printable blanket orders?","a":"Yes. Share your target channel—such as retail supermarket display, seasonal holiday gifting, promotional small-commodity distribution or DIY printable white blanks—along with quantity, packaging and compliance document needs for a tailored quotation."}
       ]
     },
     "factory": {

@@ -11,8 +11,8 @@ class IndexNowTest(unittest.TestCase):
     def test_uses_only_canonical_owned_urls_and_root_verification(self):
         payload = indexnow.build_payload()
         self.assertEqual(payload['host'], 'xunchitextile.com')
-        self.assertEqual(len(payload['urlList']), 28)
-        self.assertEqual(len(set(payload['urlList'])), 28)
+        self.assertEqual(len(payload['urlList']), 43)
+        self.assertEqual(len(set(payload['urlList'])), 43)
         self.assertEqual(payload['keyLocation'], 'https://xunchitextile.com/indexnow-key.txt')
         self.assertTrue(all(u.startswith('https://xunchitextile.com/') and not u.endswith('.html') for u in payload['urlList']))
 

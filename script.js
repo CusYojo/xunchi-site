@@ -582,10 +582,28 @@
   if (yearEl) yearEl.textContent = String(new Date().getFullYear());
 
   // init
-  const initialItems = isShowcase
-    ? gallery
-    : [...gallery].sort((a, b) => (parseInt(b.year) || 0) - (parseInt(a.year) || 0));
-  buildTiles(initialItems);
+  const initialQuery = typeof URLSearchParams === 'function' && window.location?.search
+    ? new URLSearchParams(window.location.search)
+    : null;
+  const requestedCategory = initialQuery?.get('category')?.trim().toLowerCase();
+  const requestedQuery = initialQuery?.get('q')?.trim().toLowerCase();
+  if (!isShowcase && requestedCategory && categoryChips.some(c => c.dataset.filter === requestedCategory)) {
+    activeFilters.clear();
+    activeFilters.add(requestedCategory);
+    updateCategoryUI();
+  }
+  if (!isShowcase && requestedQuery) {
+    searchTerm = requestedQuery;
+    if (searchInput) searchInput.value = initialQuery.get('q').trim();
+  }
+  if (!isShowcase && (!activeFilters.has('all') || searchTerm)) {
+    updateGrid();
+  } else {
+    const initialItems = isShowcase
+      ? gallery
+      : [...gallery].sort((a, b) => (parseInt(b.year) || 0) - (parseInt(a.year) || 0));
+    buildTiles(initialItems);
+  }
   revealObserve();
 
   // Homepage images change only when requested, keeping reading and network traffic stable.

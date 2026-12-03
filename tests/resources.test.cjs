@@ -18,7 +18,18 @@ test('published buyer articles retain company attribution, complete text, source
     const article = graph.find(x => x['@type'] === 'Article');
     assert.equal(article.author['@id'], 'https://xunchitextile.com/#organization');
     assert.equal(article.headline, a.title);
-    for (const s of a.sections) assert.ok(source.includes(s.heading));
+    const esc = str => str.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&#x27;');
+    for (const s of a.sections) {
+      assert.ok(source.includes(esc(s.heading)), s.heading);
+      if (s.table) {
+        assert.ok(source.includes('<table class="seo-table">'));
+        for (const h of s.table.headers) assert.ok(source.includes(esc(h)), h);
+      }
+    }
+    if (a.faq) {
+      const faqSchema = graph.find(x => x['@type'] === 'FAQPage');
+      assert.ok(faqSchema && faqSchema.mainEntity.length === a.faq.length);
+    }
     for (const s of a.sources) assert.ok(source.includes(s.url.replace(/&/g, '&amp;')));
     assert.ok(hub.includes(a.slug)); assert.ok(feed.includes(a.slug));
   }

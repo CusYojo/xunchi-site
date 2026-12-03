@@ -20,13 +20,39 @@ def rich(text):
     return ''.join(parts) + e(text[last:])
 
 
+def table_html(table):
+    if not table:
+        return ''
+    caption = f'<caption>{e(table["caption"])}</caption>' if table.get('caption') else ''
+    headers = ''.join(f'<th scope="col">{e(col)}</th>' for col in table['headers'])
+    rows = []
+    for row in table['rows']:
+        cells = ''.join(
+            f'<th scope="row">{rich(cell)}</th>' if idx == 0 else f'<td>{rich(cell)}</td>'
+            for idx, cell in enumerate(row)
+        )
+        rows.append(f'<tr>{cells}</tr>')
+    return (f'<div class="seo-table-wrap"><table class="seo-table">{caption}'
+            f'<thead><tr>{headers}</tr></thead><tbody>{"".join(rows)}</tbody></table></div>')
+
+
+def faq_html(faqs):
+    if not faqs:
+        return ''
+    items = ''.join(f'<article class="faq-item"><h3>{e(f["q"])}</h3><p>{e(f["a"])}</p></article>' for f in faqs)
+    return f'<section id="faq" class="seo-copy"><h2>Buyer questions</h2><div class="faq-grid">{items}</div></section>'
+
+
 def article_body(article):
     output = []
     for section in article['sections']:
         body = ''.join(f'<p>{rich(p)}</p>' for p in section.get('paragraphs', []))
         if section.get('bullets'):
             body += '<ul>' + ''.join(f'<li>{rich(p)}</li>' for p in section['bullets']) + '</ul>'
+        if section.get('table'):
+            body += table_html(section['table'])
         output.append(f'<section class="seo-copy"><h2>{e(section["heading"])}</h2>{body}</section>')
+    output.append(faq_html(article.get('faq')))
     references = ''.join(f'<li><a class="text-link" href="{e(s["url"])}">{e(s["title"])}</a></li>' for s in article['sources'])
     return ''.join(output) + f'<section class="seo-copy"><h2>References</h2><ul>{references}</ul><p>{rich(article["cta"])}</p></section>'
 
@@ -39,17 +65,32 @@ def page(title, description, route, body, organization, article=None):
     for filename in ['index.html', 'factory.html', 'products.html']:
         header = header.replace(f'href="{filename}', f'href="/{filename}')
     header = header.replace('src="assets/', 'src="/assets/').replace('href="#contact"', 'href="/#contact"')
+    breadcrumbs = [
+        {'@type': 'ListItem', 'position': 1, 'name': 'Home', 'item': SITE + '/'},
+        {'@type': 'ListItem', 'position': 2, 'name': 'Buyer resources', 'item': SITE + '/resources/'},
+    ]
+    if article:
+        breadcrumbs.append({'@type': 'ListItem', 'position': 3, 'name': title, 'item': SITE + route})
     graph = [organization, {'@type': 'WebPage', '@id': SITE + route + '#webpage', 'url': SITE + route,
                            'name': title, 'description': description, 'inLanguage': 'en',
-                           'about': {'@id': SITE + '/#organization'}}]
+                           'about': {'@id': SITE + '/#organization'}},
+             {'@type': 'BreadcrumbList', 'itemListElement': breadcrumbs}]
     if article:
-        graph.append({'@type': 'Article', '@id': SITE + route + '#article', 'headline': title,
-                      'description': description, 'inLanguage': 'en', 'datePublished': article['published'],
-                      'dateModified': article['published'], 'author': {'@id': SITE + '/#organization'},
-                      'publisher': {'@id': SITE + '/#organization'}, 'mainEntityOfPage': {'@id': SITE + route + '#webpage'}})
+        article_schema = {'@type': 'Article', '@id': SITE + route + '#article', 'headline': title,
+                          'description': description, 'inLanguage': 'en', 'datePublished': article['published'],
+                          'dateModified': article['published'], 'author': {'@id': SITE + '/#organization'},
+                          'publisher': {'@id': SITE + '/#organization'}, 'mainEntityOfPage': {'@id': SITE + route + '#webpage'}}
+        if article.get('keywords'):
+            article_schema['keywords'] = article['keywords']
+        graph.append(article_schema)
+        if article.get('faq'):
+            graph.append({'@type': 'FAQPage', '@id': SITE + route + '#faq', 'inLanguage': 'en',
+                          'mainEntity': [{'@type': 'Question', 'name': f['q'],
+                                          'acceptedAnswer': {'@type': 'Answer', 'text': f['a']}} for f in article['faq']]})
     schema = json.dumps({'@context': 'https://schema.org', '@graph': graph}, ensure_ascii=False).replace('<', '\\u003c')
-    languages = ' · '.join(f'<a href="/{lang}/" lang="{lang}">{label}</a>' for lang, label in
-                           [('de', 'Deutsch'), ('fr', 'Français'), ('es', 'Español'), ('ja', '日本語'), ('ko', '한국어')])
+    languages = ' · '.join(f'<a href="/{path}/" lang="{lang}">{label}</a>' for path, lang, label in
+                           [('de', 'de', 'Deutsch'), ('fr', 'fr', 'Français'), ('es', 'es', 'Español'),
+                            ('ja', 'ja', '日本語'), ('ko', 'ko', '한국어'), ('zh-hk', 'zh-HK', '粵語 / 繁體中文')])
     disclosure = f'<p class="muted">{e(article["disclosure"])}</p>' if article else ''
     return f'''<!doctype html>
 <html lang="en"><head><meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -62,14 +103,14 @@ def page(title, description, route, body, organization, article=None):
 <meta name="twitter:description" content="{e(description)}" /><meta name="twitter:image" content="{SITE}/assets/img/factory.png" />
 <link rel="preconnect" href="https://fonts.googleapis.com" /><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;700&amp;family=Manrope:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="/styles.css?v=6" /><link rel="alternate" type="application/rss+xml" title="Xunchi buyer resources" href="/resources/feed.xml" />
+<link rel="stylesheet" href="/styles.css?v=9" /><link rel="alternate" type="application/rss+xml" title="Xunchi buyer resources" href="/resources/feed.xml" />
 <script type="application/ld+json">{schema}</script></head><body class="localized-page">{header}
 <main><section class="hero seo-hero"><div class="hero-overlay"></div><div class="container hero-content">
 <p class="kicker">Xunchi Textiles · Buyer resources</p><h1>{e(title)}</h1><p class="lead">{e(description)}</p></div></section>
 <div class="container"><article class="seo-copy">{disclosure}{body}</article>
-<nav class="seo-related" aria-label="Buyer resources"><a class="text-link" href="/resources/">All buyer resources →</a><a class="text-link" href="/custom-blanket-manufacturing.html">Custom blanket buyer guide →</a><a class="text-link" href="/#contact">Contact Xunchi →</a></nav>
+<nav class="seo-related" aria-label="Buyer resources"><a class="text-link" href="/resources/">All buyer resources →</a><a class="text-link" href="/fabrics-and-textiles.html">Knit fabrics &amp; channels →</a><a class="text-link" href="/custom-blanket-manufacturing.html">Custom blanket buyer guide →</a><a class="text-link" href="/#contact">Contact Xunchi →</a></nav>
 <p>Company information in other languages: {languages}</p></div></main>
-<footer class="footer"><div class="container footer-inner"><span>© <span id="year">2026</span> Xunchi Textiles</span><span>Shaoxing Xunchi Textiles Co., Ltd</span></div></footer><script src="/script.js?v=6" defer></script></body></html>'''
+<footer class="footer"><div class="container footer-inner"><span>© <span id="year">2026</span> Xunchi Textiles</span><span>Shaoxing Xunchi Textiles Co., Ltd</span></div></footer><script src="/script.js?v=9" defer></script></body></html>'''
 
 
 def build(organization):
