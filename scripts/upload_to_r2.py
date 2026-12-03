@@ -2,20 +2,15 @@
 """
 Upload product images to Cloudflare R2
 Preserves directory structure from assets/img/products/
+Upload and verification use CLOUDFLARE_ACCOUNT_ID, R2_ACCESS_KEY_ID and
+R2_SECRET_ACCESS_KEY from the local environment.
 """
 
 import os
 import sys
-import boto3
 from pathlib import Path
-from botocore.client import Config
 
-# R2 Configuration
-ACCOUNT_ID = "9a17635b931e5c17043064352cba4121"  # Cloudflare Account ID
-ACCESS_KEY_ID = "cd8c1b6162eff441f77b280e5d2c7bbf"
-SECRET_ACCESS_KEY = "64f5644134c09e0e9b1c9c34c1635770993389112fd590948dc7f8e7baa41cee"
 BUCKET_NAME = "xunchi-image"
-ENDPOINT_URL = f"https://{ACCOUNT_ID}.r2.cloudflarestorage.com"
 
 # Local paths
 LOCAL_IMAGE_DIR = Path("assets/img/products")
@@ -24,34 +19,38 @@ BASE_PREFIX = "assets/img/products"  # Preserve this path structure in R2
 
 def create_r2_client():
     """Create and return an S3-compatible client for R2"""
+    account_id = os.environ.get("CLOUDFLARE_ACCOUNT_ID")
+    access_key = os.environ.get("R2_ACCESS_KEY_ID")
+    secret_key = os.environ.get("R2_SECRET_ACCESS_KEY")
+    if not all((account_id, access_key, secret_key)):
+        raise ValueError("Set CLOUDFLARE_ACCOUNT_ID, R2_ACCESS_KEY_ID and R2_SECRET_ACCESS_KEY before accessing R2")
+
+    import boto3
+    from botocore.client import Config
+
     return boto3.client(
         "s3",
-        endpoint_url=ENDPOINT_URL,
-        aws_access_key_id=ACCESS_KEY_ID,
-        aws_secret_access_key=SECRET_ACCESS_KEY,
+        endpoint_url=f"https://{account_id}.r2.cloudflarestorage.com",
+        aws_access_key_id=access_key,
+        aws_secret_access_key=secret_key,
         config=Config(signature_version="s3v4"),
-        region_name="auto",  # R2 uses 'auto' region
+        region_name="auto",
     )
 
 
 def upload_images(dry_run=False):
     """Upload all images to R2 preserving directory structure"""
 
-    if ACCOUNT_ID == "YOUR_ACCOUNT_ID_HERE":
-        print("ERROR: Please set your Cloudflare Account ID in the script")
-        sys.exit(1)
-
     if not LOCAL_IMAGE_DIR.exists():
         print(f"ERROR: Directory {LOCAL_IMAGE_DIR} not found")
         sys.exit(1)
 
-    # Create R2 client
-    try:
-        s3 = create_r2_client()
-        print(f"✓ Connected to R2 bucket: {BUCKET_NAME}")
-    except Exception as e:
-        print(f"✗ Failed to connect to R2: {e}")
-        sys.exit(1)
+    if not dry_run:
+        try:
+            s3 = create_r2_client()
+        except (ImportError, ValueError) as error:
+            print(f"Error: {error}", file=sys.stderr)
+            sys.exit(1)
 
     # Find all image files
     image_extensions = {".jpg", ".jpeg", ".png", ".gif", ".webp"}
@@ -139,7 +138,11 @@ def get_content_type(extension):
 
 def verify_upload():
     """Verify a random sample of uploaded images"""
-    s3 = create_r2_client()
+    try:
+        s3 = create_r2_client()
+    except (ImportError, ValueError) as error:
+        print(f"Error: {error}", file=sys.stderr)
+        sys.exit(1)
 
     print("\nVerifying uploads...")
 
