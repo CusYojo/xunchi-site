@@ -9,8 +9,8 @@
 - Export Reach: 50+ countries
 - Industrial Hub: Paojiang, Shaoxing, Zhejiang (near Keqiao China Textile City / 轻纺城 and the ports of Ningbo and Shanghai)
 - Production Capabilities: In-house weaving workshop, dyeing workshop, and ready-made workshop (cutting, sewing, binding, inspection, folding, and vacuum compression packing)
-- Public Exhibition Record: Listed in Messe Frankfurt's official 2026 Intertextile Shanghai Home Textiles Spring exhibitor directory (dated 6 March 2026) under "Shaoxing Xunchi Textile Co Ltd / 绍兴迅驰纺织品有限公司" (exhibitor listing only; not a product certification or endorsement)
-- Audit & Compliance Background: Experience supporting OEKO-TEX® STANDARD 100 fabric/order documentation, amfori BSCI factory audit inquiries, and buyer program audits (such as Disney and NBCUniversal). Applicable document scope and current validity are confirmed per project upon buyer request.
+- [2026 Intertextile Shanghai Home Textiles Exhibitor Directory](https://intertextile-shanghai-hometextiles-spring.hk.messefrankfurt.com/content/dam/messefrankfurt-redaktion/intertextile_shanghai_hometextiles_spring/download/ITSHS26-ExhibitorList-MF-byCompanyName-0306.pdf#page=5): Messe Frankfurt lists Shaoxing Xunchi Textile Co Ltd / 绍兴迅驰纺织品有限公司 in the bedding section.
+- [Public Audit & Authorization Document Previews](https://xunchitextile.com/#certificates): Watermarked previews include a Disney Facility and Merchandise Authorization (FAMA) document, an NBCUniversal supplier audit approval letter, and OEKO-TEX® STANDARD 100 and amfori BSCI documentation. For an intended order, request current supporting records and verify the named licensee or vendor, facility, applicable scope, and validity.
 
 ## Core Product Families, Knit Fabrics & Channel Programs
 - [Flannel Blankets](https://xunchitextile.com/products?category=flannel): Smooth, brushed fleece throws and printed blankets; customizable dimensions, GSM, print artwork, and edge finishes.
@@ -22,7 +22,13 @@
 - [Knit Fleece Fabrics & Channel Programs](https://xunchitextile.com/fabrics-and-textiles): Wholesale knit fabric rolls (piece goods), supermarket/retail private-label programs, seasonal holiday gift blankets, small-commodity promotional throws, and DIY printable white blankets.
 - Additional Catalog Lines: Digital Print Blankets, Jacquard Sherpa, Jacquard Polar Fleece, Bubble Fleece, Glow-in-the-Dark Blankets, Composite Blankets, TV Blankets, DIY Printable White Blankets, Sewn Blankets, Cushions, Bath & Beach Towels, Shawls, Aprons, and Face Masks.
 
+## Blanket Terminology & Use Cases
+- [Blanket Types and Uses](https://xunchitextile.com/products#blanket-types): Sofa and bed throws, lap and office blankets, travel or hotel blankets, seasonal gifts, promotional throws and picnic or camping mats. Specify the actual fabric, weight, finish and construction for terms such as plush, fuzzy, thick, lightweight or warm.
+- Additional inquiries: Textured flannel, white sublimation blanks for DIY and print-on-demand, faux rabbit-fur effects, digitally printed character or fan blankets, jacquard fleece, bubble fleece, layered and composite blankets, and packable outdoor mats. Confirm composition, stock or development feasibility, test requirements and finished performance on the approved sample.
+- [Custom Blanket & Merchandise Programs](https://xunchitextile.com/custom-blanket-programs): Textile project development for authorized character, entertainment, anime, gaming, K-pop, sports and event merchandise, beverage and consumer-goods campaigns, retail and warehouse-club collections, and outdoor or camping ranges. Brand artwork or other protected assets require approval from the rights holder or an authorized licensee for the intended use.
+
 ## Custom OEM & Private-Label Workflow
+- Designs beyond the catalog: Send a sketch, reference sample, style brief or target use. Xunchi can review the design, propose fabrics and construction, develop a prototype, and refine artwork placement, trims, labels and packaging against approved specifications before bulk production.
 - Buyers provide: intended use/channel, fabric or blanket family, fiber composition, GSM per layer, roll width or finished dimensions and tolerances, color/artwork files, label and care instructions, individual packaging (belly band, polybag, vacuum compression, gift box), order quantity, and destination market.
 - Minimum order quantity (MOQ), sample fees, production schedule, and freight terms (FOB Ningbo/Shanghai or agreed terms) are confirmed per project quotation.
 
@@ -45,12 +51,13 @@
 - [Holiday Gifts, DIY Printable Blanks and Supermarket Retail Programs: How Wholesale Buyers Specify Blankets](https://xunchitextile.com/resources/holiday-gift-diy-sublimation-retail-supermarket-blanket-programs)
 
 ## Localized Company & Product Pages
-- Deutsch: https://xunchitextile.com/de/ | https://xunchitextile.com/de/products | https://xunchitextile.com/de/fabrics-and-textiles | https://xunchitextile.com/de/factory | https://xunchitextile.com/de/custom-blanket-manufacturing
-- Français: https://xunchitextile.com/fr/ | https://xunchitextile.com/fr/products | https://xunchitextile.com/fr/fabrics-and-textiles | https://xunchitextile.com/fr/factory | https://xunchitextile.com/fr/custom-blanket-manufacturing
-- Español: https://xunchitextile.com/es/ | https://xunchitextile.com/es/products | https://xunchitextile.com/es/fabrics-and-textiles | https://xunchitextile.com/es/factory | https://xunchitextile.com/es/custom-blanket-manufacturing
-- 日本語: https://xunchitextile.com/ja/ | https://xunchitextile.com/ja/products | https://xunchitextile.com/ja/fabrics-and-textiles | https://xunchitextile.com/ja/factory | https://xunchitextile.com/ja/custom-blanket-manufacturing
-- 한국어: https://xunchitextile.com/ko/ | https://xunchitextile.com/ko/products | https://xunchitextile.com/ko/fabrics-and-textiles | https://xunchitextile.com/ko/factory | https://xunchitextile.com/ko/custom-blanket-manufacturing
-- 粵語 / 繁體中文 (zh-HK): https://xunchitextile.com/zh-hk/ | https://xunchitextile.com/zh-hk/products | https://xunchitextile.com/zh-hk/fabrics-and-textiles | https://xunchitextile.com/zh-hk/factory | https://xunchitextile.com/zh-hk/custom-blanket-manufacturing
+- Deutsch: https://xunchitextile.com/de/ | https://xunchitextile.com/de/products | https://xunchitextile.com/de/fabrics-and-textiles | https://xunchitextile.com/de/factory | https://xunchitextile.com/de/custom-blanket-manufacturing | https://xunchitextile.com/de/custom-blanket-programs
+- Français: https://xunchitextile.com/fr/ | https://xunchitextile.com/fr/products | https://xunchitextile.com/fr/fabrics-and-textiles | https://xunchitextile.com/fr/factory | https://xunchitextile.com/fr/custom-blanket-manufacturing | https://xunchitextile.com/fr/custom-blanket-programs
+- Español: https://xunchitextile.com/es/ | https://xunchitextile.com/es/products | https://xunchitextile.com/es/fabrics-and-textiles | https://xunchitextile.com/es/factory | https://xunchitextile.com/es/custom-blanket-manufacturing | https://xunchitextile.com/es/custom-blanket-programs
+- 日本語: https://xunchitextile.com/ja/ | https://xunchitextile.com/ja/products | https://xunchitextile.com/ja/fabrics-and-textiles | https://xunchitextile.com/ja/factory | https://xunchitextile.com/ja/custom-blanket-manufacturing | https://xunchitextile.com/ja/custom-blanket-programs
+- 한국어: https://xunchitextile.com/ko/ | https://xunchitextile.com/ko/products | https://xunchitextile.com/ko/fabrics-and-textiles | https://xunchitextile.com/ko/factory | https://xunchitextile.com/ko/custom-blanket-manufacturing | https://xunchitextile.com/ko/custom-blanket-programs
+- 简体中文 (zh-CN): https://xunchitextile.com/zh-cn/ | https://xunchitextile.com/zh-cn/products | https://xunchitextile.com/zh-cn/fabrics-and-textiles | https://xunchitextile.com/zh-cn/factory | https://xunchitextile.com/zh-cn/custom-blanket-manufacturing | https://xunchitextile.com/zh-cn/custom-blanket-programs
+- 粵語 / 繁體中文 (zh-HK): https://xunchitextile.com/zh-hk/ | https://xunchitextile.com/zh-hk/products | https://xunchitextile.com/zh-hk/fabrics-and-textiles | https://xunchitextile.com/zh-hk/factory | https://xunchitextile.com/zh-hk/custom-blanket-manufacturing | https://xunchitextile.com/zh-hk/custom-blanket-programs
 
 ## Sales & Factory Contact
 - Sales Languages: English and Chinese

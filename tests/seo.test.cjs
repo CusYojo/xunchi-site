@@ -4,14 +4,15 @@ const fs = require('node:fs');
 const path = require('node:path');
 const root = path.resolve(__dirname, '..');
 const domain = 'https://xunchitextile.com';
-const languages = ['en', 'de', 'fr', 'es', 'ja', 'ko', 'zh-HK'];
-const langDir = lang => (lang === 'zh-HK' ? 'zh-hk' : lang);
-const routes = ['', 'products', 'fabrics-and-textiles', 'factory', 'custom-blanket-manufacturing'];
+const languages = ['en', 'de', 'fr', 'es', 'ja', 'ko', 'zh-CN', 'zh-HK'];
+const langDir = lang => lang.toLowerCase();
+const programsRoute = 'custom-blanket-programs';
+const routes = ['', 'products', 'fabrics-and-textiles', 'factory', 'custom-blanket-manufacturing', programsRoute];
 const urlFor = (lang, route) => domain + (lang === 'en' ? '/' : `/${langDir(lang)}/`) + route;
 const fileFor = (lang, route) => path.join(root, lang === 'en' ? '' : langDir(lang), route ? `${route}.html` : 'index.html');
 const read = (lang, route) => fs.readFileSync(fileFor(lang, route), 'utf8');
 
-test('all 35 core pages have self canonicals and reciprocal seven-language alternates', () => {
+test('all 48 core pages have self canonicals and reciprocal eight-language alternates', () => {
   for (const lang of languages) for (const route of routes) {
     const html = read(lang, route);
     assert.match(html, new RegExp(`<html lang="${lang}">`));
@@ -19,7 +20,7 @@ test('all 35 core pages have self canonicals and reciprocal seven-language alter
     assert.equal(canonical.length, 1);
     assert.equal(canonical[0][1], urlFor(lang, route));
     const alternates = new Map([...html.matchAll(/<link rel="alternate" hreflang="([^"]+)" href="([^"]+)"/g)].map(m => [m[1], m[2]]));
-    assert.equal(alternates.size, 8);
+    assert.equal(alternates.size, languages.length + 1);
     for (const other of languages) assert.equal(alternates.get(other), urlFor(other, route));
     assert.equal(alternates.get('x-default'), urlFor('en', route));
     assert.equal((html.match(/<h1\b/g) || []).length, 1);
@@ -62,7 +63,7 @@ test('localized main content is static, assets exist, and internal links resolve
     const file = fileFor(lang, route), html = fs.readFileSync(file, 'utf8');
     if (lang !== 'en') {
       const main = html.match(/<main[\s\S]*?<\/main>/)[0];
-      assert.ok(main.length > (lang === 'zh-HK' ? 2000 : 3000), file);
+      assert.ok(main.length > (lang.startsWith('zh-') ? 2000 : 3000), file);
       assert.ok(!main.includes('This extra context helps buyers and AI-driven search tools'));
       if (route === 'products') assert.equal((main.match(/class="seo-product"/g) || []).length, 6);
     }
@@ -103,6 +104,30 @@ test('GEO assets: llms.txt exists and product and fabric pages expose comparison
     const fabricsHtml = read(lang, 'fabrics-and-textiles');
     assert.match(fabricsHtml, /<table class="seo-table">/);
   }
+});
+
+test('localized product terminology and custom programs are visible without JavaScript', () => {
+  for (const lang of languages) {
+    const href = `/${lang === 'en' ? '' : langDir(lang) + '/'}${programsRoute}.html`;
+    const catalog = read(lang, 'products');
+    const guide = read(lang, 'custom-blanket-manufacturing');
+    const program = read(lang, programsRoute);
+    const terms = catalog.match(/<div id="blanket-types"[\s\S]*?<\/div>/)?.[0];
+    assert.ok(terms, `${lang} catalog must expose buyer terminology and applications`);
+    assert.ok((terms.match(/<h2>/g) || []).length >= 4, lang);
+    assert.ok(catalog.includes(`href="${href}"`), lang);
+    assert.ok(guide.includes(`href="${href}"`), lang);
+    assert.match(program, /id="documentation"/);
+    assert.match(program, /href="\/#certificates"/);
+    assert.match(program, /Facility and Merchandise Authorization/);
+    assert.match(program, /href="https:\/\/impact\.disney\.com\//);
+    const schema = JSON.parse(program.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1]);
+    const service = schema['@graph'].find(entity => entity['@type'] === 'Service');
+    assert.equal(service.provider['@id'], `${domain}/#organization`);
+    assert.equal(service.url, urlFor(lang, programsRoute));
+  }
+  const llms = fs.readFileSync(path.join(root, 'llms.txt'), 'utf8');
+  for (const lang of languages) assert.ok(llms.includes(urlFor(lang, programsRoute)), lang);
 });
 
 test('homepage HTML exposes the first five curated showcase images and category links', () => {

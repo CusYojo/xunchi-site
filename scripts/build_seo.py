@@ -7,10 +7,19 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 SITE = 'https://xunchitextile.com'
-LANGS = ['en', 'de', 'fr', 'es', 'ja', 'ko', 'zh-HK']
-LANG_DIRS = {'zh-HK': 'zh-hk'}
-ROUTES = {'home': '', 'products': 'products', 'fabrics': 'fabrics-and-textiles', 'factory': 'factory', 'guide': 'custom-blanket-manufacturing'}
-LABELS = ['English', 'Deutsch', 'Français', 'Español', '日本語', '한국어', '粵語 / 繁體中文']
+LANGS = ['en', 'de', 'fr', 'es', 'ja', 'ko', 'zh-CN', 'zh-HK']
+LANG_DIRS = {'zh-CN': 'zh-cn', 'zh-HK': 'zh-hk'}
+ROUTES = {
+    'home': '',
+    'products': 'products',
+    'fabrics': 'fabrics-and-textiles',
+    'factory': 'factory',
+    'guide': 'custom-blanket-manufacturing',
+    'programs': 'custom-blanket-programs',
+}
+HAND_AUTHORED_ENGLISH = {'home', 'products', 'factory'}
+FAMA_REFERENCE = 'https://impact.disney.com/app/uploads/Current/Disney_ILSManual_final_EN.pdf#page=12'
+LABELS = ['English', 'Deutsch', 'Français', 'Español', '日本語', '한국어', '简体中文', '粵語 / 繁體中文']
 PHOTOS = {
     'flannel': '2020/flannel/69b030b50c86df7822c7fb14e2ffafdf.jpg',
     'sherpa': '2021/sherpa/e786d6c4361c9d808489974c994f1ee2.jpg',
@@ -73,7 +82,9 @@ def organization():
                 'Double-ply blankets',
                 'Picnic mats',
                 'Holiday gift and promotional blankets',
-                'DIY sublimation printable white blankets'
+                'DIY sublimation printable white blankets',
+                'Custom blanket design and product development',
+                'Promotional and licensed merchandise production inquiries'
             ],
             'telephone': '+8657588172981', 'email': 'xunwzy@zjxcfzp.com', 'address': address(OFFICE),
             'location': {'@type': 'Place', 'name': 'Xunchi Textiles factory', 'address': address(FACTORY)},
@@ -107,6 +118,12 @@ def schema(data, page, faqs):
                            'url': collection_url + f'#{family["key"]}'}
                           for idx, family in enumerate(content['families'], 1)
                       ]})
+    if page == 'programs':
+        service_id = url(data['lang'], page) + '#service'
+        webpage['mainEntity'] = {'@id': service_id}
+        graph.append({'@type': 'Service', '@id': service_id, 'name': content['heading'],
+                      'description': content['description'], 'url': url(data['lang'], page),
+                      'provider': {'@id': SITE + '/#organization'}})
     if faqs:
         graph.append({'@type': 'FAQPage', '@id': url(data['lang'], page) + '#faq', 'inLanguage': data['lang'],
                       'mainEntity': [{'@type': 'Question', 'name': f['q'],
@@ -144,14 +161,27 @@ def comparison_table(data, page='products'):
             f'<thead><tr>{headers}</tr></thead><tbody>{"".join(rows)}</tbody></table></div>')
 
 
+def section_body(section):
+    body = ''.join(f'<p>{e(paragraph)}</p>' for paragraph in section.get('paragraphs', []))
+    if section.get('bullets'):
+        body += '<ul>' + ''.join(f'<li>{e(bullet)}</li>' for bullet in section['bullets']) + '</ul>'
+    return body
+
+
 def sections(content):
-    result = []
-    for section in content['sections']:
-        body = ''.join(f'<p>{e(p)}</p>' for p in section.get('paragraphs', []))
-        if section.get('bullets'):
-            body += '<ul>' + ''.join(f'<li>{e(p)}</li>' for p in section['bullets']) + '</ul>'
-        result.append(f'<section class="seo-copy"><h2>{e(section["heading"])}</h2>{body}</section>')
-    return ''.join(result)
+    return ''.join(f'<section class="seo-copy"><h2>{e(section["heading"])}</h2>'
+                   f'{section_body(section)}</section>' for section in content['sections'])
+
+
+def product_uses(data):
+    return f'<div id="blanket-types">{sections(data["productUses"])}</div>'
+
+
+def program_documentation(content):
+    doc = content['documentation']
+    return (f'<section id="documentation" class="seo-copy"><h2>{e(doc["heading"])}</h2>'
+            f'{section_body(doc)}<p><a class="text-link" href="/#certificates">{e(doc["linkLabel"])}</a></p>'
+            f'<p><a class="text-link" href="{FAMA_REFERENCE}">{e(content["famaSourceLabel"])}</a></p></section>')
 
 
 def faq_html(data, content):
@@ -164,6 +194,8 @@ def faq_html(data, content):
 def navigation(data, page):
     items = []
     for key in ROUTES:
+        if (key == 'programs' and page != 'programs') or (key == 'guide' and page == 'programs'):
+            continue
         current = ' aria-current="page"' if key == page else ''
         items.append(f'<a href="{href(data["lang"], key)}"{current}>{e(data["nav"][key])}</a>')
     return ''.join(items) + f'<a href="#contact">{e(data["nav"]["contact"])}</a>' + switcher(data, page)
@@ -188,7 +220,9 @@ def render(data, page):
         body = (f'<section><h2 class="section-title">{e(data["nav"]["products"])}</h2>'
                 + families(data) + comparison_table(data, 'products')
                 + f'<p><a class="btn btn-ghost" href="/products.html#catalog" lang="en">{e(data["common"]["catalogLink"])}</a></p></section>'
-                + body)
+                + product_uses(data) + body)
+    elif page == 'programs':
+        body += program_documentation(c)
     elif page == 'fabrics':
         body = comparison_table(data, 'fabrics') + body
     elif page in ['home', 'factory']:
@@ -305,11 +339,13 @@ def update_english(data, page):
     block = '<!-- BEGIN SEO CONTENT -->'
     text = re.sub(r'<!-- BEGIN SEO CONTENT -->[\s\S]*?<!-- END SEO CONTENT -->\s*', '', text)
     if page == 'products':
-        extra = f'<h2 class="section-title">{e(data["pages"]["products"]["heading"])}</h2><p>{e(data["pages"]["products"]["intro"])}</p>{families(data)}{comparison_table(data, "products")}'
+        extra = (f'<h2 class="section-title">{e(content["heading"])}</h2><p>{e(content["intro"])}</p>'
+                 + families(data) + comparison_table(data) + product_uses(data))
     else:
         extra = '<h2 class="section-title">Preparing a custom blanket or fabric order?</h2><p>Compare knit fleece fabrics and blanket constructions, explore Shaoxing (near Keqiao China Textile City) manufacturing for retail, supermarket, holiday gift, small-commodity and DIY printable programs, and learn what to confirm before approving a sample.</p>'
     extra += '<p><a class="text-link" href="/fabrics-and-textiles.html">Knit fleece fabrics, Shaoxing hub &amp; retail/gift programs →</a></p>'
     extra += '<p><a class="text-link" href="/custom-blanket-manufacturing.html">Custom blanket manufacturing &amp; private label buyer guide →</a></p>'
+    extra += f'<p><a class="text-link" href="{href("en", "programs")}">{e(data["nav"]["programs"])} →</a></p>'
     extra += '<p><a class="text-link" href="/resources/">Blanket sourcing articles and sample-approval checklists →</a></p>'
     section_id = ' id="product-families"' if page == 'products' else ''
     text = text.replace('<section id="contact"', block + f'<section{section_id} class="section"><div class="container">' + extra + '</div></section><!-- END SEO CONTENT -->\n<section id="contact"')
@@ -318,18 +354,28 @@ def update_english(data, page):
     target.write_text(text)
 
 
+def locale_content(folder, lang):
+    return json.loads((ROOT / 'seo' / folder / f'{lang}.json').read_text())
+
+
+def load_locale(lang):
+    data = locale_content('locales', lang)
+    programs = locale_content('custom-programs', lang)
+    data = {**data, 'pages': {**data['pages'], 'programs': programs},
+            'nav': {**data['nav'], 'programs': programs['label']},
+            'productUses': locale_content('product-uses', lang)}
+    if data['lang'] != lang or set(data['pages']) != set(ROUTES):
+        raise ValueError(f'Invalid locale: {lang}')
+    if {family['key'] for family in data['pages']['products']['families']} != set(PHOTOS):
+        raise ValueError(f'Invalid product families: {lang}')
+    return data
+
+
 def main():
-    locales = {}
-    for lang in LANGS:
-        data = json.loads((ROOT / 'seo' / 'locales' / f'{lang}.json').read_text())
-        if data['lang'] != lang or set(data['pages']) != set(ROUTES):
-            raise ValueError(f'Invalid locale: {lang}')
-        if {f['key'] for f in data['pages']['products']['families']} != set(PHOTOS):
-            raise ValueError(f'Invalid product families: {lang}')
-        locales[lang] = data
+    locales = {lang: load_locale(lang) for lang in LANGS}
     for lang, data in locales.items():
         for page in ROUTES:
-            if lang == 'en' and page not in {'guide', 'fabrics'}:
+            if lang == 'en' and page in HAND_AUTHORED_ENGLISH:
                 update_english(data, page)
             else:
                 folder = ROOT if lang == 'en' else ROOT / lang_dir(lang)

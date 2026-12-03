@@ -1,0 +1,63 @@
+{
+  "label": "Personalización",
+  "title": "Mantas a medida para tiendas y eventos | Xunchi Textiles",
+  "description": "Desarrolle mantas y artículos textiles para el comercio minorista, personajes bajo licencia, eventos deportivos, promociones y colecciones para exterior.",
+  "heading": "Mantas y artículos textiles a medida para su colección",
+  "intro": "Xunchi Textiles colabora con licenciatarios, minoristas y compradores de artículos promocionales en el desarrollo de productos. Puede encargar mantas estampadas, cojines y mantas de pícnic o plantear un diseño nuevo a partir de sus requisitos.",
+  "sections": [
+    {
+      "heading": "Personajes bajo licencia, videojuegos y artículos para fans",
+      "paragraphs": [
+        "Una colección para cine, animación o parques temáticos puede incluir una manta de franela estampada con un superhéroe o una princesa, una manta sherpa para una colección de fantasía o un cojín en un set de regalo. Un diseño de anime japonés o de videojuegos puede requerir líneas finas y colores precisos. Para los artículos de fans del K-pop, defina las imágenes de artistas, los diseños de gira o los colores del grupo aprobados.",
+        "Si el diseño usa personajes, nombres, logotipos o imágenes protegidas, confirme la autorización escrita, la categoría de producto y el territorio de venta antes de enviar los archivos protegidos para su revisión o de iniciar la producción. Podemos revisar el tejido, las medidas y el embalaje por adelantado."
+      ]
+    },
+    {
+      "heading": "Deportes, eventos y regalos promocionales",
+      "paragraphs": [
+        "Para clubes, ligas, torneos de fútbol y competiciones de motor, valore una manta polar para el estadio o una manta de viaje con correa. Una manta estampada o una manta de pícnic personalizada puede encajar en campañas estacionales de bebidas y otros productos de gran consumo.",
+        "Indique la fecha del evento, la cantidad, el presupuesto unitario y el embalaje previsto. Un artículo de tienda para aficionados puede requerir medidas y acabados diferentes de un regalo que se entrega a la entrada."
+      ]
+    },
+    {
+      "heading": "Marca propia para tiendas y colecciones de exterior",
+      "paragraphs": [
+        "Para supermercados, clubes de compra, grandes almacenes y tiendas en línea, podemos estudiar las etiquetas, la posición del código de barras, las fajas, las cajas de regalo, los paquetes múltiples y el marcado de cajas de transporte.",
+        "Para camping, viajes y actividades al aire libre, valore una manta fácil de transportar o una manta de pícnic plegable con un reverso adecuado. Defina las medidas plegadas y desplegadas, los cuidados y los ensayos necesarios para declarar la resistencia al agua."
+      ]
+    },
+    {
+      "heading": "Desarrollo de productos fuera de catálogo",
+      "paragraphs": [
+        "Envíe un boceto, una muestra o una descripción del uso previsto. Podemos proponer tejido, gramaje, dimensiones, confección de una o dos capas, posición del estampado, acabado de bordes y embalaje. Revise una prueba de estampación y una muestra física representativa antes de aprobar la producción en serie."
+      ],
+      "bullets": [
+        "Uso, mercado de destino, canal de venta y fecha de entrega deseada",
+        "Cantidad estimada, precio objetivo, tacto y dimensiones finales",
+        "Embalaje, ensayos requeridos y autorización de imágenes cuando proceda"
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Qué es Disney FAMA y cuándo se aplica?",
+      "a": "La Facility and Merchandise Authorization (FAMA) de Disney permite al licenciatario o proveedor indicado utilizar una instalación concreta para fabricar productos de marca Disney. Antes de iniciar un proyecto sujeto a este requisito, el licenciatario o proveedor debe declarar la instalación y obtener la FAMA correspondiente."
+    },
+    {
+      "q": "¿Puedo pedir un diseño o un artículo textil que no esté en el catálogo?",
+      "a": "Sí. Explique el uso previsto y comparta un ejemplo del resultado deseado. Xunchi puede revisar los requisitos, proponer tejidos o métodos de confección y confirmar si es viable preparar una muestra."
+    },
+    {
+      "q": "¿De qué dependen el pedido mínimo y los ensayos?",
+      "a": "El pedido mínimo y el coste de las muestras dependen del tejido, el estampado, las dimensiones, la confección y el embalaje. Los ensayos y documentos de aprobación se concretan para cada producto, comprador y mercado de destino."
+    }
+  ],
+  "documentation": {
+    "heading": "Documentos publicados para consulta",
+    "paragraphs": [
+      "Nuestro sitio muestra versiones con datos ocultos de una FAMA de Disney y de una carta de NBCUniversal de aprobación tras una auditoría a un proveedor. Para un pedido concreto, confirme con el comprador y el titular de los derechos quién emitió el documento, a qué instalación se refiere, su alcance y su vigencia."
+    ],
+    "linkLabel": "Ver los documentos publicados"
+  },
+  "famaSourceLabel": "Manual del programa International Labor Standards de Disney"
+}

@@ -90,7 +90,8 @@ def page(title, description, route, body, organization, article=None):
     schema = json.dumps({'@context': 'https://schema.org', '@graph': graph}, ensure_ascii=False).replace('<', '\\u003c')
     languages = ' · '.join(f'<a href="/{path}/" lang="{lang}">{label}</a>' for path, lang, label in
                            [('de', 'de', 'Deutsch'), ('fr', 'fr', 'Français'), ('es', 'es', 'Español'),
-                            ('ja', 'ja', '日本語'), ('ko', 'ko', '한국어'), ('zh-hk', 'zh-HK', '粵語 / 繁體中文')])
+                            ('ja', 'ja', '日本語'), ('ko', 'ko', '한국어'), ('zh-cn', 'zh-CN', '简体中文'),
+                            ('zh-hk', 'zh-HK', '粵語 / 繁體中文')])
     disclosure = f'<p class="muted">{e(article["disclosure"])}</p>' if article else ''
     return f'''<!doctype html>
 <html lang="en"><head><meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -108,7 +109,7 @@ def page(title, description, route, body, organization, article=None):
 <main><section class="hero seo-hero"><div class="hero-overlay"></div><div class="container hero-content">
 <p class="kicker">Xunchi Textiles · Buyer resources</p><h1>{e(title)}</h1><p class="lead">{e(description)}</p></div></section>
 <div class="container"><article class="seo-copy">{disclosure}{body}</article>
-<nav class="seo-related" aria-label="Buyer resources"><a class="text-link" href="/resources/">All buyer resources →</a><a class="text-link" href="/fabrics-and-textiles.html">Knit fabrics &amp; channels →</a><a class="text-link" href="/custom-blanket-manufacturing.html">Custom blanket buyer guide →</a><a class="text-link" href="/#contact">Contact Xunchi →</a></nav>
+<nav class="seo-related" aria-label="Buyer resources"><a class="text-link" href="/resources/">All buyer resources →</a><a class="text-link" href="/fabrics-and-textiles.html">Knit fabrics &amp; channels →</a><a class="text-link" href="/custom-blanket-manufacturing.html">Custom blanket buyer guide →</a><a class="text-link" href="/custom-blanket-programs.html">Custom blanket and merchandise programs →</a><a class="text-link" href="/#contact">Contact Xunchi →</a></nav>
 <p>Company information in other languages: {languages}</p></div></main>
 <footer class="footer"><div class="container footer-inner"><span>© <span id="year">2026</span> Xunchi Textiles</span><span>Shaoxing Xunchi Textiles Co., Ltd</span></div></footer><script src="/script.js?v=9" defer></script></body></html>'''
 

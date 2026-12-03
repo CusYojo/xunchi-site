@@ -11,6 +11,7 @@ Xunchi's product families include flannel, sherpa, polar fleece, coral fleece an
 - [Product catalog and blanket families](https://xunchitextile.com/products)
 - [Factory information and photographs](https://xunchitextile.com/factory)
 - [Custom blanket and private-label buyer guide](https://xunchitextile.com/custom-blanket-manufacturing)
+- [Custom blanket and merchandise programs](https://xunchitextile.com/custom-blanket-programs)
 - [Buyer resources and practical sourcing articles](https://xunchitextile.com/resources/)
 - [Buyer resources RSS feed](https://xunchitextile.com/resources/feed.xml)
 
@@ -18,7 +19,7 @@ The company is listed in Messe Frankfurt's [official 2026 Intertextile Shanghai 
 
 ## Languages
 
-Core company, product, factory and buyer-guide pages are available in [English](https://xunchitextile.com/), [Deutsch](https://xunchitextile.com/de/), [Français](https://xunchitextile.com/fr/), [Español](https://xunchitextile.com/es/), [日本語](https://xunchitextile.com/ja/) and [한국어](https://xunchitextile.com/ko/). The full interactive image gallery and original buyer-resource articles are currently in English. Sales communication is available in English and Chinese.
+Core company, product, factory, custom-program and buyer-guide pages are available in [English](https://xunchitextile.com/), [Deutsch](https://xunchitextile.com/de/), [Français](https://xunchitextile.com/fr/), [Español](https://xunchitextile.com/es/), [日本語](https://xunchitextile.com/ja/) [한국어](https://xunchitextile.com/ko/), [简体中文](https://xunchitextile.com/zh-cn/) and [繁體中文](https://xunchitextile.com/zh-hk/). The full interactive image gallery and original buyer-resource articles are currently in English. Sales communication is available in English and Chinese.
 
 ## Contact
 

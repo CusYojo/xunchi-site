@@ -1,0 +1,63 @@
+{
+  "label": "Sur mesure",
+  "title": "Plaids personnalisés pour magasins et événements | Xunchi Textiles",
+  "description": "Développez des plaids et articles textiles sur mesure pour la distribution, les licences de personnages, le sport, les promotions et le plein air.",
+  "heading": "Plaids et articles textiles sur mesure pour vos collections",
+  "intro": "Xunchi Textiles accompagne les licenciés, les enseignes et les acheteurs d’objets promotionnels. Nous pouvons étudier un plaid imprimé, un coussin ou un tapis de pique-nique, ainsi qu’un produit à développer à partir de votre cahier des charges.",
+  "sections": [
+    {
+      "heading": "Personnages sous licence, jeux vidéo et produits pour les fans",
+      "paragraphs": [
+        "Une collection de cinéma, d’animation ou de parc à thème peut inclure un plaid en flanelle avec un super-héros ou une princesse, une couverture sherpa pour un univers fantastique ou un coussin dans un coffret. Pour un anime japonais ou un jeu vidéo, précisez les détails du dessin et les couleurs à reproduire. Pour des articles destinés aux fans de K-pop, définissez les portraits, visuels de tournée ou couleurs du groupe approuvés.",
+        "Pour les personnages, noms, logos et portraits protégés, confirmez l’autorisation écrite, la catégorie de produits et le territoire de vente avant d’envoyer les fichiers protégés pour examen ou de lancer la fabrication. Le tissu, les dimensions et l’emballage peuvent être étudiés en amont."
+      ]
+    },
+    {
+      "heading": "Sport, événements et cadeaux promotionnels",
+      "paragraphs": [
+        "Pour les clubs, ligues, tournois de football ou événements de sport automobile, nous pouvons étudier une couverture polaire de stade ou un plaid de voyage avec sangle. Un plaid imprimé ou un tapis de pique-nique personnalisé peut convenir à une campagne de promotion de boissons ou de produits de grande consommation.",
+        "Indiquez la date de l’événement, le volume, le prix cible à l’unité et les contraintes d’emballage. Un article vendu en boutique de supporters peut avoir des dimensions et une présentation différentes d’un cadeau distribué à l’entrée."
+      ]
+    },
+    {
+      "heading": "Marques de distributeur et gammes de plein air",
+      "paragraphs": [
+        "Pour les supermarchés, clubs-entrepôts, grands magasins et sites marchands, nous pouvons étudier les étiquettes, les codes-barres, les bandeaux, les coffrets, les lots et le marquage des cartons selon le mode de vente.",
+        "Pour les gammes de camping, de voyage et de plein air, envisagez une couverture facile à transporter ou un tapis de pique-nique pliable doté d’un envers adapté. Précisez les dimensions dépliées et pliées, l’entretien et les essais nécessaires pour toute allégation de résistance à l’eau."
+      ]
+    },
+    {
+      "heading": "Développer un produit absent du catalogue",
+      "paragraphs": [
+        "Envoyez un croquis, un échantillon ou une description de l’usage prévu. Nous pouvons proposer un tissu et un grammage, des dimensions, un montage à une ou deux couches, l’emplacement du motif, les finitions et le conditionnement. Validez l’épreuve d’impression et un échantillon physique représentatif avant la production en série."
+      ],
+      "bullets": [
+        "Usage, marché de destination, canal de vente et délai souhaité",
+        "Quantité estimée, prix cible, toucher recherché et dimensions finies",
+        "Emballage, essais demandés et autorisation des visuels si nécessaire"
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Qu’est-ce que l’autorisation Disney FAMA et quand s’applique-t-elle ?",
+      "a": "La Facility and Merchandise Authorization (FAMA) de Disney autorise le licencié ou le fournisseur désigné à utiliser un établissement précis pour fabriquer des articles de marque Disney. Pour un projet concerné, le licencié ou fournisseur doit déclarer cet établissement et obtenir la FAMA avant la production."
+    },
+    {
+      "q": "Puis-je demander un article textile qui ne figure pas au catalogue ?",
+      "a": "Oui. Décrivez l’usage et présentez un exemple du résultat attendu. Xunchi peut étudier la demande, proposer des matières ou des constructions et confirmer la faisabilité d’un échantillon."
+    },
+    {
+      "q": "De quoi dépendent le minimum de commande et les essais ?",
+      "a": "Le minimum de commande et les frais d’échantillonnage varient selon le tissu, le motif, les dimensions, la construction et l’emballage. Les essais et documents d’approbation sont définis en fonction du produit, du cahier des charges et du marché de destination."
+    }
+  ],
+  "documentation": {
+    "heading": "Aperçus de documents publiés",
+    "paragraphs": [
+      "Notre site présente deux aperçus partiellement masqués, celui d’une autorisation Disney FAMA et celui d’une lettre NBCUniversal d’approbation à la suite d’un audit de fournisseur. Pour une commande précise, vérifiez auprès de l’acheteur et de l’ayant droit l’émetteur, le site concerné, la portée et la validité des documents."
+    ],
+    "linkLabel": "Voir les aperçus de documents"
+  },
+  "famaSourceLabel": "Manuel du programme International Labor Standards de Disney"
+}
