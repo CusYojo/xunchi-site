@@ -34,7 +34,7 @@
   <link
     href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;700&family=Manrope:wght@300;400;500;600;700&display=swap"
     rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=6" />
+  <link rel="stylesheet" href="styles.css?v=8" />
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -517,40 +517,28 @@
       </div>
     </section>
 
-    <section id="catalog" class="section">
+    <section id="catalog" class="section product-showcase">
       <div class="container">
         <div class="section-head">
           <div>
             <h2 class="section-title reveal">Product Showcase</h2>
-            <p class="section-subtitle reveal">
-              A selection of our popular items. Visit our catalog for the full collection.
-            </p>
+            <p class="section-subtitle reveal">Explore blanket patterns, textures and finishes.</p>
           </div>
           <div class="actions reveal">
+            <button id="refresh-showcase" class="btn btn-ghost" type="button" aria-label="Refresh selection"
+              aria-controls="grid">
+              <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="23 4 23 10 17 10"></polyline>
+                <polyline points="1 20 1 14 7 14"></polyline>
+                <path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"></path>
+              </svg>
+              Refresh
+            </button>
             <a class="btn btn-primary" href="products.html">View Full Catalog</a>
           </div>
         </div>
-
-        <!-- Refresh button for product showcase -->
-        <div style="text-align: center; margin-bottom: 20px;" class="reveal">
-          <button id="refresh-showcase" class="btn btn-ghost"
-            style="display: inline-flex; align-items: center; gap: 8px;">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-              stroke-linecap="round" stroke-linejoin="round">
-              <polyline points="23 4 23 10 17 10"></polyline>
-              <polyline points="1 20 1 14 7 14"></polyline>
-              <path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"></path>
-            </svg>
-            换一组 Refresh
-          </button>
-        </div>
-
-        <!-- Add data-limit to limit items on homepage -->
-        <div class="grid" id="grid" aria-label="Product Showcase" data-limit="9"></div>
-
-        <div style="text-align: center; margin-top: 40px;" class="reveal">
-          <a class="btn btn-ghost" href="products.html">Browse All Products →</a>
-        </div>
+        <div class="grid showcase-grid" id="grid" aria-label="Product Showcase" data-limit="9"></div>
       </div>
     </section>
 
@@ -733,8 +721,8 @@
     </div>
   </div>
 
-  <script src="home-gallery.js?v=5" defer></script>
-  <script src="script.js?v=6" defer></script>
+  <script src="home-gallery.js?v=7" defer></script>
+  <script src="script.js?v=8" defer></script>
 </body>
 
 </html>

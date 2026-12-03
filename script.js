@@ -2,6 +2,8 @@
   const sourceGallery = Array.isArray(window.__GALLERY__) ? window.__GALLERY__ : [];
   const gallery = [...new Map(sourceGallery.map(item => [item.src, item])).values()];
   const grid = document.getElementById('grid');
+  const isShowcase = Boolean(grid?.dataset.limit);
+  const showcaseLead = isShowcase && gallery[0]?.showcaseImage ? gallery[0] : null;
   const searchInput = document.getElementById('search-input');
   const THUMB_BASE_PATH = 'assets/img/product-thumbs/';
   const PAGE_SIZE = 24;
@@ -84,7 +86,7 @@
   const getDisplayAlt = (item) => {
     const categoryLabel = getCategoryLabel(classify(item));
     const yearLabel = item.year ? ` ${item.year}` : '';
-    return `${categoryLabel}${yearLabel} by Xunchi Textiles`;
+    return item.alt || `${categoryLabel}${yearLabel} by Xunchi Textiles`;
   };
 
   const classify = (item) => {
@@ -141,8 +143,10 @@
       const idx = start + offset;
 
       const type = classify(item);
-      const displayTitle = getDisplayTitle(item);
+      const categoryLabel = getCategoryLabel(type);
+      const displayTitle = isShowcase ? categoryLabel : getDisplayTitle(item);
       const thumbSrc = getThumbnailSrc(item);
+      const leadImage = item === showcaseLead ? item.showcaseImage : '';
       const el = document.createElement('button');
       el.className = 'tile reveal';
       el.type = 'button';
@@ -150,19 +154,27 @@
       el.setAttribute('data-type', type);
 
       el.innerHTML = `
-        <span class="badge">${getCategoryLabel(type)}</span>
-        <img src="${thumbSrc}" alt="${getDisplayAlt(item)}" width="480" height="320" loading="lazy" decoding="async" />
+        ${isShowcase ? '' : `<span class="badge">${categoryLabel}</span>`}
+        <img src="${leadImage || thumbSrc}" alt="${getDisplayAlt(item)}" width="480" height="320" loading="lazy" decoding="${leadImage ? 'auto' : 'async'}" />
         <div class="meta">
           <strong>${displayTitle}</strong>
-          <span>${item.year || ''}</span>
+          ${isShowcase ? '' : `<span>${item.year || ''}</span>`}
         </div>
       `;
 
       const tileImg = el.querySelector('img');
       if (tileImg && thumbSrc !== item.src) {
-        tileImg.addEventListener('error', () => {
+        const showUnavailable = () => {
           tileImg.src = `data:image/svg+xml,${encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" width="480" height="320"><rect width="480" height="320" fill="#f2f1ee"/><text x="240" y="165" text-anchor="middle" fill="#666" font-family="sans-serif" font-size="18">Preview unavailable</text></svg>')}`;
           el.classList.add('preview-unavailable');
+        };
+        tileImg.addEventListener('error', () => {
+          if (leadImage) {
+            tileImg.addEventListener('error', showUnavailable, { once: true });
+            tileImg.src = thumbSrc;
+          } else {
+            showUnavailable();
+          }
         }, { once: true });
       }
 
@@ -350,12 +362,19 @@
     dl.href = item.src;
 
     if (thumbSrc && thumbSrc !== item.src) {
-      lbImg.src = thumbSrc;
+      if (item === showcaseLead) {
+        lbImg.onerror = () => {
+          lbImg.onerror = null;
+          lbImg.src = thumbSrc;
+        };
+      }
+      lbImg.src = item === showcaseLead ? item.showcaseImage : thumbSrc;
       const fullImage = new Image();
       pendingImage = fullImage;
       fullImage.decoding = 'async';
       fullImage.onload = () => {
         if (requestId === lightboxRequestId && lb.classList.contains('is-open')) {
+          lbImg.onerror = null;
           lbImg.src = item.src;
         }
       };
@@ -383,6 +402,7 @@
 
   const closeLightbox = () => {
     invalidateImage();
+    lbImg.onerror = null;
     lb.classList.remove('is-open');
     lb.setAttribute('aria-hidden', 'true');
     document.documentElement.style.overflow = previousOverflow;
@@ -562,20 +582,28 @@
   if (yearEl) yearEl.textContent = String(new Date().getFullYear());
 
   // init
-  // Sort gallery initially
-  const initialItems = [...gallery].sort((a, b) => (parseInt(b.year) || 0) - (parseInt(a.year) || 0));
-  buildTiles(initialItems); // Initial build with full gallery
+  const initialItems = isShowcase
+    ? gallery
+    : [...gallery].sort((a, b) => (parseInt(b.year) || 0) - (parseInt(a.year) || 0));
+  buildTiles(initialItems);
   revealObserve();
 
   // Homepage images change only when requested, keeping reading and network traffic stable.
-  if (grid?.dataset.limit) {
+  if (isShowcase) {
+    const collageSize = 5;
+    const fixedPhotos = showcaseLead ? gallery.slice(0, 2) : [];
+    const curatedPhotos = new Set(gallery.slice(fixedPhotos.length, Number(grid.dataset.limit)));
     document.getElementById('refresh-showcase')?.addEventListener('click', () => {
-      const shuffled = [...gallery];
+      const shuffled = gallery.slice(fixedPhotos.length);
       for (let i = shuffled.length - 1; i > 0; i -= 1) {
         const j = Math.floor(Math.random() * (i + 1));
         [shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];
       }
-      buildTiles(shuffled);
+      const collage = new Set([
+        ...fixedPhotos,
+        ...shuffled.filter(item => curatedPhotos.has(item)).slice(0, collageSize - fixedPhotos.length)
+      ]);
+      buildTiles([...collage, ...shuffled.filter(item => !collage.has(item))]);
     });
   }
 

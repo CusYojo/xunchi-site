@@ -1,9 +1,76 @@
+// The homepage uses this order for its first product selection.
 window.__GALLERY__ = [
+  {
+    "src": "https://pub-2aa8e266fab94bb682da69d1da284cba.r2.dev/img/products/2024/double-ply/a5230f4c2180b2ac2737a35f98ed39c3.jpg",
+    "title": "DSC_1370.JPG",
+    "category": "double-ply",
+    "year": 2024,
+    "alt": "Green geometric double-ply blanket with a folded corner",
+    "showcaseImage": "assets/img/showcase/green-double-ply.webp"
+  },
+  {
+    "src": "https://pub-2aa8e266fab94bb682da69d1da284cba.r2.dev/img/products/2021/flannel/89af064a9e2d3a66bc0910ed5df2994b.jpg",
+    "title": "DSC_0498.JPG",
+    "category": "flannel",
+    "year": 2021,
+    "alt": "Close-up of deep blue flannel showing the plush surface and rounded stitched edge"
+  },
+  {
+    "src": "https://pub-2aa8e266fab94bb682da69d1da284cba.r2.dev/img/products/2025/composite-blanket/f48385bf7aed24336ab6799fef0bc38c.jpg",
+    "title": "DSC_1448.JPG",
+    "category": "composite-blanket",
+    "year": 2025,
+    "alt": "Close-up of a raspberry and orange patterned composite blanket"
+  },
+  {
+    "src": "https://pub-2aa8e266fab94bb682da69d1da284cba.r2.dev/img/products/2023/flannel/186a52f52492e6faf89921c538d606a3.jpg",
+    "title": "DSC_1047.jpg",
+    "category": "flannel",
+    "year": 2023,
+    "alt": "Black and cream checkerboard flannel blanket laid flat"
+  },
+  {
+    "src": "https://pub-2aa8e266fab94bb682da69d1da284cba.r2.dev/img/products/2023/jacquard-polar-fleece/e178ad452a8cffa288c952ebfce609e2.jpg",
+    "title": "DSC_1239.jpg",
+    "category": "jacquard-polar-fleece",
+    "year": 2023,
+    "alt": "Folded cream, blue and green jacquard polar fleece blankets"
+  },
+  {
+    "src": "https://pub-2aa8e266fab94bb682da69d1da284cba.r2.dev/img/products/2023/bubble-fleece/509eb397284b6f01bc2cf51f7a8eccb8.jpg",
+    "title": "DSC_1210.jpg",
+    "category": "bubble-fleece",
+    "year": 2023
+  },
   {
     "src": "https://pub-2aa8e266fab94bb682da69d1da284cba.r2.dev/img/products/2025/fleece/4f2ae2c02a48f558cdb8bd09e375f3ba.jpg",
     "title": "DSC_1500.jpg",
     "category": "fleece",
     "year": 2025
+  },
+  {
+    "src": "https://pub-2aa8e266fab94bb682da69d1da284cba.r2.dev/img/products/2023/coral-fleece/6eb0e80081f46b5c2669d6ef7c430a02.jpg",
+    "title": "DSC_1060.jpg",
+    "category": "coral-fleece",
+    "year": 2023
+  },
+  {
+    "src": "https://pub-2aa8e266fab94bb682da69d1da284cba.r2.dev/img/products/2021/sherpa/e786d6c4361c9d808489974c994f1ee2.jpg",
+    "title": "DSC_0557.JPG",
+    "category": "sherpa",
+    "year": 2021
+  },
+  {
+    "src": "https://pub-2aa8e266fab94bb682da69d1da284cba.r2.dev/img/products/2020/picnic/de0ada221d6c8d09cc980d262df0293a.jpg",
+    "title": "DSC_0218.JPG",
+    "category": "picnic",
+    "year": 2020
+  },
+  {
+    "src": "https://pub-2aa8e266fab94bb682da69d1da284cba.r2.dev/img/products/2023/flannel/e3b74f7b9e0f503ce0a0f75bbdd8fbb8.jpg",
+    "title": "DSC_0797.jpg",
+    "category": "flannel",
+    "year": 2023
   },
   {
     "src": "https://pub-2aa8e266fab94bb682da69d1da284cba.r2.dev/img/products/2025/fleece/f5a4bd38656fff6fdaf368925e61aace.jpg",
@@ -18,18 +85,6 @@ window.__GALLERY__ = [
     "year": 2023
   },
   {
-    "src": "https://pub-2aa8e266fab94bb682da69d1da284cba.r2.dev/img/products/2023/flannel/e3b74f7b9e0f503ce0a0f75bbdd8fbb8.jpg",
-    "title": "DSC_0797.jpg",
-    "category": "flannel",
-    "year": 2023
-  },
-  {
-    "src": "https://pub-2aa8e266fab94bb682da69d1da284cba.r2.dev/img/products/2021/sherpa/e786d6c4361c9d808489974c994f1ee2.jpg",
-    "title": "DSC_0557.JPG",
-    "category": "sherpa",
-    "year": 2021
-  },
-  {
     "src": "https://pub-2aa8e266fab94bb682da69d1da284cba.r2.dev/img/products/2021/sherpa/d9d50d0e3863d8273db74465a124b1bf.jpg",
     "title": "DSC_0526.JPG",
     "category": "sherpa",
@@ -42,20 +97,8 @@ window.__GALLERY__ = [
     "year": 2023
   },
   {
-    "src": "https://pub-2aa8e266fab94bb682da69d1da284cba.r2.dev/img/products/2023/coral-fleece/6eb0e80081f46b5c2669d6ef7c430a02.jpg",
-    "title": "DSC_1060.jpg",
-    "category": "coral-fleece",
-    "year": 2023
-  },
-  {
     "src": "https://pub-2aa8e266fab94bb682da69d1da284cba.r2.dev/img/products/2024/double-ply/22b64fe5d9e3d4a4dd374909f7dbdd16.jpg",
     "title": "DSC_1371.JPG",
-    "category": "double-ply",
-    "year": 2024
-  },
-  {
-    "src": "https://pub-2aa8e266fab94bb682da69d1da284cba.r2.dev/img/products/2024/double-ply/a5230f4c2180b2ac2737a35f98ed39c3.jpg",
-    "title": "DSC_1370.JPG",
     "category": "double-ply",
     "year": 2024
   },
@@ -70,12 +113,6 @@ window.__GALLERY__ = [
     "title": "DSC_1389.JPG",
     "category": "digital-printing",
     "year": 2024
-  },
-  {
-    "src": "https://pub-2aa8e266fab94bb682da69d1da284cba.r2.dev/img/products/2020/picnic/de0ada221d6c8d09cc980d262df0293a.jpg",
-    "title": "DSC_0218.JPG",
-    "category": "picnic",
-    "year": 2020
   },
   {
     "src": "https://pub-2aa8e266fab94bb682da69d1da284cba.r2.dev/img/products/2020/picnic/6ac9099d220bb6e3d2d4c525dc12c4af.jpg",
@@ -96,12 +133,6 @@ window.__GALLERY__ = [
     "year": 2023
   },
   {
-    "src": "https://pub-2aa8e266fab94bb682da69d1da284cba.r2.dev/img/products/2023/jacquard-polar-fleece/e178ad452a8cffa288c952ebfce609e2.jpg",
-    "title": "DSC_1239.jpg",
-    "category": "jacquard-polar-fleece",
-    "year": 2023
-  },
-  {
     "src": "https://pub-2aa8e266fab94bb682da69d1da284cba.r2.dev/img/products/2023/jacquard-polar-fleece/6d7c753d1e33ee3dc1751e5d6acdab06.jpg",
     "title": "DSC_1203.jpg",
     "category": "jacquard-polar-fleece",
@@ -112,18 +143,6 @@ window.__GALLERY__ = [
     "title": "DSC_1205.jpg",
     "category": "bubble-fleece",
     "year": 2023
-  },
-  {
-    "src": "https://pub-2aa8e266fab94bb682da69d1da284cba.r2.dev/img/products/2023/bubble-fleece/509eb397284b6f01bc2cf51f7a8eccb8.jpg",
-    "title": "DSC_1210.jpg",
-    "category": "bubble-fleece",
-    "year": 2023
-  },
-  {
-    "src": "https://pub-2aa8e266fab94bb682da69d1da284cba.r2.dev/img/products/2025/composite-blanket/f48385bf7aed24336ab6799fef0bc38c.jpg",
-    "title": "DSC_1448.JPG",
-    "category": "composite-blanket",
-    "year": 2025
   },
   {
     "src": "https://pub-2aa8e266fab94bb682da69d1da284cba.r2.dev/img/products/2025/composite-blanket/f42547c8a6e0e2e4ea3988a3a6c2f2e8.jpg",

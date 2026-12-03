@@ -83,6 +83,31 @@ test('homepage has no automatic rotation but retains manual refresh', () => {
   ui.fire(ui.nodes['refresh-showcase'],'click');
   assert.equal(ui.nodes.grid.children.length, 9); assert.notEqual(ui.nodes.grid.children[0], first);
 });
+test('showcase opens and refreshes with a collage from the curated blanket photos', () => {
+  const context = { window: {} };
+  vm.runInNewContext(fs.readFileSync(require.resolve('../home-gallery.js'), 'utf8'), context);
+  const ui = browser(context.window.__GALLERY__, { showcase: true });
+  const grid = ui.nodes.grid;
+  const firstTypes = Array.from(grid.children.slice(0, 4), tile => tile.dataset.type);
+  assert.deepEqual(firstTypes, ['double-ply', 'flannel', 'composite-blanket', 'flannel']);
+  const photos = () => grid.children.map(tile => tile.querySelector('img').src);
+  const initialPhotos = photos();
+  const lead = grid.children[0].querySelector('img');
+  assert.match(lead.src, /green-double-ply\.webp$/);
+  ui.fire(grid.children[0], 'click');
+  assert.equal(ui.nodes['lightbox-img'].src, lead.src);
+  ui.nodes['lightbox-img'].onerror();
+  assert.match(ui.nodes['lightbox-img'].src, /product-thumbs\/2024\/double-ply\//);
+  ui.fire(ui.document, 'keydown', { key: 'Escape' });
+  ui.fire(lead, 'error');
+  assert.match(lead.src, /product-thumbs\/2024\/double-ply\//);
+  ui.fire(ui.nodes['refresh-showcase'], 'click');
+  assert.equal(grid.children.length, 9);
+  const refreshedPhotos = photos();
+  assert.deepEqual(refreshedPhotos.slice(0, 2), initialPhotos.slice(0, 2));
+  assert.ok(refreshedPhotos.slice(0, 5).every(src => initialPhotos.includes(src)));
+  assert.equal(new Set(refreshedPhotos).size, refreshedPhotos.length);
+});
 test('a failed catalog preview does not request the large original image', () => {
   const items = sample(1), ui = browser(items), img = ui.nodes.grid.children[0].querySelector('img');
   ui.fire(img, 'error'); assert.notEqual(img.src, items[0].src);

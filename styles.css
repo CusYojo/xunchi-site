@@ -1675,3 +1675,168 @@ html:lang(ko) .localized-page {--font-body:'Manrope','Apple SD Gothic Neo','Malg
 @media(min-width:1101px) and (max-width:1200px) {.site-header {gap:16px}.nav {gap:12px;font-size:13px}.brand-text small {display:none}.brand-text strong {font-size:17px}.brand-logo {height:34px}}
 @media(max-width:1100px) {.language-options {position:static;box-shadow:none;margin-top:4px}.language-switcher {width:100%}.seo-hero {padding-block:140px 48px}.seo-products {grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px) {.seo-products,.seo-factory-gallery {grid-template-columns:1fr}.seo-hero {padding-block:124px 40px}.seo-hero .lead {font-size:17px}.seo-body {padding-block:16px 32px}.seo-copy {margin-block:30px}.seo-product>div {padding:20px}.localized-page .brand-text small {font-size:8px}}
+
+/* Homepage product showcase */
+.product-showcase .section-head {
+  align-items: center;
+  margin-bottom: clamp(24px, 3vw, 36px);
+}
+
+.product-showcase .actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+#refresh-showcase {
+  gap: 8px;
+}
+
+.grid.showcase-grid {
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  grid-template-rows: clamp(110px, 14vw, 200px) clamp(16px, 2.35vw, 34px) clamp(100px, 12.5vw, 178px);
+  gap: clamp(8px, 1.2vw, 16px);
+}
+
+.showcase-grid > .tile {
+  display: grid;
+  grid-template-rows: 1fr auto;
+  grid-column: span 3;
+  min-height: 0;
+  padding: 0;
+  text-align: left;
+  cursor: zoom-in;
+  box-shadow: none;
+  border-color: #e4e1dd;
+  transition: border-color 180ms ease;
+}
+
+.showcase-grid > .tile:hover {
+  transform: none;
+  border-color: var(--brand);
+  box-shadow: none;
+}
+
+.showcase-grid .tile img {
+  display: block;
+  height: 100%;
+  aspect-ratio: 7 / 4;
+  background: #eeeae3;
+}
+
+.showcase-grid .tile .meta {
+  min-height: 44px;
+  padding: 10px clamp(10px, 1.4vw, 18px);
+}
+
+.showcase-grid .tile .meta strong {
+  font-size: clamp(14px, 1.25vw, 18px);
+  line-height: 1.22;
+}
+
+/* The first five photographs form one staggered composition. */
+.showcase-grid > .tile:nth-child(-n+5) {
+  display: block;
+  isolation: isolate;
+  border: 0;
+  background: #eeeae3;
+  box-shadow: 0 8px 20px rgb(26 28 39 / 13%);
+}
+
+.showcase-grid > .tile:nth-child(-n+5).reveal {
+  opacity: 1;
+  transform: none;
+}
+
+.showcase-grid > .tile:nth-child(-n+5) img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  object-fit: cover;
+  aspect-ratio: auto;
+}
+
+.showcase-grid > .tile:nth-child(-n+5) .meta {
+  position: absolute;
+  inset: auto 0 0;
+  border: 0;
+  align-items: end;
+  padding-top: 30px;
+  background: linear-gradient(0deg, rgb(17 22 31 / 94%), rgb(17 22 31 / 75%) 55%, transparent);
+}
+
+.showcase-grid > .tile:nth-child(-n+5) .meta strong {
+  color: #fff;
+}
+
+.showcase-grid > .tile:first-child .meta strong {
+  font-size: clamp(22px, 2.25vw, 32px);
+}
+
+.showcase-grid > .tile:nth-child(1) { grid-area: 1 / 1 / 4 / 7; }
+.showcase-grid > .tile:nth-child(2) { grid-area: 1 / 7 / 2 / 10; --photo-delay: 45ms; }
+.showcase-grid > .tile:nth-child(3) { grid-area: 1 / 10 / 3 / 13; --photo-delay: 90ms; }
+.showcase-grid > .tile:nth-child(4) { grid-area: 2 / 7 / 4 / 10; --photo-delay: 135ms; }
+.showcase-grid > .tile:nth-child(5) { grid-area: 3 / 10 / 4 / 13; --photo-delay: 180ms; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .showcase-grid > .tile:nth-child(-n+5).is-in img {
+    animation: showcase-photo-in 540ms cubic-bezier(.16, 1, .3, 1) var(--photo-delay, 0ms) backwards;
+  }
+}
+
+@keyframes showcase-photo-in {
+  from { clip-path: inset(5% 3% round 8px); opacity: .68; }
+  to { clip-path: inset(0); opacity: 1; }
+}
+
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .showcase-grid > .tile:nth-child(-n+5) img {
+    transition: transform 340ms cubic-bezier(.16, 1, .3, 1);
+  }
+
+  .showcase-grid > .tile:nth-child(-n+5):hover img {
+    transform: scale(1.055);
+  }
+}
+
+@media (max-width: 720px) {
+  .product-showcase .actions {
+    justify-content: flex-start;
+  }
+
+  .product-showcase .actions .btn {
+    min-height: 44px;
+    padding: 10px 14px;
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 520px) {
+  .grid.showcase-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-rows: none;
+  }
+
+  .showcase-grid > .tile {
+    grid-column: span 1;
+  }
+
+  .showcase-grid > .tile:nth-child(-n+5) {
+    grid-area: auto;
+    aspect-ratio: 7 / 5;
+    max-height: 126px;
+  }
+
+  .showcase-grid > .tile:first-child {
+    grid-column: 1 / -1;
+    aspect-ratio: 3 / 2;
+    max-height: 248px;
+  }
+
+  .showcase-grid > .tile:nth-child(-n+5) .meta {
+    padding-top: 23px;
+  }
+}
