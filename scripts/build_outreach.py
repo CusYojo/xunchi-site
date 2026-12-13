@@ -78,7 +78,8 @@ def page(title, description, route, body, organization, article=None):
     if article:
         article_schema = {'@type': 'Article', '@id': SITE + route + '#article', 'headline': title,
                           'description': description, 'inLanguage': 'en', 'datePublished': article['published'],
-                          'dateModified': article['published'], 'author': {'@id': SITE + '/#organization'},
+                          'dateModified': article.get('modified', article['published']),
+                          'citation': [source['url'] for source in article['sources']], 'author': {'@id': SITE + '/#organization'},
                           'publisher': {'@id': SITE + '/#organization'}, 'mainEntityOfPage': {'@id': SITE + route + '#webpage'}}
         if article.get('keywords'):
             article_schema['keywords'] = article['keywords']
@@ -93,7 +94,7 @@ def page(title, description, route, body, organization, article=None):
                             ('ja', 'ja', '日本語'), ('ko', 'ko', '한국어'), ('zh-cn', 'zh-CN', '简体中文'),
                             ('zh-hk', 'zh-HK', '粵語 / 繁體中文')])
     disclosure = f'<p class="muted">{e(article["disclosure"])}</p>' if article else ''
-    return f'''<!doctype html>
+    html = f'''<!doctype html>
 <html lang="en"><head><meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>{e(title)} | Xunchi Textiles</title><meta name="description" content="{e(description)}" />
 <meta name="robots" content="index,follow,max-image-preview:large" /><link rel="canonical" href="{SITE}{route}" />
@@ -112,6 +113,11 @@ def page(title, description, route, body, organization, article=None):
 <nav class="seo-related" aria-label="Buyer resources"><a class="text-link" href="/resources/">All buyer resources →</a><a class="text-link" href="/fabrics-and-textiles.html">Knit fabrics &amp; channels →</a><a class="text-link" href="/custom-blanket-manufacturing.html">Custom blanket buyer guide →</a><a class="text-link" href="/custom-blanket-programs.html">Custom blanket and merchandise programs →</a><a class="text-link" href="/#contact">Contact Xunchi →</a></nav>
 <p>Company information in other languages: {languages}</p></div></main>
 <footer class="footer"><div class="container footer-inner"><span>© <span id="year">2026</span> Xunchi Textiles</span><span>Shaoxing Xunchi Textiles Co., Ltd</span></div></footer><script src="/script.js?v=9" defer></script></body></html>'''
+
+
+    # Cloudflare Pages serves extensionless routes. Preserve fragments and external URLs.
+    return re.sub(r'(<a [^>]*?href="/)([a-z0-9/-]+)\.html(?=[?#"])',
+                  lambda m: m[1] + ('' if m[2] == 'index' else m[2]), html)
 
 
 def build(organization):

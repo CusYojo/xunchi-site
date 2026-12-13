@@ -44,6 +44,8 @@ test('resources have no broken local asset/navigation links and expose the readi
       if (/^(https?:|mailto:|tel:)/.test(ref)) continue;
       let target = ref.startsWith('/') ? path.join(root, ref) : path.resolve(root, path.dirname(filename), ref);
       if (ref.endsWith('/')) target = path.join(target, 'index.html');
+      assert.ok(!ref.endsWith('.html'), ref);
+      if (!path.extname(target)) target += '.html';
       assert.ok(fs.existsSync(target), `${filename} → ${ref}`);
     }
   }
@@ -56,4 +58,21 @@ test('the Cloudflare not-found page is noindex and links to the homepage and cat
   assert.match(source, /<h1[^>]*>Page not found<\/h1>/);
   assert.match(source, /<a[^>]*href="\/"/);
   assert.match(source, /<a[^>]*href="\/products\.html"/);
+});
+
+test('buyer answers and citations are visible and match structured data', () => {
+  for (const a of articles) {
+    const page = fs.readFileSync(path.join(root, 'resources', a.slug + '.html'), 'utf8');
+    assert.ok(a.faq?.length >= 2);
+    const graph = JSON.parse(page.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1])['@graph'];
+    const entry = graph.find(x => x['@type'] === 'Article');
+    assert.deepEqual(entry.citation, a.sources.map(s => s.url));
+    assert.equal(entry.dateModified, a.modified || a.published);
+    const answers = graph.find(x => x['@type'] === 'FAQPage').mainEntity;
+    a.faq.forEach(({q,a},i) => {
+      assert.equal(answers[i].name,q);
+      assert.equal(answers[i].acceptedAnswer.text,a);
+      assert.ok(page.split('<body')[1].includes(a.replaceAll('&','&amp;').replaceAll("'",'&#x27;')));
+    });
+  }
 });
