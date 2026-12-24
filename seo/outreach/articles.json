@@ -619,6 +619,98 @@
       "cta": "Developing a supermarket, holiday gift or DIY blank line? Browse [Xunchi’s product catalog](https://xunchitextile.com/products) or [send your channel brief](https://xunchitextile.com/#contact) to our Shaoxing sales team.",
       "disclosure": "Prepared with AI assistance for Xunchi Textiles. Channel summaries are illustrative; product specifications, MOQ and compliance scope are confirmed per project.",
       "published": "2026-12-03"
+    },
+    {
+      "slug": "knit-fleece-fabric-roll-yield-kg-to-metres",
+      "title": "Knit Fleece Roll Yield: Convert Kilograms to Metres and Estimate Cut Pieces",
+      "description": "Estimate metres per roll from net fabric weight, GSM and full width. Compare prices per kg and per metre, then check how many panels fit the usable width.",
+      "author": "Xunchi Textiles",
+      "language": "en",
+      "keywords": "knit fleece roll yield, fabric kg to metres, usable fabric width, fleece GSM, price per linear metre",
+      "intro": "A 27 kg roll of open-width knit fleece at 300 GSM and 1.80 m full width contains about 50 linear metres. To estimate length in metres, multiply net fabric kilograms by 1,000 and divide by the product of GSM and full width in metres. To estimate cut pieces, switch to the usable width and the approved cutting layout. All dimensions, prices and weights below are hypothetical.",
+      "sections": [
+        {
+          "heading": "What belongs in the roll length calculation?",
+          "paragraphs": [
+            "Weigh the fabric without its tube, wrap or straps. For example, a shipment weighing 28.2 kg with 1.2 kg of packaging and core gives 27 kg of fabric. If the mill already reports net fabric weight, use that figure directly.",
+            "GSM means grams per square metre. Ask whether the reported GSM represents the entire width of the finished fabric, including any edges weighed with the roll. [ASTM D3776/D3776M](https://store.astm.org/d3776_d3776m-20r25.html) describes methods for measuring mass per unit area. [ASTM D3774](https://store.astm.org/d3774-18r24.html) covers both full and usable fabric width. Ask the mill to state the measurement conditions and sampling method on its report.",
+            "At 300 g/m² and 1.80 m full width, one linear metre weighs 300 × 1.80 ÷ 1,000 = 0.54 kg/m. Dividing 27 kg by 0.54 kg/m gives 50 m. Using a narrower cutting width in this calculation would overstate the roll length because the scale also counted the edges."
+          ]
+        },
+        {
+          "heading": "How do prices per kilogram and per metre compare?",
+          "paragraphs": [
+            "Multiply the price per kilogram by kilograms per linear metre. At an illustrative USD 4.00/kg, this fleece costs USD 4.00 × 0.54 = USD 2.16/m. The roll costs USD 108 either way. A quote of USD 2.10/m would save USD 3 on 50 m if both offers include the same usable width, finish, delivery terms and quality allowances.",
+            "For a trial order, request the measured length, full width, usable width and net mass for the same roll. Compare the measured length with the estimate before pricing a larger run. A difference can come from sampling, width variation or the weight assigned to the core."
+          ]
+        },
+        {
+          "heading": "Why can 2 cm of usable width change the order quantity?",
+          "paragraphs": [
+            "Suppose the buyer needs small fleece panels. Each cutting block takes 88 cm across the fabric and 120 cm along the roll, including all cutting allowances and spacing. The pile runs in one direction, so the cutter keeps every panel in the same orientation. Reserving 80 cm total for the roll ends leaves 4,920 cm of continuous length, enough for 41 complete rows.",
+            "Two blocks need 176 cm across. At 174 cm, only one fits. The table assumes a fixed rectangular layout, constant usable width and no internal defects. It counts individual cut panels before sewing."
+          ],
+          "table": {
+            "caption": "Estimated panels from one 50 m roll using an 88 × 120 cm cutting block",
+            "headers": [
+              "Usable width",
+              "Blocks across",
+              "Complete rows",
+              "Cut panels"
+            ],
+            "rows": [
+              [
+                "176 cm",
+                "2",
+                "41",
+                "82"
+              ],
+              [
+                "174 cm",
+                "1",
+                "41",
+                "41"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "What should the mill confirm before cutting?",
+          "bullets": [
+            "Request the minimum usable width after finishing and relaxation. A nominal width of 176 cm leaves no margin for a two-across layout if the usable width dips below that figure.",
+            "Provide the cut dimensions, pile direction and any print repeat. For a finished blanket, ask the sample room to account for edge finishing and shrinkage before confirming the cutting block.",
+            "Ask for a roll list by shade lot and a map of unusable sections. Count complete rows separately in each continuous section. Two short remnants may add up to a row without providing one unbroken panel.",
+            "Confirm whether the fabric is open-width, folded or tubular. For tubular goods, agree on the opened measurement and slitting plan before estimating the cutting width."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "How many metres are in 1 kg of 300 GSM fleece?",
+          "a": "At 1.80 m full width, 1 kg gives approximately 1.85 linear metres. At 1.50 m full width, the same kilogram gives approximately 2.22 metres. Both estimates assume uniform 300 GSM fabric."
+        },
+        {
+          "q": "Can I use the roll weight printed on the shipping label?",
+          "a": "Use it only if the label specifies net fabric weight. When the weight includes packing materials, subtract the measured mass of the tube, wrapping and straps first."
+        },
+        {
+          "q": "How do I estimate the fabric cost per cut panel?",
+          "a": "Divide the roll cost by the number of usable panels. In this example USD 108 divided by 82 panels is about USD 1.32 each. With 41 panels the cost is about USD 2.63 each. Both estimates exclude sewing and assume no credit for offcuts."
+        }
+      ],
+      "sources": [
+        {
+          "title": "ASTM D3776/D3776M-20(2025) — Fabric mass per unit area",
+          "url": "https://store.astm.org/d3776_d3776m-20r25.html"
+        },
+        {
+          "title": "ASTM D3774-18(2024) — Textile fabric width",
+          "url": "https://store.astm.org/d3774-18r24.html"
+        }
+      ],
+      "cta": "Review [knit fleece fabric options](https://xunchitextile.com/fabrics-and-textiles) or [send Xunchi a roll enquiry](https://xunchitextile.com/#contact) with your target GSM, minimum usable width, cut dimensions, quantity and destination.",
+      "disclosure": "Prepared with AI assistance for Xunchi Textiles. The calculations illustrate a hypothetical order. Confirm actual dimensions, yield and pricing with the mill.",
+      "published": "2026-12-24"
     }
   ]
 }

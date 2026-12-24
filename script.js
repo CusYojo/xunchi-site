@@ -110,6 +110,15 @@
     return item.src;
   };
 
+  // Keep the static category destinations when the homepage adds its image viewer.
+  const showcaseLinks = new Map();
+  if (isShowcase) {
+    grid.querySelectorAll('a.tile[href]').forEach(link => {
+      const match = link.getAttribute('href').match(/^\/products\?category=([a-z0-9-]+)#[a-z0-9-]+$/);
+      if (match) showcaseLinks.set(match[1], match[0]);
+    });
+  }
+
   const buildTiles = (items, append = false, notice = '') => {
     if (!grid) return;
     if (!append) {
@@ -147,20 +156,25 @@
       const displayTitle = isShowcase ? categoryLabel : getDisplayTitle(item);
       const thumbSrc = getThumbnailSrc(item);
       const leadImage = item === showcaseLead ? item.showcaseImage : '';
-      const el = document.createElement('button');
+      const el = document.createElement(isShowcase ? 'div' : 'button');
       el.className = 'tile reveal';
-      el.type = 'button';
+      if (!isShowcase) el.type = 'button';
       el.setAttribute('data-idx', String(idx));
       el.setAttribute('data-type', type);
 
-      el.innerHTML = `
-        ${isShowcase ? '' : `<span class="badge">${categoryLabel}</span>`}
-        <img src="${leadImage || thumbSrc}" alt="${getDisplayAlt(item)}" width="480" height="320" loading="lazy" decoding="${leadImage ? 'auto' : 'async'}" />
-        <div class="meta">
-          <strong>${displayTitle}</strong>
-          ${isShowcase ? '' : `<span>${item.year || ''}</span>`}
-        </div>
-      `;
+      const image = `<img src="${leadImage || thumbSrc}" alt="${getDisplayAlt(item)}" width="480" height="320" loading="lazy" decoding="${leadImage ? 'auto' : 'async'}" />`;
+      if (isShowcase) {
+        const href = showcaseLinks.get(type) || `/products?category=${encodeURIComponent(type)}#catalog`;
+        el.innerHTML = `
+          <button type="button" style="padding:0;border:0;cursor:zoom-in;width:100%;height:100%;outline-offset:-4px">${image}</button>
+          <div class="meta" style="pointer-events:none">
+            <a href="${href}" style="pointer-events:auto;outline-offset:-2px"><strong>${displayTitle} →</strong></a>
+          </div>`;
+      } else {
+        el.innerHTML = `
+          <span class="badge">${categoryLabel}</span>${image}
+          <div class="meta"><strong>${displayTitle}</strong><span>${item.year || ''}</span></div>`;
+      }
 
       const tileImg = el.querySelector('img');
       if (tileImg && thumbSrc !== item.src) {
@@ -179,7 +193,10 @@
       }
 
       // Pass the CURRENT filtered list to the lightbox
-      el.addEventListener('click', () => openLightbox(limit ? items.slice(0, limit) : items, idx));
+      el.addEventListener('click', event => {
+        if (event.target.closest?.('a')) return;
+        openLightbox(limit ? items.slice(0, limit) : items, idx);
+      });
       fragment.appendChild(el);
       newTiles.push(el);
     });

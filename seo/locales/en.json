@@ -66,6 +66,18 @@
       ]
     },
     "factory": {
+      "exhibitors": {
+        "heading": "Xunchi in official exhibitor directories",
+        "scope": "These directories list Xunchi as an exhibitor. A listing does not certify a product, verify a factory audit or imply endorsement by the organizer.",
+        "booth": "Booth",
+        "page": "p. {page}",
+        "events": {
+          "5.2K21": "Intertextile Shanghai Home Textiles · Spring 2026",
+          "6.1-H27": "Intertextile Shanghai Home Textiles · Autumn 2025",
+          "5.2K32": "Intertextile Shanghai Home Textiles · Spring 2025",
+          "3C-E24": "HKTDC Hong Kong International Home Textiles and Furnishings Fair · 2023"
+        }
+      },
       "title":"Blanket Factory in Shaoxing, China | Xunchi Textiles",
       "description":"Explore Xunchi Textiles' Shaoxing factory, weaving, dyeing and ready-made workshops, packing photographs and export location near Ningbo and Shanghai ports.",
       "heading":"Our factory in Shaoxing",

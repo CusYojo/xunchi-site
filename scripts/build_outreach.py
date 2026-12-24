@@ -117,7 +117,7 @@ def page(title, description, route, body, organization, article=None):
 <div class="container"><article class="seo-copy">{disclosure}{body}</article>
 <nav class="seo-related" aria-label="Buyer resources"><a class="text-link" href="/resources/">All buyer resources →</a><a class="text-link" href="/fabrics-and-textiles.html">Knit fabrics &amp; channels →</a><a class="text-link" href="/custom-blanket-manufacturing.html">Custom blanket buyer guide →</a><a class="text-link" href="/custom-blanket-programs.html">Custom blanket and merchandise programs →</a><a class="text-link" href="/#contact">Contact Xunchi →</a></nav>
 <p>Company information in other languages: {languages}</p></div></main>
-<footer class="footer"><div class="container footer-inner"><span>© <span id="year">2026</span> Xunchi Textiles</span><span>Shaoxing Xunchi Textiles Co., Ltd</span></div></footer><script src="/script.js?v=9" defer></script></body></html>'''
+<footer class="footer"><div class="container footer-inner"><span>© <span id="year">2026</span> Xunchi Textiles</span><span>Shaoxing Xunchi Textiles Co., Ltd</span></div></footer><script src="/script.js?v=10" defer></script></body></html>'''
 
 
     # Cloudflare Pages serves extensionless routes. Preserve fragments and external URLs.

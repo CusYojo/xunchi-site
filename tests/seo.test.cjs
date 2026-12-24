@@ -72,6 +72,7 @@ test('localized main content is static, assets exist, and internal links resolve
       if (/^(?:https?:|mailto:|tel:|data:)/.test(ref)) continue;
       let resolved = ref.startsWith('/') ? path.join(root, ref) : path.resolve(path.dirname(file), ref);
       if (ref.endsWith('/')) resolved = path.join(resolved, 'index.html');
+      else if (!path.extname(ref)) resolved += '.html';
       assert.ok(fs.existsSync(resolved), `${file}: ${ref}`);
     }
   }
@@ -108,7 +109,7 @@ test('GEO assets: llms.txt exists and product and fabric pages expose comparison
 
 test('localized product terminology and custom programs are visible without JavaScript', () => {
   for (const lang of languages) {
-    const href = `/${lang === 'en' ? '' : langDir(lang) + '/'}${programsRoute}.html`;
+    const href = `/${lang === 'en' ? '' : langDir(lang) + '/'}${programsRoute}`;
     const catalog = read(lang, 'products');
     const guide = read(lang, 'custom-blanket-manufacturing');
     const program = read(lang, programsRoute);
@@ -139,11 +140,38 @@ test('homepage HTML exposes the first five curated showcase images and category 
   for (const [i, [, href, src, alt, caption]] of cards.entries()) {
     const item = curated[i];
     const categoryUrl = new URL(href, domain);
-    assert.equal(categoryUrl.pathname, '/products.html');
+    assert.equal(categoryUrl.pathname, '/products');
     assert.equal(categoryUrl.searchParams.get('category'), item.category);
     const expectedPhoto = item.showcaseImage || 'assets/img/product-thumbs/' + item.src.split('/img/products/')[1];
     assert.equal(src, '/' + expectedPhoto);
     assert.equal(alt, item.alt);
     assert.ok(caption.trim());
+  }
+});
+
+test('core anchors use canonical routes and keep working filters and fragments', () => {
+  const pages = new Map(languages.flatMap(lang => routes.map(route =>
+    [urlFor(lang, route), read(lang, route)])));
+  pages.set(domain + '/resources/', fs.readFileSync(path.join(root, 'resources/index.html'), 'utf8'));
+  for (const [page, source] of pages) {
+    if (page.endsWith('/resources/')) continue;
+    for (const [, ref] of source.matchAll(/<a\s[^>]*?href="([^"]+)"/g)) {
+      const link = new URL(ref, page);
+      if (link.origin !== domain) continue;
+      const target = pages.get(link.origin + link.pathname);
+      assert.ok(target, page + ' → ' + ref);
+      if (link.hash) assert.ok(target.includes('id="' + link.hash.slice(1) + '"'), page + ' → ' + ref);
+      if (link.searchParams.has('category')) assert.equal(link.pathname, '/products');
+    }
+  }
+  for (const lang of languages) {
+    const html = read(lang, 'products');
+    if (lang !== 'en') {
+      assert.ok(html.includes('href="/products#catalog"'), lang);
+      continue;
+    }
+    for (const family of ['flannel', 'sherpa', 'polar-fleece', 'coral-fleece', 'double-ply', 'picnic']) {
+      assert.ok(html.includes('href="/products?category=' + family + '#catalog"'), lang + ': ' + family);
+    }
   }
 });

@@ -40,6 +40,6 @@ node --test tests/*.cjs
 python3 -B -m unittest discover -s tests -p 'test_*.py'
 ```
 
-Edit localized core content in `seo/locales/` and buyer articles in `seo/outreach/articles.json`, then regenerate and review the resulting HTML. See [the search-content maintenance guide](seo/README.md). For a local file-based preview, run `python3 -m http.server 8765` from this directory.
+Edit localized core content in `seo/locales/` and buyer articles in `seo/outreach/articles.json`, then regenerate and review the resulting HTML. See [the search-content maintenance guide](seo/README.md). For a local preview with clean URLs, run `python3 -B scripts/build_seo.py --preview` from this directory.
 
 Buyer articles identify Xunchi as the publisher, disclose AI writing assistance and cite relevant public source descriptions. Examples are educational and do not establish specifications or test results for a particular product. Product images and brand materials are supplied for the company's website; this repository does not grant a license to third-party artwork or trademarks.

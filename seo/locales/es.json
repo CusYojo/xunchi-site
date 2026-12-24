@@ -176,6 +176,18 @@
       ]
     },
     "factory": {
+      "exhibitors": {
+        "heading": "Xunchi en los directorios oficiales de expositores",
+        "scope": "Los directorios incluyen a Xunchi como expositor. La inclusión no acredita una certificación de producto, una auditoría de fábrica ni el aval del organizador.",
+        "booth": "Estand",
+        "page": "pág. {page}",
+        "events": {
+          "5.2K21": "Intertextile Shanghai Home Textiles · primavera de 2026",
+          "6.1-H27": "Intertextile Shanghai Home Textiles · otoño de 2025",
+          "5.2K32": "Intertextile Shanghai Home Textiles · primavera de 2025",
+          "3C-E24": "Feria Internacional de Textiles y Artículos para el Hogar de Hong Kong · HKTDC 2023"
+        }
+      },
       "title": "Fabricación textil en Shaoxing, China | Xunchi Textiles",
       "description": "Conozca el centro de Xunchi en Shaoxing: talleres de tejido, teñido y confección, preparación del producto e información para organizar su consulta de fabricación.",
       "heading": "Nuestra fabricación en Shaoxing",

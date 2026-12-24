@@ -1,8 +1,10 @@
 #!/usr/bin/env python3
 """Build static translations and shared SEO from seo/locales/*.json. No dependencies."""
+import argparse
 import html
 import json
 import re
+from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -38,13 +40,23 @@ def lang_dir(lang):
     return LANG_DIRS.get(lang, lang)
 
 
-def url(lang, page):
-    return SITE + ('/' if lang == 'en' else f'/{lang_dir(lang)}/') + ROUTES[page]
-
-
 def href(lang, page):
-    # File links also work in a plain local static preview; production canonical URLs are clean.
-    return ('/' if lang == 'en' else f'/{lang_dir(lang)}/') + (ROUTES[page] + '.html' if ROUTES[page] else '')
+    return ('/' if lang == 'en' else f'/{lang_dir(lang)}/') + ROUTES[page]
+
+
+def url(lang, page):
+    return SITE + href(lang, page)
+
+
+def normalize_english_links(text):
+    # Hand-edited pages can still contain file-based links. Leave external URLs and suffixes intact.
+    aliases = {f'{slug or "index"}.html': href('en', page) for page, slug in ROUTES.items()}
+
+    def replace_link(match):
+        target = aliases.get(match[2])
+        return match[1] + target if target else match[0]
+
+    return re.sub(r'(<a\s[^>]*?href=")/?([a-z-]+\.html)(?=[?#"])', replace_link, text)
 
 
 def alternates(page):
@@ -63,18 +75,27 @@ def switcher(data, page):
 
 def organization():
     profile = json.loads((ROOT / 'seo/outreach/company-profile.json').read_text())
-    directory = profile['publicRecords'][0]
-    listed_name, chinese_name = directory['listedName'].split(' / ')
-    if chinese_name != profile['chineseName']:
-        raise ValueError('Exhibitor listing does not match company name')
+    aliases = [profile['brand']]
+    documents = []
+    for record in profile['publicRecords']:
+        listed_name, separator, chinese_name = record['listedName'].partition(' / ')
+        if separator and chinese_name != profile['chineseName']:
+            raise ValueError('Exhibitor listing does not match Chinese company name')
+        if listed_name.casefold() != profile['name'].casefold():
+            if not separator:
+                raise ValueError('Exhibitor listing requires a matching company name')
+            if listed_name not in aliases:
+                aliases.append(listed_name)
+        documents.append({'@type': 'DigitalDocument', 'name': record['title'], 'url': record['url'],
+                          'description': f"{record['listedName']}, booth {record['booth']}"})
 
     def address(street):
         return {'@type': 'PostalAddress', 'streetAddress': street, 'addressLocality': 'Shaoxing',
                 'addressRegion': 'Zhejiang', 'addressCountry': 'CN'}
     return {'@type': 'Organization', '@id': SITE + '/#organization',
             'name': profile['name'], 'legalName': profile['chineseName'],
-            'alternateName': [profile['brand'], listed_name],
-            'subjectOf': {'@type': 'DigitalDocument', 'name': directory['title'], 'url': directory['url']},
+            'alternateName': aliases,
+            'subjectOf': documents,
             'url': SITE + '/', 'logo': SITE + '/assets/img/logo.png', 'foundingDate': '2010',
             'description': 'Blanket and home textile manufacturer in Shaoxing, Zhejiang, China.',
             'numberOfEmployees': {'@type': 'QuantitativeValue', 'minValue': 200},
@@ -144,7 +165,7 @@ def families(data):
     cards = []
     cta = data['pages']['products'].get('filterCta')
     for family in data['pages']['products']['families']:
-        filter_link = (f'<a class="text-link seo-product-link" href="/products.html?category={e(family["key"])}#catalog">'
+        filter_link = (f'<a class="text-link seo-product-link" href="/products?category={e(family["key"])}#catalog">'
                        f'{e(cta)} →</a>' if data['lang'] == 'en' and cta else '')
         cards.append(f'<article id="{e(family["key"])}" class="seo-product"><img src="/assets/img/product-thumbs/{PHOTOS[family["key"]]}" '
                      f'alt="{e(family["name"])} — Xunchi Textiles" width="480" height="320" loading="lazy" decoding="async" />'
@@ -192,6 +213,27 @@ def program_documentation(content):
             f'<p><a class="text-link" href="{FAMA_REFERENCE}">{e(content["famaSourceLabel"])}</a></p></section>')
 
 
+def exhibitor_links(content):
+    copy = content['exhibitors']
+    records = json.loads((ROOT / 'seo/outreach/company-profile.json').read_text())['publicRecords']
+    rows = []
+    for record in records:
+        booth = record['booth']
+        # The original 2026 source points to the complete PDF. Link to its exact page here.
+        url, _, page = record['url'].partition('#page=')
+        if booth == '5.2K21' and not page:
+            page = '5'
+        if not page.isdigit() or not url.startswith('https://') or not url.endswith('.pdf'):
+            raise ValueError(f'Invalid exhibitor PDF or page for {booth}')
+        label = copy['page'].replace('{page}', page)
+        rows.append(f'<li><strong>{e(copy["events"][booth])}</strong><br>'
+                    f'{e(copy["booth"])} {e(booth)} · '
+                    f'<a class="text-link" href="{e(url)}#page={page}">'
+                    f'<u>PDF · {e(label)}</u></a></li>')
+    return (f'<section id="exhibitors" class="seo-copy"><h2>{e(copy["heading"])}</h2>'
+            f'<p>{e(copy["scope"])}</p><ul>{"".join(rows)}</ul></section>')
+
+
 def faq_html(data, content):
     if not content.get('faq'):
         return ''
@@ -227,7 +269,7 @@ def render(data, page):
     if page == 'products':
         body = (f'<section><h2 class="section-title">{e(data["nav"]["products"])}</h2>'
                 + families(data) + comparison_table(data, 'products')
-                + f'<p><a class="btn btn-ghost" href="/products.html#catalog" lang="en">{e(data["common"]["catalogLink"])}</a></p></section>'
+                + f'<p><a class="btn btn-ghost" href="/products#catalog" lang="en">{e(data["common"]["catalogLink"])}</a></p></section>'
                 + product_uses(data) + body)
     elif page == 'programs':
         body += program_documentation(c)
@@ -241,6 +283,7 @@ def render(data, page):
                 f'<img src="/assets/img/factory/img_fac{idx}.jpg" alt="{e(c["heading"])} — {n}" '
                 'width="1024" height="768" loading="lazy" decoding="async" />'
                 for idx, n in [(0, 1), (1, 2), (2, 3)]) + '</div>')
+            body += exhibitor_links(c)
     body += faq_html(data, c)
     related = ''.join(f'<a class="text-link" href="{href(lang, key)}">{e(data["nav"][key])} →</a>' for key in ROUTES if key != page)
     return f'''<!doctype html>
@@ -281,7 +324,7 @@ def render(data, page):
 {contacts(data)}
 </main>
 <footer class="footer"><div class="container footer-inner"><span>© <span id="year">2026</span> Xunchi Textiles</span><span>Shaoxing Xunchi Textiles Co., Ltd</span></div></footer>
-<script src="/script.js?v=9" defer></script>
+<script src="/script.js?v=10" defer></script>
 </body></html>
 '''
 
@@ -315,7 +358,7 @@ def showcase_cards():
 
 def update_english(data, page):
     target = ROOT / (ROUTES[page] + '.html' if ROUTES[page] else 'index.html')
-    text = target.read_text()
+    text = normalize_english_links(target.read_text())
     if page == 'home':
         text, count = re.subn(r'(<!-- BEGIN SHOWCASE CARDS -->)[\s\S]*?(<!-- END SHOWCASE CARDS -->)',
                               lambda match: f'{match[1]}\n{showcase_cards()}\n          {match[2]}', text)
@@ -337,11 +380,11 @@ def update_english(data, page):
     text = text.replace('</head>', schema(data, page, faqs) + '\n</head>')
     text = re.sub(r'<details class="language-switcher">[\s\S]*?</details>\s*', '', text)
     nav_end = text.index('</nav>')
-    if 'href="/fabrics-and-textiles.html"' not in text[:nav_end]:
-        text = text[:nav_end] + '<a href="/fabrics-and-textiles.html">Fabrics &amp; Hubs</a>\n' + text[nav_end:]
+    if 'href="/fabrics-and-textiles"' not in text[:nav_end]:
+        text = text[:nav_end] + '<a href="/fabrics-and-textiles">Fabrics &amp; Hubs</a>\n' + text[nav_end:]
         nav_end = text.index('</nav>')
-    if 'href="/custom-blanket-manufacturing.html"' not in text[:nav_end]:
-        text = text[:nav_end] + '<a href="/custom-blanket-manufacturing.html">Buyer guide</a>\n' + text[nav_end:]
+    if 'href="/custom-blanket-manufacturing"' not in text[:nav_end]:
+        text = text[:nav_end] + '<a href="/custom-blanket-manufacturing">Buyer guide</a>\n' + text[nav_end:]
         nav_end = text.index('</nav>')
     text = text[:nav_end] + switcher(data, page) + '\n' + text[nav_end:]
     block = '<!-- BEGIN SEO CONTENT -->'
@@ -351,14 +394,16 @@ def update_english(data, page):
                  + families(data) + comparison_table(data) + product_uses(data))
     else:
         extra = '<h2 class="section-title">Preparing a custom blanket or fabric order?</h2><p>Compare knit fleece fabrics and blanket constructions, explore Shaoxing (near Keqiao China Textile City) manufacturing for retail, supermarket, holiday gift, small-commodity and DIY printable programs, and learn what to confirm before approving a sample.</p>'
-    extra += '<p><a class="text-link" href="/fabrics-and-textiles.html">Knit fleece fabrics, Shaoxing hub &amp; retail/gift programs →</a></p>'
-    extra += '<p><a class="text-link" href="/custom-blanket-manufacturing.html">Custom blanket manufacturing &amp; private label buyer guide →</a></p>'
+    if page == 'factory':
+        extra = exhibitor_links(content) + extra
+    extra += '<p><a class="text-link" href="/fabrics-and-textiles">Knit fleece fabrics, Shaoxing hub &amp; retail/gift programs →</a></p>'
+    extra += '<p><a class="text-link" href="/custom-blanket-manufacturing">Custom blanket manufacturing &amp; private label buyer guide →</a></p>'
     extra += f'<p><a class="text-link" href="{href("en", "programs")}">{e(data["nav"]["programs"])} →</a></p>'
     extra += '<p><a class="text-link" href="/resources/">Blanket sourcing articles and sample-approval checklists →</a></p>'
     section_id = ' id="product-families"' if page == 'products' else ''
     text = text.replace('<section id="contact"', block + f'<section{section_id} class="section"><div class="container">' + extra + '</div></section><!-- END SEO CONTENT -->\n<section id="contact"')
     text = re.sub(r'styles\.css(?:\?v=\d+)?', 'styles.css?v=9', text)
-    text = re.sub(r'script\.js(?:\?v=\d+)?', 'script.js?v=9', text)
+    text = re.sub(r'script\.js(?:\?v=\d+)?', 'script.js?v=10', text)
     target.write_text(text)
 
 
@@ -397,5 +442,26 @@ def main():
     print(f'Built {len(LANGS) * len(ROUTES)} core pages, buyer resources and sitemap. English layouts preserved.')
 
 
+class PreviewHandler(SimpleHTTPRequestHandler):
+    """Serve the generated site locally with Cloudflare Pages-style clean URL resolution."""
+    def __init__(self, *args, **kwargs):
+        super().__init__(*args, directory=str(ROOT), **kwargs)
+
+    def translate_path(self, path):
+        local = super().translate_path(path)
+        if not local.endswith('/') and not Path(local).suffix and not Path(local).exists():
+            candidate = Path(local + '.html')
+            if candidate.is_file():
+                return str(candidate)
+        return local
+
+
 if __name__ == '__main__':
-    main()
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--preview', action='store_true', help='Serve current files at http://127.0.0.1:8765/')
+    if parser.parse_args().preview:
+        with ThreadingHTTPServer(('127.0.0.1', 8765), PreviewHandler) as server:
+            print('Preview at http://127.0.0.1:8765/')
+            server.serve_forever()
+    else:
+        main()

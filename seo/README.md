@@ -8,7 +8,7 @@ The site is static HTML. No runtime translation service or extra frontend depend
 - The existing English home, catalog and factory layouts remain hand-authored. The generator updates their metadata, language navigation, JSON-LD and marked SEO content blocks. Their visible FAQ is the source for their FAQ structured data.
 - Other core pages are generated entirely. Edit their locale JSON rather than the generated HTML.
 - Original English buyer articles live in `seo/outreach/articles.json`. The same build command renders the resource hub, article pages and RSS feed through `scripts/build_outreach.py` and includes their canonical URLs in the sitemap. Article translations are not advertised until they actually exist.
-- Canonicals use the production host's clean URLs (`/products`, not `/products.html`). File links retain `.html` so local static previews work. Each language has its own canonical and reciprocal alternatives; no location-based redirects are used.
+- Canonicals use the production host's clean URLs (`/products`, not `/products.html`). Use `python3 -B scripts/build_seo.py --preview` for local navigation at http://127.0.0.1:8765/ with extensionless links. Each language has its own canonical and reciprocal alternatives; no location-based redirects are used.
 
 Checks:
 

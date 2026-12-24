@@ -43,6 +43,7 @@
 - [Buyer Resources RSS Feed](https://xunchitextile.com/resources/feed.xml)
 
 ## Buyer Guides & Technical Articles
+- [Knit Fleece Roll Yield: Convert Kilograms to Metres and Estimate Cut Pieces](https://xunchitextile.com/resources/knit-fleece-fabric-roll-yield-kg-to-metres)
 - [Blanket GSM, Dimensions and Finished Weight: How to Compare Supplier Quotes](https://xunchitextile.com/resources/blanket-gsm-dimensions-finished-weight-buying-guide)
 - [A Practical RFQ and Sample-Approval Checklist for Private-Label Blankets](https://xunchitextile.com/resources/private-label-blanket-rfq-sample-approval-checklist)
 - [Choosing Blanket Textures, Construction and Packaging for a Retail Collection](https://xunchitextile.com/resources/choose-blanket-textures-construction-retail-packaging)

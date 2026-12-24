@@ -1,3 +1,4 @@
+import json
 import importlib.util
 import unittest
 from pathlib import Path
@@ -11,7 +12,10 @@ class IndexNowTest(unittest.TestCase):
     def test_uses_only_canonical_owned_urls_and_root_verification(self):
         payload = indexnow.build_payload()
         self.assertEqual(payload['host'], 'xunchitextile.com')
-        self.assertEqual(len(payload['urlList']), 56)
+        articles = json.loads((indexnow.ROOT / 'seo/outreach/articles.json').read_text())['articles']
+        resources = {'https://xunchitextile.com/resources/' + a['slug'] for a in articles}
+        self.assertTrue(resources.issubset(payload['urlList']))
+        self.assertEqual(len(payload['urlList']), 8 * 6 + 1 + len(articles))
         self.assertEqual(len(set(payload['urlList'])), len(payload['urlList']))
         self.assertIn('https://xunchitextile.com/zh-cn/custom-blanket-programs', payload['urlList'])
         self.assertEqual(payload['keyLocation'], 'https://xunchitextile.com/indexnow-key.txt')

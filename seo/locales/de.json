@@ -176,6 +176,18 @@
       ]
     },
     "factory": {
+      "exhibitors": {
+        "heading": "Xunchi in offiziellen Ausstellerverzeichnissen",
+        "scope": "Die Verzeichnisse führen Xunchi als Aussteller. Ein Eintrag belegt weder eine Produktzertifizierung noch ein Werksaudit oder eine Empfehlung des Veranstalters.",
+        "booth": "Stand",
+        "page": "S. {page}",
+        "events": {
+          "5.2K21": "Intertextile Shanghai Home Textiles · Frühjahr 2026",
+          "6.1-H27": "Intertextile Shanghai Home Textiles · Herbst 2025",
+          "5.2K32": "Intertextile Shanghai Home Textiles · Frühjahr 2025",
+          "3C-E24": "HKTDC Hongkong · Internationale Messe für Heimtextilien und Wohnaccessoires 2023"
+        }
+      },
       "title": "Textilfertigung in Shaoxing, China | Xunchi Textiles",
       "description": "Lernen Sie den Fertigungsstandort von Xunchi in Shaoxing kennen: Weberei, Färberei und Konfektion sowie Hinweise zur Vorbereitung Ihrer Beschaffungsanfrage.",
       "heading": "Unser Fertigungsstandort in Shaoxing",
