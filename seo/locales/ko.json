@@ -234,6 +234,7 @@
     },
     "factory": {
       "exhibitors": {
+        "companyProfile": "Enterprise League에서 Xunchi Textiles 기업 정보 보기",
         "heading": "공식 참가업체 명부에 등재된 Xunchi",
         "scope": "아래 명부에서 Xunchi의 참가업체 정보를 확인할 수 있습니다. 명부 등재는 제품 인증, 공장 심사 또는 주최 측의 추천을 의미하지 않습니다.",
         "booth": "부스",

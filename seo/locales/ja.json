@@ -235,6 +235,7 @@
     },
     "factory": {
       "exhibitors": {
+        "companyProfile": "Enterprise League でXunchi Textiles の企業情報を見る",
         "heading": "公式出展者名簿に掲載された迅馳紡織",
         "scope": "以下の名簿では迅馳紡織の出展者情報を確認できます。名簿への掲載は、製品認証、工場監査の実施、主催者による推薦を示すものではありません。",
         "booth": "ブース",

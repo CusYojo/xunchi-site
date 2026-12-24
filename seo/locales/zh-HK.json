@@ -180,6 +180,7 @@
     },
     "factory": {
       "exhibitors": {
+        "companyProfile": "在 Enterprise League 查看迅馳紡織公司資料",
         "heading": "官方參展商名錄中的迅馳紡織",
         "scope": "以下名錄可供核對迅馳的參展名稱及展位編號。名錄只記載參展商資料，不能用作產品認證、驗廠證明或主辦機構的推薦。",
         "booth": "展位",

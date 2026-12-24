@@ -4,7 +4,7 @@ The site is static HTML. No runtime translation service or extra frontend depend
 
 - Edit `seo/locales/{en,de,fr,es,ja,ko,zh-CN,zh-HK}.json` for translated copy, page titles/descriptions and product-family descriptions.
 - Edit `seo/product-uses/<locale>.json` for the catalog terminology and common uses. Edit `seo/custom-programs/<locale>.json` for custom development, project types and documentation. Both render as visible HTML.
-- Run `python3 -B scripts/build_seo.py` from the repository root. Commit the resulting HTML and sitemap alongside the source JSON.
+- Run `python3 -B scripts/build_seo.py` from the repository root. Commit the resulting HTML, sitemap.xml and image-sitemap.xml alongside the source JSON.
 - The existing English home, catalog and factory layouts remain hand-authored. The generator updates their metadata, language navigation, JSON-LD and marked SEO content blocks. Their visible FAQ is the source for their FAQ structured data.
 - Other core pages are generated entirely. Edit their locale JSON rather than the generated HTML.
 - Original English buyer articles live in `seo/outreach/articles.json`. The same build command renders the resource hub, article pages and RSS feed through `scripts/build_outreach.py` and includes their canonical URLs in the sitemap. Article translations are not advertised until they actually exist.

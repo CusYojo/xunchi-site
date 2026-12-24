@@ -94,7 +94,7 @@ def organization():
                 'addressRegion': 'Zhejiang', 'addressCountry': 'CN'}
     return {'@type': 'Organization', '@id': SITE + '/#organization',
             'name': profile['name'], 'legalName': profile['chineseName'],
-            'alternateName': aliases,
+            'alternateName': aliases, 'sameAs': profile['sameAs'],
             'subjectOf': documents,
             'url': SITE + '/', 'logo': SITE + '/assets/img/logo.png', 'foundingDate': '2010',
             'description': 'Blanket and home textile manufacturer in Shaoxing, Zhejiang, China.',
@@ -215,7 +215,11 @@ def program_documentation(content):
 
 def exhibitor_links(content):
     copy = content['exhibitors']
-    records = json.loads((ROOT / 'seo/outreach/company-profile.json').read_text())['publicRecords']
+    profile = json.loads((ROOT / 'seo/outreach/company-profile.json').read_text())
+    records = profile['publicRecords']
+    company_url, = profile['sameAs']
+    if not re.fullmatch(r'https://enterpriseleague\.com/company/[a-z0-9-]+', company_url):
+        raise ValueError('Invalid Enterprise League company URL')
     rows = []
     for record in records:
         booth = record['booth']
@@ -231,7 +235,8 @@ def exhibitor_links(content):
                     f'<a class="text-link" href="{e(url)}#page={page}">'
                     f'<u>PDF · {e(label)}</u></a></li>')
     return (f'<section id="exhibitors" class="seo-copy"><h2>{e(copy["heading"])}</h2>'
-            f'<p>{e(copy["scope"])}</p><ul>{"".join(rows)}</ul></section>')
+            f'<p>{e(copy["scope"])}</p><ul>{"".join(rows)}</ul></section>'
+            f'<p><a class="text-link" href="{e(company_url)}">{e(copy["companyProfile"])}</a></p>')
 
 
 def faq_html(data, content):
@@ -434,6 +439,8 @@ def main():
                 folder = ROOT if lang == 'en' else ROOT / lang_dir(lang)
                 folder.mkdir(exist_ok=True)
                 (folder / (ROUTES[page] + '.html' if ROUTES[page] else 'index.html')).write_text(render(data, page))
+    from build_image_sitemap import render_sitemap
+    (ROOT / 'image-sitemap.xml').write_text(render_sitemap(ROOT))
     from build_outreach import build
     resource_urls = build(organization())
     urls = [url(lang, page) for lang in LANGS for page in ROUTES] + resource_urls

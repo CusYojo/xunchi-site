@@ -1,5 +1,5 @@
 {
-  "status": "prepared_not_registered",
+  "sameAs": ["https://enterpriseleague.com/company/shaoxing-xunchi-textiles-co-ltd"],
   "name": "Shaoxing Xunchi Textiles Co., Ltd",
   "brand": "Xunchi Textiles",
   "chineseName": "绍兴迅驰纺织品有限公司",
@@ -43,6 +43,5 @@
     "listedName": "Shaoxing Xunchi Textiles CO., LTD",
     "scope": "Historical exhibitor listing corroborated by the company name and sales email. The contact details reflect the 2023 fair."
   }],
-  "suppliedAssets": ["assets/img/logo.png", "assets/img/factory.png", "assets/img/factory/img_fac0.jpg"],
-  "registrationStillNeeds": ["An account email address controlled by the business", "The actual authorized representative where required", "Any mandatory platform-specific company identification", "User completion of new credentials and any required verification or agreement acceptance"]
+  "suppliedAssets": ["assets/img/logo.png", "assets/img/factory.png", "assets/img/factory/img_fac0.jpg"]
 }

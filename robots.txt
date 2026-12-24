@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://xunchitextile.com/sitemap.xml
+Sitemap: https://xunchitextile.com/image-sitemap.xml

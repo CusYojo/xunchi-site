@@ -242,6 +242,7 @@
     },
     "factory": {
       "exhibitors": {
+        "companyProfile": "在 Enterprise League 查看迅驰纺织公司资料",
         "heading": "官方展商名录中的迅驰纺织",
         "scope": "以下名录可核对迅驰的参展名称和展位号。名录仅记录展商信息，不能用作产品认证、验厂证明或主办方推荐。",
         "booth": "展位",

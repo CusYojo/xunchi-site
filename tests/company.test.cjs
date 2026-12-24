@@ -2,6 +2,7 @@ const test = require('node:test');
 const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const path = require('node:path');
+const enterprise = 'https://enterpriseleague.com/company/shaoxing-xunchi-textiles-co-ltd';
 const profile = require('../seo/outreach/company-profile.json');
 
 test('all indexed pages identify the manufacturer and cite verified exhibitor directories', () => {
@@ -28,6 +29,7 @@ test('all indexed pages identify the manufacturer and cite verified exhibitor di
     assert.equal(org.name, profile.name, url);
     assert.equal(org.legalName, profile.chineseName, url);
     assert.deepEqual(org.alternateName, [profile.brand, 'Shaoxing Xunchi Textile Co Ltd'], url);
+    assert.deepEqual(org.sameAs, [enterprise], url);
     assert.deepEqual(org.subjectOf, documents, url);
   }
 });
@@ -42,6 +44,10 @@ test('each factory page has one localized exhibitor list with direct PDF page li
     assert.equal(blocks.length, 1, lang);
     const body = blocks[0][1];
     const copy = require('../seo/locales/' + lang + '.json').pages.factory.exhibitors;
+    const links = [...html.matchAll(/<a [^>]*href="([^"]+)"[^>]*>(.*?)<\/a>/g)];
+    const profiles = links.filter(link => link[1] === enterprise);
+    assert.equal(profiles.length, 1, lang);
+    assert.equal(profiles[0][2], copy.companyProfile, lang);
     assert.ok(body.includes(copy.heading), lang);
     assert.ok(body.includes(copy.scope), lang);
     const rows = [...body.matchAll(/<li>([\s\S]*?)<\/li>/g)].map(m => m[1]);
