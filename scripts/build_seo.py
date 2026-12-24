@@ -275,6 +275,11 @@ def contacts(data, page):
 </div></div></section>'''
 
 
+def rfq_download(data):
+    label = e(data['common']['rfqDownload'])
+    return f'<p><a class="text-link" style="text-decoration:underline;text-underline-offset:3px" href="/resources/blanket-rfq.csv" download hreflang="en">{label}</a></p>'
+
+
 def render(data, page):
     c, lang = data['pages'][page], data['lang']
     image = '/assets/img/factory.png'
@@ -297,6 +302,8 @@ def render(data, page):
                 'width="1024" height="768" loading="lazy" decoding="async" />'
                 for idx, n in [(0, 1), (1, 2), (2, 3)]) + '</div>')
             body += exhibitor_links(c)
+    if page in ('products', 'guide'):
+        body = rfq_download(data) + body
     body += faq_html(data, c)
     related = ''.join(f'<a class="text-link" href="{href(lang, key)}">{e(data["nav"][key])} →</a>' for key in ROUTES if key != page)
     return f'''<!doctype html>
@@ -403,6 +410,9 @@ def update_english(data, page):
     block = '<!-- BEGIN SEO CONTENT -->'
     text = re.sub(r'<!-- BEGIN SEO CONTENT -->[\s\S]*?<!-- END SEO CONTENT -->\s*', '', text)
     if page == 'products':
+        marker = '<h2 class="section-title reveal">Our Products</h2>'
+        text = re.sub(r'<!-- RFQ -->.*?<!-- /RFQ -->', '', text)
+        text = text.replace(marker, marker + '<!-- RFQ -->' + rfq_download(data) + '<!-- /RFQ -->', 1)
         extra = (f'<h2 class="section-title">{e(content["heading"])}</h2><p>{e(content["intro"])}</p>'
                  + families(data) + comparison_table(data) + product_uses(data))
     else:

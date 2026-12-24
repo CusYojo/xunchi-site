@@ -23,3 +23,19 @@ test('WhatsApp quotes work on mobile and desktop without sharing tracking data',
     await page.close();
   }
 });
+
+test('buyers can download the RFQ sheet from product and manufacturing pages', async t => {
+  const browser = await chromium.launch(launchOptions);
+  t.after(() => browser.close());
+  const page = await browser.newPage({viewport:{width:375,height:820}});
+  await page.route('**/*', route => route.request().url().startsWith(origin + '/') ? route.continue() : route.abort());
+  for (const path of ['/products','/ja/custom-blanket-manufacturing','/fr/products']) {
+    await page.goto(origin + path);
+    const [download] = await Promise.all([
+      page.waitForEvent('download',{timeout:5000}),
+      page.locator('a[download][href="/resources/blanket-rfq.csv"]').click({timeout:5000})
+    ]);
+    assert.equal(download.suggestedFilename(), 'blanket-rfq.csv');
+    assert.equal(await download.failure(),null);
+  }
+});

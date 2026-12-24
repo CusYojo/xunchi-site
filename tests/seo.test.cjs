@@ -153,6 +153,7 @@ test('core anchors use canonical routes and keep working filters and fragments',
   const pages = new Map(languages.flatMap(lang => routes.map(route =>
     [urlFor(lang, route), read(lang, route)])));
   pages.set(domain + '/resources/', fs.readFileSync(path.join(root, 'resources/index.html'), 'utf8'));
+  pages.set(domain + '/resources/blanket-rfq.csv', fs.readFileSync(path.join(root, 'resources/blanket-rfq.csv'), 'utf8'));
   for (const [page, source] of pages) {
     if (page.endsWith('/resources/')) continue;
     for (const [, ref] of source.matchAll(/<a\s[^>]*?href="([^"]+)"/g)) {

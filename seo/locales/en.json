@@ -3,7 +3,7 @@
   "label": "English",
   "nav": {"home":"Home","products":"Catalog","fabrics":"Fabrics & Hubs","factory":"Factory","guide":"Buyer guide","contact":"Contact","languages":"Languages","menu":"Open menu","closeMenu":"Close menu"},
   "contact": {"heading":"Contact Xunchi Textiles","intro":"Send your product requirements to our sales team for a quotation. Business communication is available in English and Chinese. Please include your destination country, specifications and estimated quantity.","office":"Office address","factory":"Factory address","email":"Email","phone":"Telephone"},
-  "common": {"brandLine":"Trusted • Professional • Superior Quality","learnMore":"Learn more","catalogLink":"Complete image catalog (English)","quote":"Request a quotation","since":"Since 2010","faq":"Buyer questions"},
+  "common": {"brandLine":"Trusted • Professional • Superior Quality","learnMore":"Learn more","catalogLink":"Complete image catalog (English)","rfqDownload": "Download the blanket quotation request form (CSV, English)","quote":"Request a quotation","since":"Since 2010","faq":"Buyer questions"},
   "pages": {
     "home": {
       "title":"China Blanket Manufacturer & Private Label Supplier | Xunchi Textiles",
