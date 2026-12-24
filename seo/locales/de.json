@@ -1,6 +1,14 @@
 {
   "lang": "de",
   "label": "Deutsch",
+  "factoryPhotos": {
+    "img_fac0": "Sortieren gemusterter Fleecedecken in der Endfertigung",
+    "img_fac1": "Bereich für die Einzelverpackung von Decken",
+    "img_fac2": "Arbeitstische zum Falten der Decken",
+    "img_fac3": "Versandkartons auf Paletten im Fertigwarenlager",
+    "img_fac4": "Mitarbeiterinnen prüfen und stapeln blau-weiße Decken",
+    "img_fac6": "Nähmaschinen zum Einfassen der Deckenkanten"
+  },
   "nav": {
     "home": "Startseite",
     "products": "Produkte",

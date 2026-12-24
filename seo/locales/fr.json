@@ -1,6 +1,14 @@
 {
   "lang": "fr",
   "label": "Français",
+  "factoryPhotos": {
+    "img_fac0": "Tri des couvertures polaires à motifs dans l’atelier de finition",
+    "img_fac1": "Zone d’emballage individuel des couvertures",
+    "img_fac2": "Tables de pliage des couvertures",
+    "img_fac3": "Cartons empilés sur des palettes dans l’entrepôt",
+    "img_fac4": "Contrôle et empilage de couvertures bleues et blanches",
+    "img_fac6": "Machines à coudre pour la pose du biais sur les couvertures"
+  },
   "nav": {
     "home": "Accueil",
     "products": "Produits",

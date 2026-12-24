@@ -176,3 +176,18 @@ test('core anchors use canonical routes and keep working filters and fragments',
     }
   }
 });
+
+test('localized factory galleries show all six workshop photos with descriptive alternatives', () => {
+  const unique = new Set();
+  for (const lang of languages.filter(code => code !== 'en')) {
+    const source = read(lang, 'factory');
+    const pictures = [...source.matchAll(/<img src="\/(assets\/img\/factory\/img_fac(\d+)\.jpg)" alt="([^"]*)"([^>]+)>/g)];
+    assert.deepEqual(pictures.map(m => Number(m[2])), [0,1,2,3,4,6],lang);
+    for (const [,file,,alt,attrs] of pictures) {
+      assert.ok(fs.existsSync(path.join(root,file)));
+      assert.ok(alt.length >= 6 && !/— \d+$/.test(alt) && !unique.has(alt), alt);
+      unique.add(alt);
+      for (const attr of ['loading="lazy"', 'width="1024"', 'height="768"']) assert.ok(attrs.includes(attr));
+    }
+  }
+});

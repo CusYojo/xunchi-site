@@ -1,6 +1,14 @@
 {
   "lang": "es",
   "label": "Español",
+  "factoryPhotos": {
+    "img_fac0": "Clasificación de mantas polares estampadas en el taller de acabado",
+    "img_fac1": "Zona de embalaje individual de mantas",
+    "img_fac2": "Mesas de plegado de mantas",
+    "img_fac3": "Cajas apiladas sobre palés en el almacén",
+    "img_fac4": "Inspección y apilado de mantas azules y blancas",
+    "img_fac6": "Máquinas de coser para ribetear los bordes de las mantas"
+  },
   "nav": {
     "home": "Inicio",
     "products": "Productos",

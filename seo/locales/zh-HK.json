@@ -1,6 +1,14 @@
 {
   "lang": "zh-HK",
   "label": "粵語 / 繁體中文",
+  "factoryPhotos": {
+    "img_fac0": "整理印花毛毯的成品車間",
+    "img_fac1": "毛毯獨立包裝區",
+    "img_fac2": "毛毯摺疊工作枱",
+    "img_fac3": "堆放成品紙箱的倉庫",
+    "img_fac4": "工人檢查藍白色毛毯",
+    "img_fac6": "工人用縫紉機縫製毛毯包邊"
+  },
   "nav": {
     "home": "首頁",
     "products": "產品目錄",

@@ -297,10 +297,11 @@ def render(data, page):
         body = (f'<img class="seo-factory-photo" src="{image}" width="1024" height="477" '
                 f'alt="{e(data["pages"]["factory"]["heading"])}" decoding="async" />') + body
         if page == 'factory':
+            from build_image_sitemap import FACTORY_PHOTOS
             body += ('<div class="seo-factory-gallery">' + ''.join(
-                f'<img src="/assets/img/factory/img_fac{idx}.jpg" alt="{e(c["heading"])} — {n}" '
+                f'<img src="/{photo}" alt="{e(data["factoryPhotos"][Path(photo).stem])}" '
                 'width="1024" height="768" loading="lazy" decoding="async" />'
-                for idx, n in [(0, 1), (1, 2), (2, 3)]) + '</div>')
+                for photo in FACTORY_PHOTOS) + '</div>')
             body += exhibitor_links(c)
     if page in ('products', 'guide'):
         body = rfq_download(data) + body
