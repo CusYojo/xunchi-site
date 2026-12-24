@@ -256,11 +256,19 @@ def navigation(data, page):
     return ''.join(items) + f'<a href="#contact">{e(data["nav"]["contact"])}</a>' + switcher(data, page)
 
 
-def contacts(data):
+def whatsapp_card(data, page):
+    from build_outreach import inquiry_url
+    target = inquiry_url(url(data['lang'], page))
+    label = e(data['common']['quote'])
+    return f'<a class="card" href="{target}"><strong>WhatsApp</strong><span>{label} →</span></a>'
+
+
+def contacts(data, page):
     c = data['contact']
     return f'''<section id="contact" class="section section-alt"><div class="container seo-copy">
 <h2>{e(c['heading'])}</h2><p>{e(c['intro'])}</p><div class="contact-cards">
 <div class="card"><strong>{e(c['email'])}</strong><span><a href="mailto:xunwzy@zjxcfzp.com">Leila Wang: xunwzy@zjxcfzp.com</a><br /><a href="mailto:xunpwy@zjxcfzp.com">Alisa Ping: xunpwy@zjxcfzp.com</a></span></div>
+{whatsapp_card(data, page)}
 <div class="card"><strong>{e(c['phone'])}</strong><a href="tel:+8657588172981">+86 575 88172981</a></div>
 <div class="card"><strong>{e(c['office'])}</strong><span>{OFFICE}, {CITY}</span></div>
 <div class="card"><strong>{e(c['factory'])}</strong><span>{FACTORY}, {CITY}</span></div>
@@ -326,7 +334,7 @@ def render(data, page):
 <main id="top">
 <section class="hero seo-hero"><div class="hero-media" aria-hidden="true"></div><div class="hero-overlay"></div><div class="container hero-content"><p class="kicker">Xunchi Textiles · {e(data['common']['since'])}</p><h1>{e(c['heading'])}</h1><p class="lead">{e(c['intro'])}</p><a class="btn btn-primary" href="#contact">{e(data['common']['quote'])}</a></div></section>
 <div class="container seo-body">{body}<nav class="seo-related" aria-label="{e(data['common']['learnMore'])}">{related}</nav></div>
-{contacts(data)}
+{contacts(data, page)}
 </main>
 <footer class="footer"><div class="container footer-inner"><span>© <span id="year">2026</span> Xunchi Textiles</span><span>Shaoxing Xunchi Textiles Co., Ltd</span></div></footer>
 <script src="/script.js?v=10" defer></script>
@@ -409,6 +417,9 @@ def update_english(data, page):
     text = text.replace('<section id="contact"', block + f'<section{section_id} class="section"><div class="container">' + extra + '</div></section><!-- END SEO CONTENT -->\n<section id="contact"')
     text = re.sub(r'styles\.css(?:\?v=\d+)?', 'styles.css?v=9', text)
     text = re.sub(r'script\.js(?:\?v=\d+)?', 'script.js?v=10', text)
+    text = text.replace('+86 0575-', '+86 575 ')
+    text = re.sub(r'(?m)^ *<a class="card" href="https://wa\.me/[^"]+">.*?</a>\n', '', text)
+    text = re.sub(r'(?m)^( *)<a class="card" href="tel:', lambda m: m[1] + whatsapp_card(data, page) + '\n' + m[0], text)
     target.write_text(text)
 
 

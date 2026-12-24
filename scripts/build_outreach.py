@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Render original buyer articles and a public RSS feed; share existing site styling."""
 import html
+from urllib.parse import quote
 import json
 from pathlib import Path
 import re
@@ -62,6 +63,11 @@ def article_body(article):
     return ''.join(output) + f'<section class="seo-copy"><h2>References</h2><ul>{references}</ul><p>{rich(article["cta"])}</p></section>'
 
 
+def inquiry_url(source):
+    """Prefill only the public canonical URL, never visitor query parameters."""
+    return 'https://wa.me/447421728433?text=' + quote(source, safe='')
+
+
 def page(title, description, route, body, organization, article=None):
     source = (ROOT / 'factory.html').read_text()
     header = re.search(r'<header class="site-header">[\s\S]*?</header>', source)[0]
@@ -114,7 +120,9 @@ def page(title, description, route, body, organization, article=None):
 <script type="application/ld+json">{schema}</script></head><body class="localized-page">{header}
 <main><section class="hero seo-hero"><div class="hero-overlay"></div><div class="container hero-content">
 <p class="kicker">Xunchi Textiles · Buyer resources</p><h1>{e(title)}</h1><p class="lead">{e(description)}</p></div></section>
-<div class="container"><article class="seo-copy">{disclosure}{body}</article>
+<div class="container"><article class="seo-copy">{disclosure}{body}
+<p>For a quote from Xunchi in Shaoxing, Zhejiang, send the product, size, quantity and destination.</p>
+<p><a class="text-link" href="{inquiry_url(SITE + route)}">Request a quotation on WhatsApp →</a></p></article>
 <nav class="seo-related" aria-label="Buyer resources"><a class="text-link" href="/resources/">All buyer resources →</a><a class="text-link" href="/fabrics-and-textiles.html">Knit fabrics &amp; channels →</a><a class="text-link" href="/custom-blanket-manufacturing.html">Custom blanket buyer guide →</a><a class="text-link" href="/custom-blanket-programs.html">Custom blanket and merchandise programs →</a><a class="text-link" href="/#contact">Contact Xunchi →</a></nav>
 <p>Company information in other languages: {languages}</p></div></main>
 <footer class="footer"><div class="container footer-inner"><span>© <span id="year">2026</span> Xunchi Textiles</span><span>Shaoxing Xunchi Textiles Co., Ltd</span></div></footer><script src="/script.js?v=10" defer></script></body></html>'''
