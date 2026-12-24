@@ -45,6 +45,11 @@ def faq_html(faqs):
 
 def article_body(article):
     output = []
+    if article['slug'] == 'private-label-blanket-rfq-sample-approval-checklist':
+        output.append('<p><a class="text-link" href="/resources/blanket-rfq.csv" download>'
+                      'Download the private-label blanket RFQ template (CSV)</a>. '
+                      'Use one copy per design and size. Fill in the buyer column and ask each supplier '
+                      'to record exceptions alongside the requested specification.</p>')
     for section in article['sections']:
         body = ''.join(f'<p>{rich(p)}</p>' for p in section.get('paragraphs', []))
         if section.get('bullets'):

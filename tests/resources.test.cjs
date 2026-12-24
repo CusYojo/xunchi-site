@@ -76,3 +76,14 @@ test('buyer answers and citations are visible and match structured data', () => 
     });
   }
 });
+
+test('private label guide and public repository share a usable RFQ template', () => {
+  const file = 'blanket-rfq.csv';
+  const guide = articles.find(item => item.slug.startsWith('private-label-'));
+  for (const page of ['resources/' + guide.slug + '.html', 'README.md', 'llms.txt']) {
+    assert.ok(fs.readFileSync(path.join(root,page),'utf8').includes('/resources/' + file));
+  }
+  const rows = fs.readFileSync(path.join(root,'resources',file),'utf8').trim().split(/\r?\n/);
+  assert.ok(rows.length >= 15);
+  for (const row of rows) assert.equal(row.split(',').length,4);
+});

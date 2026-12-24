@@ -1,0 +1,28 @@
+Specification,Buyer requirement,Supplier response,Unit or instruction
+Project reference,,,One sheet per design and size
+Buyer contact,,,Business email
+Destination,,,Country and delivery point
+Order quantity,,,Pieces per colour or print
+Finished dimensions,,,Length x width in cm
+Fibre composition,,,Percent per fibre by layer
+Face fabric,,,Construction and GSM
+Backing fabric,,,Construction and GSM if applicable
+Combined GSM,,,Specify whether bonding is included
+Finished net weight,,,Grams per piece without packaging
+Size and weight tolerance,,,Record agreed ranges
+Edge finish,,,Binding or stitching
+Artwork and colour,,,File version and colour reference
+Labels,,,Language and placement
+Retail pack,,,Fold and pack dimensions in cm
+Shipping carton,,,Pieces per carton
+Outer carton dimensions,,,Length x width x height in cm
+Gross carton weight,,,kg
+Documentation,,,Market and requested test reports
+Sample,,,Cost and dispatch date
+Approval reference,,,Sample ID and sign-off date
+Target delivery,,,YYYY-MM-DD and destination
+Production lead time,,,Days from specified approval milestone
+Minimum order,,,Per design and colour
+Price,,,Currency per piece and named trade term location
+Quotation validity,,,Expiry date
+Source,,,https://xunchitextile.com/resources/private-label-blanket-rfq-sample-approval-checklist

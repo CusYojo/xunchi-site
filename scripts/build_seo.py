@@ -62,11 +62,19 @@ def switcher(data, page):
 
 
 def organization():
+    profile = json.loads((ROOT / 'seo/outreach/company-profile.json').read_text())
+    directory = profile['publicRecords'][0]
+    listed_name, chinese_name = directory['listedName'].split(' / ')
+    if chinese_name != profile['chineseName']:
+        raise ValueError('Exhibitor listing does not match company name')
+
     def address(street):
         return {'@type': 'PostalAddress', 'streetAddress': street, 'addressLocality': 'Shaoxing',
                 'addressRegion': 'Zhejiang', 'addressCountry': 'CN'}
     return {'@type': 'Organization', '@id': SITE + '/#organization',
-            'name': 'Shaoxing Xunchi Textiles Co., Ltd', 'alternateName': '绍兴迅驰纺织品有限公司',
+            'name': profile['name'], 'legalName': profile['chineseName'],
+            'alternateName': [profile['brand'], listed_name],
+            'subjectOf': {'@type': 'DigitalDocument', 'name': directory['title'], 'url': directory['url']},
             'url': SITE + '/', 'logo': SITE + '/assets/img/logo.png', 'foundingDate': '2010',
             'description': 'Blanket and home textile manufacturer in Shaoxing, Zhejiang, China.',
             'numberOfEmployees': {'@type': 'QuantitativeValue', 'minValue': 200},

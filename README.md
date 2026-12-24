@@ -13,6 +13,7 @@ Xunchi's product families include flannel, sherpa, polar fleece, coral fleece an
 - [Custom blanket and private-label buyer guide](https://xunchitextile.com/custom-blanket-manufacturing)
 - [Custom blanket and merchandise programs](https://xunchitextile.com/custom-blanket-programs)
 - [Buyer resources and practical sourcing articles](https://xunchitextile.com/resources/)
+- [Blanket RFQ template (CSV)](https://xunchitextile.com/resources/blanket-rfq.csv) · [How to request a quote and approve a sample](https://xunchitextile.com/resources/private-label-blanket-rfq-sample-approval-checklist)
 - [Buyer resources RSS feed](https://xunchitextile.com/resources/feed.xml)
 
 The company is listed in Messe Frankfurt's [official 2026 Intertextile Shanghai Home Textiles Spring exhibitor directory](https://intertextile-shanghai-hometextiles-spring.hk.messefrankfurt.com/content/dam/messefrankfurt-redaktion/intertextile_shanghai_hometextiles_spring/download/ITSHS26-ExhibitorList-MF-byCompanyName-0306.pdf), dated 6 March 2026, under “Shaoxing Xunchi Textile Co Ltd / 绍兴迅驰纺织品有限公司.” This is an exhibitor listing, not a product certification or an endorsement by the organizer.

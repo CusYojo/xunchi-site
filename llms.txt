@@ -9,7 +9,7 @@
 - Export Reach: 50+ countries
 - Industrial Hub: Paojiang, Shaoxing, Zhejiang (near Keqiao China Textile City / 轻纺城 and the ports of Ningbo and Shanghai)
 - Production Capabilities: In-house weaving workshop, dyeing workshop, and ready-made workshop (cutting, sewing, binding, inspection, folding, and vacuum compression packing)
-- [2026 Intertextile Shanghai Home Textiles Exhibitor Directory](https://intertextile-shanghai-hometextiles-spring.hk.messefrankfurt.com/content/dam/messefrankfurt-redaktion/intertextile_shanghai_hometextiles_spring/download/ITSHS26-ExhibitorList-MF-byCompanyName-0306.pdf#page=5): Messe Frankfurt lists Shaoxing Xunchi Textile Co Ltd / 绍兴迅驰纺织品有限公司 in the bedding section.
+- [2026 Intertextile Shanghai Home Textiles Exhibitor Directory](https://intertextile-shanghai-hometextiles-spring.hk.messefrankfurt.com/content/dam/messefrankfurt-redaktion/intertextile_shanghai_hometextiles_spring/download/ITSHS26-ExhibitorList-MF-byCompanyName-0306.pdf#page=5): Messe Frankfurt lists Shaoxing Xunchi Textile Co Ltd / 绍兴迅驰纺织品有限公司 in the bedding section at booth 5.2K21.
 - [Public Audit & Authorization Document Previews](https://xunchitextile.com/#certificates): Watermarked previews include a Disney Facility and Merchandise Authorization (FAMA) document, an NBCUniversal supplier audit approval letter, and OEKO-TEX® STANDARD 100 and amfori BSCI documentation. For an intended order, request current supporting records and verify the named licensee or vendor, facility, applicable scope, and validity.
 
 ## Core Product Families, Knit Fabrics & Channel Programs
@@ -39,6 +39,7 @@
 - [Factory Profile & Workshops](https://xunchitextile.com/factory)
 - [Custom Blanket & Private-Label Buyer Guide](https://xunchitextile.com/custom-blanket-manufacturing)
 - [Buyer Resources Hub](https://xunchitextile.com/resources/)
+- [Blanket RFQ template (CSV)](https://xunchitextile.com/resources/blanket-rfq.csv) · [How to request a quote and approve a sample](https://xunchitextile.com/resources/private-label-blanket-rfq-sample-approval-checklist)
 - [Buyer Resources RSS Feed](https://xunchitextile.com/resources/feed.xml)
 
 ## Buyer Guides & Technical Articles
