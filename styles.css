@@ -1880,3 +1880,35 @@ html:lang(zh-HK) .localized-page {--font-body:'Manrope','PingFang HK','PingFang 
   object-fit: cover;
   border-radius: 5px;
 }
+
+#lightbox-status:not([hidden]) {
+  position: absolute;
+  z-index: 4;
+  top: 16px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 9px 14px;
+  border-radius: 24px;
+  background: #16233bea;
+  color: white;
+  font: 600 13px/1.35 system-ui, sans-serif;
+  white-space: nowrap;
+  box-shadow: 0 2px 10px #0f172a20;
+  pointer-events: none;
+}
+#lightbox-status.loading::before {
+  content: "";
+  width: 14px;
+  height: 14px;
+  border: 2px solid #ffffff60;
+  border-top-color: white;
+  border-radius: 50%;
+  animation: hd-loading 800ms linear infinite;
+}
+@keyframes hd-loading { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) {
+  #lightbox-status.loading::before { animation: none; }
+}

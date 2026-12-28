@@ -4,21 +4,30 @@
   const grid = document.getElementById('grid');
   const isShowcase = Boolean(grid?.dataset.limit);
   // The catalog import stores each angle as a separate photo under the same SKU.
-  const groupProducts = images => {
+  const groupProducts = (images, combineYears = false) => {
     const groups = new Map();
     for (const photo of images) {
       const sku = photo.title?.match(/^XC-[A-Z-]+-\d{4}-\d+ (?=·)/)?.[0].trim();
-      const key = sku || photo.src;
+      const key = (combineYears && photo.familyId) || photo.productId || sku || photo.src;
       groups.set(key, [...(groups.get(key) || []), photo]);
     }
-    return Array.from(groups.values(), views => {
-      if (views.length === 1 && views[0].year !== 2026) return views[0];
+    return Array.from(groups.values(), group => {
+      if (group.length === 1 && group[0].year !== 2026) return group[0];
+      const references = [...group].sort((a, b) =>
+        b.year - a.year || (a.viewOrder || 0) - (b.viewOrder || 0)
+      );
+      // Keep old reference numbers searchable even when two records use the same picture.
+      const views = references.filter((photo, i) => !photo.imageId ||
+        references.findIndex(v => v.imageId === photo.imageId) === i);
       const cover = views.find(v => / · (Open view|Front) /.test(v.title)) || views[0];
       const title = cover.title?.split(' · ').slice(0, 2).join(' · ');
-      return { ...cover, title, views: [cover, ...views.filter(v => v !== cover)] };
+      return { ...cover, title, references, views: [cover, ...views.filter(v => v !== cover)] };
     });
   };
-  const gallery = isShowcase ? photos : groupProducts(photos);
+  const uniquePhotos = new Set(photos);
+  const catalogPhotos = sourceGallery.filter(photo => photo.imageId || uniquePhotos.has(photo));
+  const gallery = isShowcase ? photos : groupProducts(catalogPhotos, true);
+  const annualGallery = isShowcase ? [] : groupProducts(catalogPhotos);
   const showcaseLead = isShowcase && gallery[0]?.showcaseImage ? gallery[0] : null;
   const searchInput = document.getElementById('search-input');
   const THUMB_BASE_PATH = 'assets/img/product-thumbs/';
@@ -281,6 +290,16 @@
     });
   };
 
+  const matchesFilters = item => {
+    const views = item.references || [item];
+    const inCategory = activeFilters.has('all') ||
+      views.some(view => activeFilters.has(classify(view)));
+    return inCategory && (!searchTerm || views.some(view =>
+      [getDisplayTitle(view), getCategoryLabel(classify(view)), view.title || '']
+        .join(' ').toLowerCase().includes(searchTerm)
+    ));
+  };
+
   const updateGrid = () => {
     // ----- Fallback Logic -----
     let effectiveYear = activeYear;
@@ -288,19 +307,7 @@
     // If searching by year (and not 'all'), check if we have results
     if (activeYear !== 'all') {
       // Get all items matching CURRENT CATEGORY (ignore year for a moment)
-      const categoryMatches = gallery.filter(item => {
-        if (searchTerm) {
-          const haystack = [
-            getDisplayTitle(item),
-            getCategoryLabel(classify(item)),
-            item.title || ''
-          ].join(' ').toLowerCase();
-
-          if (!haystack.includes(searchTerm)) return false;
-        }
-        if (activeFilters.has('all')) return true;
-        return activeFilters.has(item.category || 'others');
-      });
+      const categoryMatches = annualGallery.filter(matchesFilters);
 
       // Check if any match the requested year
       const hasStrictMatch = categoryMatches.some(item => String(item.year) === activeYear);
@@ -332,27 +339,9 @@
     }
 
     // Now filter using effectiveYear
-    const filtered = gallery.filter(item => {
-      // Search
-      if (searchTerm) {
-        const haystack = [
-          getDisplayTitle(item),
-          getCategoryLabel(classify(item)),
-          item.title || ''
-        ].join(' ').toLowerCase();
-
-        if (!haystack.includes(searchTerm)) return false;
-      }
-
-      // Year (Effective)
-      if (effectiveYear !== 'all') {
-        if (String(item.year) !== effectiveYear) return false;
-      }
-
-      // Category
-      if (activeFilters.has('all')) return true;
-      return activeFilters.has(item.category || 'others');
-    });
+    const filtered = (effectiveYear === 'all' ? gallery : annualGallery).filter(item =>
+      (effectiveYear === 'all' || String(item.year) === effectiveYear) && matchesFilters(item)
+    );
 
     const sorted = sortItems(filtered);
     const notice = effectiveYear !== activeYear ? `No products match ${activeYear}; showing the ${effectiveYear} collection instead.` : '';
@@ -370,11 +359,20 @@
   let currentIndex = 0;
   let lightboxRequestId = 0;
   let pendingImage;
+  const imageStatus = document.getElementById('lightbox-status');
+  const showImageStatus = (message = '', loading = false) => {
+    if (!imageStatus) return;
+    imageStatus.hidden = !message;
+    imageStatus.textContent = message;
+    imageStatus.classList.toggle('loading', loading);
+    lbImg.setAttribute('aria-busy', String(loading));
+  };
   let previousFocus;
   let previousOverflow = '';
   let backgroundState = [];
   const invalidateImage = () => {
     lightboxRequestId += 1;
+    showImageStatus();
     if (pendingImage) { pendingImage.onload = null; pendingImage.onerror = null; }
     pendingImage = null;
   };
@@ -439,6 +437,7 @@
         };
       }
       lbImg.src = item === showcaseLead ? item.showcaseImage : thumbSrc;
+      showImageStatus('Loading HD image…', true);
       const fullImage = new Image();
       pendingImage = fullImage;
       fullImage.decoding = 'async';
@@ -446,10 +445,15 @@
         if (requestId === lightboxRequestId && lb.classList.contains('is-open')) {
           lbImg.onerror = null;
           lbImg.src = item.src;
+          showImageStatus();
         }
       };
       // Keep the usable local preview if the original is slow or unavailable.
-      fullImage.onerror = () => {};
+      fullImage.onerror = () => {
+        if (requestId === lightboxRequestId && lb.classList.contains('is-open')) {
+          showImageStatus('HD image unavailable');
+        }
+      };
       fullImage.src = item.src;
       return;
     }
