@@ -1913,23 +1913,23 @@ html:lang(zh-HK) .localized-page {--font-body:'Manrope','PingFang HK','PingFang 
   #lightbox-status.loading::before { animation: none; }
 }
 
-/* English homepage: scrollable blanket samples. */
+/* English homepage: a full throw beside two close-up fabric samples. */
 .hero.blanket-intro {
   display: block;
   min-height: 0;
-  padding: clamp(136px, 18vh, 184px) 0 clamp(44px, 8vh, 100px);
+  padding: clamp(120px, 16vh, 166px) 0 clamp(44px, 8vh, 100px);
   text-align: left;
 }
 .blanket-intro::before, .blanket-intro::after { display: none; }
 .blanket-layout {
   display: grid;
-  grid-template-columns: minmax(0, 39fr) minmax(0, 57fr);
+  grid-template-columns: 41fr 55fr;
   column-gap: 4%;
   grid-template-rows: 1fr 1fr;
 }
 .blanket-copy { align-self: end; }
 .blanket-copy h1 {
-  font-size: clamp(48px, 5.25vw, 72px);
+  font-size: clamp(54px, 5.85vw, 82px);
   line-height: 1.01;
   margin-bottom: 24px;
 }
@@ -1947,70 +1947,54 @@ html:lang(zh-HK) .localized-page {--font-body:'Manrope','PingFang HK','PingFang 
   gap: 12px;
 }
 .blanket-intro .btn { padding: 15px clamp(16px, 1.7vw, 26px); }
-.blanket-shelf {
-  grid-area: 1 / 2 / 3 / 3;
-  min-width: 0;
-  align-self: center;
-}
 .blanket-photos {
-  display: flex;
-  gap: 14px;
-  overflow-x: auto;
-  scroll-snap-type: x mandatory;
-  overscroll-behavior-inline: contain;
-  scrollbar-width: none;
+  grid-area: 1 / 2 / 3 / 3;
+  display: grid;
+  grid-template-columns: 1.85fr 1fr;
+  grid-template-rows: 1fr 1fr;
+  height: clamp(480px, 68vh, 640px);
+  gap: 12px;
 }
 .blanket-photos a {
-  flex: 0 0 calc((100% - 28px) / 3);
-  min-width: 0;
-  scroll-snap-align: start;
-  color: var(--brand);
-  outline-offset: -3px;
+  position: relative;
+  overflow: hidden;
+  border-radius: 18px;
+  background: #e7ded4;
+  color: white;
 }
+.blanket-photos a:first-child { grid-row: span 2; }
 .blanket-photos img {
-  display: block;
+  position: absolute;
   width: 100%;
-  aspect-ratio: 4 / 5;
-  height: auto;
+  height: 100%;
   object-fit: cover;
-  border-radius: 12px;
+  inset: 0;
 }
 .blanket-photos span {
-  display: block;
-  margin-top: 9px;
-  font: 600 18px/1.35 var(--font-display);
+  position: absolute;
+  inset: auto 0 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font: 600 21px/1.2 var(--font-display);
+  padding: 48px 20px 18px;
+  background: linear-gradient(transparent, rgb(20 20 34 / 66%));
 }
+.blanket-photos b { font: 400 21px/1 sans-serif; }
 .blanket-photos a:hover span { text-decoration: underline; text-underline-offset: 4px; }
-.shelf-controls { display: flex; align-items: center; gap: 8px; margin-top: 12px; }
-.shelf-track { flex: 1; height: 2px; margin-right: 14px; background: #2b318a24; }
-.shelf-track div { height: 100%; background: var(--brand); }
-.shelf-controls button {
-  width: 44px;
-  height: 44px;
-  border: 1px solid #2b318a38;
-  border-radius: 50%;
-  color: var(--brand);
-  background: #ffffffb3;
-  font-size: 23px;
-  cursor: pointer;
-}
-.shelf-controls button:disabled { opacity: .4; cursor: default; }
-.shelf-controls button:enabled:hover { background: var(--brand); color: white; }
 @media (min-width: 821px) {
   .blanket-layout { grid-template-rows: auto auto; }
-  .blanket-copy { padding-top: 0; }
+  .blanket-copy { padding-top: 42px; }
 }
 @media (max-width: 820px) {
   .hero.blanket-intro { padding: 110px 0 32px; }
-  .blanket-layout { grid-template-columns: minmax(0, 1fr); grid-template-rows: auto; gap: 20px; }
+  .blanket-layout { grid-template-columns: 1fr; grid-template-rows: auto; gap: 20px; }
   .blanket-copy h1 { font-size: clamp(36px, 8vw, 58px); margin-bottom: 12px; }
   .blanket-copy br { display: none; }
   .blanket-copy p { font-size: 15px; line-height: 1.5; max-width: 59ch; }
-  .blanket-shelf { grid-area: 2 / 1; }
-  .blanket-photos { gap: 10px; }
-  .blanket-photos a { flex-basis: min(42%, 190px); }
-  .blanket-photos span { font-size: 16px; margin-top: 6px; }
-  .shelf-controls { margin-top: 4px; }
+  .blanket-photos { grid-area: 2 / 1; height: clamp(260px, 76vw, 460px); gap: 8px; }
+  .blanket-photos span { font-size: 16px; padding: 28px 12px 10px; }
+  .blanket-photos a { border-radius: 12px; }
   .blanket-intro .hero-actions { margin: 0; gap: 8px; }
   .blanket-intro .btn { padding: 12px 8px; font-size: 14px; flex: auto; }
 }
