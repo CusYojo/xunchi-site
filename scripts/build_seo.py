@@ -361,9 +361,11 @@ def showcase_cards():
     cards = []
     for item in list(curated.values())[:5]:
         category = item['category']
-        label = labels.get(category, category.replace('-', ' ').title())
+        label = item.get('showcaseLabel') or labels.get(category, category.replace('-', ' ').title())
         anchor = category if category in PHOTOS else 'product-families'
         catalogue = f'{href("en", "products")}?category={category}#{anchor}'
+        if item.get('showcaseSku'):
+            catalogue = f'{href("en", "products")}?year={item["year"]}&q={item["showcaseSku"]}#catalog'
         image = item.get('showcaseImage') or item.get('thumb')
         if not image:
             thumb = re.search(r'/img/products/(.+?)\.(?:jpe?g|png|webp)$', item['src'], re.I)

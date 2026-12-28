@@ -178,7 +178,7 @@
 
       const type = classify(item);
       const categoryLabel = getCategoryLabel(type);
-      const displayTitle = isShowcase ? categoryLabel : getDisplayTitle(item);
+      const displayTitle = isShowcase ? (item.showcaseLabel || categoryLabel) : getDisplayTitle(item);
       const thumbSrc = getThumbnailSrc(item);
       const leadImage = item === showcaseLead ? item.showcaseImage : '';
       const el = document.createElement(isShowcase ? 'div' : 'button');
@@ -189,7 +189,9 @@
 
       const image = `<img src="${leadImage || thumbSrc}" alt="${getDisplayAlt(item)}" width="480" height="320" loading="lazy" decoding="${leadImage ? 'auto' : 'async'}" />`;
       if (isShowcase) {
-        const href = showcaseLinks.get(type) || `/products?category=${encodeURIComponent(type)}#catalog`;
+        const href = item.showcaseSku
+          ? `/products?year=${item.year}&q=${encodeURIComponent(item.showcaseSku)}#catalog`
+          : showcaseLinks.get(type) || `/products?category=${encodeURIComponent(type)}#catalog`;
         el.innerHTML = `
           <button type="button" style="padding:0;border:0;cursor:zoom-in;width:100%;height:100%;outline-offset:-4px">${image}</button>
           <div class="meta" style="pointer-events:none">

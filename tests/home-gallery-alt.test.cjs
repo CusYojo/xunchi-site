@@ -27,3 +27,19 @@ test('all photos eligible for homepage refresh have distinct alternatives', () =
   items.forEach(verifyAlt);
   assert.equal(new Set(items.map(item => item.alt)).size, items.length);
 });
+
+test('homepage selection uses distinct 2026 products with matching previews', () => {
+  const catalog = { window: {} };
+  vm.runInNewContext(fs.readFileSync(require.resolve('../gallery.js'), 'utf8'), catalog);
+  const skuSet = new Set();
+  for (const item of items) {
+    assert.equal(item.year, 2026);
+    const photo = catalog.window.__GALLERY__.find(candidate => candidate.src === item.src);
+    assert.ok(photo, item.src);
+    assert.equal(photo.year, 2026);
+    assert.equal(item.thumb, photo.thumb);
+    assert.equal(item.category, photo.category);
+    skuSet.add(photo.title.split(' · ')[0]);
+  }
+  assert.equal(skuSet.size, items.length);
+});

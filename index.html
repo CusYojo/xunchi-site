@@ -36,7 +36,7 @@
   <link
     href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;700&family=Manrope:wght@300;400;500;600;700&display=swap"
     rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=9" />
+  <link rel="stylesheet" href="styles.css?v=11" />
   <noscript><style>#refresh-showcase { display: none; }</style></noscript>
 <script type="application/ld+json">
 {
@@ -599,7 +599,7 @@
         <div class="section-head">
           <div>
             <h2 class="section-title reveal">Product Showcase</h2>
-            <p class="section-subtitle reveal">Explore blanket patterns, textures and finishes.</p>
+            <p class="section-subtitle reveal">Explore our 2026 ribbed blankets with a soft rabbit fur feel.</p>
           </div>
           <div class="actions reveal">
             <button id="refresh-showcase" class="btn btn-ghost" type="button" aria-label="Refresh selection"
@@ -617,25 +617,25 @@
         </div>
         <div class="grid showcase-grid" id="grid" aria-label="Product Showcase" data-limit="9">
           <!-- BEGIN SHOWCASE CARDS -->
-          <a class="tile" href="/products?category=double-ply#double-ply">
-            <img src="/assets/img/showcase/green-double-ply.webp" alt="Green geometric double-ply blanket with a folded corner" width="480" height="320" loading="lazy" decoding="async" />
-            <div class="meta"><strong>Double Ply Blanket</strong></div>
+          <a class="tile" href="/products?year=2026&amp;q=XC-RIBBED-2026-010#catalog">
+            <img src="/assets/img/collection-2026/ribbed-10-02.webp" alt="Folded pastel pink and mint ribbed blanket on a beige sofa" width="480" height="320" loading="lazy" decoding="async" />
+            <div class="meta"><strong>Rabbit Fur Feel</strong></div>
           </a>
-          <a class="tile" href="/products?category=flannel#flannel">
-            <img src="/assets/img/product-thumbs/2021/flannel/89af064a9e2d3a66bc0910ed5df2994b.jpg" alt="Close-up of deep blue flannel showing the plush surface and rounded stitched edge" width="480" height="320" loading="lazy" decoding="async" />
-            <div class="meta"><strong>Flannel Blanket</strong></div>
+          <a class="tile" href="/products?year=2026&amp;q=XC-RIBBED-2026-002#catalog">
+            <img src="/assets/img/collection-2026/ribbed-02-01-sm.webp" alt="Close-up of mocha and ivory bands of plush pile" width="480" height="320" loading="lazy" decoding="async" />
+            <div class="meta"><strong>Mocha Plush</strong></div>
           </a>
-          <a class="tile" href="/products?category=composite-blanket#product-families">
-            <img src="/assets/img/product-thumbs/2025/composite-blanket/f48385bf7aed24336ab6799fef0bc38c.jpg" alt="Close-up of a raspberry and orange patterned composite blanket" width="480" height="320" loading="lazy" decoding="async" />
-            <div class="meta"><strong>Composite Blanket</strong></div>
+          <a class="tile" href="/products?year=2026&amp;q=XC-RIBBED-2026-008#catalog">
+            <img src="/assets/img/collection-2026/ribbed-08-08-sm.webp" alt="Sage green blanket with soft raised rows of pile" width="480" height="320" loading="lazy" decoding="async" />
+            <div class="meta"><strong>Sage Plush</strong></div>
           </a>
-          <a class="tile" href="/products?category=flannel#flannel">
-            <img src="/assets/img/product-thumbs/2023/flannel/186a52f52492e6faf89921c538d606a3.jpg" alt="Black and cream checkerboard flannel blanket laid flat" width="480" height="320" loading="lazy" decoding="async" />
-            <div class="meta"><strong>Flannel Blanket</strong></div>
+          <a class="tile" href="/products?year=2026&amp;q=XC-ANIMAL-PRINT-2026-002#catalog">
+            <img src="/assets/img/collection-2026/animal-print-02-05-sm.webp" alt="Brown leopard print blanket folded back over its tan reverse" width="480" height="320" loading="lazy" decoding="async" />
+            <div class="meta"><strong>Leopard Print</strong></div>
           </a>
-          <a class="tile" href="/products?category=jacquard-polar-fleece#product-families">
-            <img src="/assets/img/product-thumbs/2023/jacquard-polar-fleece/e178ad452a8cffa288c952ebfce609e2.jpg" alt="Folded cream, blue and green jacquard polar fleece blankets" width="480" height="320" loading="lazy" decoding="async" />
-            <div class="meta"><strong>Jacquard Polar Fleece Blanket</strong></div>
+          <a class="tile" href="/products?year=2026&amp;q=XC-RIBBED-2026-006#catalog">
+            <img src="/assets/img/collection-2026/ribbed-06-01-sm.webp" alt="Dark grey plush blanket with pronounced parallel ribs" width="480" height="320" loading="lazy" decoding="async" />
+            <div class="meta"><strong>Charcoal Plush</strong></div>
           </a>
           <!-- END SHOWCASE CARDS -->
         </div>
@@ -821,6 +821,7 @@
       <button class="lightbox-nav prev" aria-label="Previous" data-prev>‹</button>
       <button class="lightbox-nav next" aria-label="Next" data-next>›</button>
 
+      <div id="lightbox-status" role="status" aria-live="polite" hidden></div>
       <figure class="lightbox-figure">
         <img id="lightbox-img" alt="" />
         <figcaption id="lightbox-cap"></figcaption>
@@ -832,8 +833,8 @@
     </div>
   </div>
 
-  <script src="home-gallery.js?v=8" defer></script>
-  <script src="script.js?v=10" defer></script>
+  <script src="home-gallery.js?v=9" defer></script>
+  <script src="script.js?v=14" defer></script>
 </body>
 
 </html>
