@@ -1849,3 +1849,34 @@ html:lang(zh-HK) .localized-page {--font-body:'Manrope','PingFang HK','PingFang 
     padding-top: 23px;
   }
 }
+
+/* Product photo selector */
+.lightbox.has-views .lightbox-content {
+  grid-template-rows: minmax(0, 1fr) auto auto;
+  grid-template-columns: minmax(0, 1fr);
+}
+.lightbox.single-photo .lightbox-nav { display: none; }
+.view-strip:not([hidden]) {
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+  padding: 8px 12px;
+}
+.view-strip button {
+  flex: none;
+  background: white;
+  padding: 2px;
+  border: 2px solid transparent;
+  border-radius: 9px;
+  cursor: pointer;
+}
+.view-strip button:first-child { margin-left: auto; }
+.view-strip button:last-child { margin-right: auto; }
+.view-strip button[aria-pressed=true] { border-color: #3730a3; }
+.view-strip img {
+  display: block;
+  width: clamp(46px, 12vw, 76px);
+  height: clamp(40px, 10vw, 56px);
+  object-fit: cover;
+  border-radius: 5px;
+}

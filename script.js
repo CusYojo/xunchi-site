@@ -1,8 +1,24 @@
 (() => {
   const sourceGallery = Array.isArray(window.__GALLERY__) ? window.__GALLERY__ : [];
-  const gallery = [...new Map(sourceGallery.map(item => [item.src, item])).values()];
+  const photos = [...new Map(sourceGallery.map(item => [item.src, item])).values()];
   const grid = document.getElementById('grid');
   const isShowcase = Boolean(grid?.dataset.limit);
+  // The catalog import stores each angle as a separate photo under the same SKU.
+  const groupProducts = images => {
+    const groups = new Map();
+    for (const photo of images) {
+      const sku = photo.title?.match(/^XC-[A-Z-]+-\d{4}-\d+ (?=·)/)?.[0].trim();
+      const key = sku || photo.src;
+      groups.set(key, [...(groups.get(key) || []), photo]);
+    }
+    return Array.from(groups.values(), views => {
+      if (views.length === 1 && views[0].year !== 2026) return views[0];
+      const cover = views.find(v => / · (Open view|Front) /.test(v.title)) || views[0];
+      const title = cover.title?.split(' · ').slice(0, 2).join(' · ');
+      return { ...cover, title, views: [cover, ...views.filter(v => v !== cover)] };
+    });
+  };
+  const gallery = isShowcase ? photos : groupProducts(photos);
   const showcaseLead = isShowcase && gallery[0]?.showcaseImage ? gallery[0] : null;
   const searchInput = document.getElementById('search-input');
   const THUMB_BASE_PATH = 'assets/img/product-thumbs/';
@@ -172,7 +188,7 @@
           </div>`;
       } else {
         el.innerHTML = `
-          <span class="badge">${categoryLabel}</span>${image}
+          <span class="badge">${categoryLabel}${item.views?.length > 1 ? ' · ' + item.views.length + ' photos' : ''}</span>${image}
           <div class="meta"><strong>${displayTitle}</strong><span>${item.year || ''}</span></div>`;
       }
 
@@ -192,10 +208,11 @@
         }, { once: true });
       }
 
-      // Pass the CURRENT filtered list to the lightbox
+
       el.addEventListener('click', event => {
         if (event.target.closest?.('a')) return;
-        openLightbox(limit ? items.slice(0, limit) : items, idx);
+        if (item.views && viewStrip) openLightbox(item.views, 0, true);
+        else openLightbox(limit ? items.slice(0, limit) : items, idx);
       });
       fragment.appendChild(el);
       newTiles.push(el);
@@ -367,6 +384,26 @@
     lbImg.parentElement?.classList.toggle('is-zoomed', zoomed);
   };
 
+  const viewStrip = document.getElementById('view-strip');
+  const renderViews = list => {
+    if (!viewStrip) return;
+    viewStrip.hidden = list.length < 2;
+    lb.classList.toggle('has-views', !viewStrip.hidden);
+    viewStrip.replaceChildren();
+    if (viewStrip.hidden) return;
+    list.forEach((photo, index) => {
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.setAttribute('aria-label', getDisplayTitle(photo));
+      const image = document.createElement('img');
+      image.src = getThumbnailSrc(photo);
+      image.alt = '';
+      button.appendChild(image);
+      button.addEventListener('click', () => setImage(list, index));
+      viewStrip.appendChild(button);
+    });
+  };
+
   const setImage = (list, index) => {
     currentList = list;
     currentIndex = (index + list.length) % list.length;
@@ -386,6 +423,13 @@
     lbImg.alt = getDisplayAlt(item);
     lbCap.textContent = getDisplayTitle(item);
     dl.href = item.src;
+    if (viewStrip && !viewStrip.hidden) {
+      Array.from(viewStrip.children).forEach((button, i) => {
+        button.setAttribute('aria-pressed', String(i === currentIndex));
+      });
+      viewStrip.children[currentIndex]?.scrollIntoView({ block: 'nearest', inline: 'nearest' });
+      lbCap.textContent += '  (' + (currentIndex + 1) + '/' + list.length + ')';
+    }
 
     if (thumbSrc && thumbSrc !== item.src) {
       if (item === showcaseLead) {
@@ -413,13 +457,15 @@
     lbImg.src = item.src;
   };
 
-  const openLightbox = (list, index) => {
+  const openLightbox = (list, index, productOnly = false) => {
     if (!lb || !lbImg) return;
     previousFocus = document.activeElement;
     previousOverflow = document.documentElement.style.overflow;
     backgroundState = Array.from(document.body.children).filter(el => el !== lb && el.tagName !== 'SCRIPT').map(el => ({ el, inert: el.inert }));
     backgroundState.forEach(({ el }) => { el.inert = true; });
     lb.classList.add('is-open');
+    lb.classList.toggle('single-photo', list.length === 1);
+    renderViews(productOnly ? list : []);
     setImage(list, index);
     lb.setAttribute('aria-hidden', 'false');
     document.documentElement.style.overflow = 'hidden';
