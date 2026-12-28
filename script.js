@@ -207,6 +207,15 @@
   };
 
   const CATEGORY_PRIORITY = [
+    'ribbed',
+    'printed',
+    'animal-print',
+    'floral',
+    'lined',
+    'outdoor',
+    'packable',
+    'plush-mat',
+    'boxed',
     'double-ply',
     'sherpa',
     'flannel',
@@ -602,6 +611,11 @@
   const initialQuery = typeof URLSearchParams === 'function' && window.location?.search
     ? new URLSearchParams(window.location.search)
     : null;
+  const requestedYear = initialQuery?.get('year');
+  if (!isShowcase && requestedYear && yearChips.some(c => c.dataset.year === requestedYear)) {
+    activeYear = requestedYear;
+    updateYearUI();
+  }
   const requestedCategory = initialQuery?.get('category')?.trim().toLowerCase();
   const requestedQuery = initialQuery?.get('q')?.trim().toLowerCase();
   if (!isShowcase && requestedCategory && categoryChips.some(c => c.dataset.filter === requestedCategory)) {
@@ -613,7 +627,7 @@
     searchTerm = requestedQuery;
     if (searchInput) searchInput.value = initialQuery.get('q').trim();
   }
-  if (!isShowcase && (!activeFilters.has('all') || searchTerm)) {
+  if (!isShowcase && (activeYear !== 'all' || !activeFilters.has('all') || searchTerm)) {
     updateGrid();
   } else {
     const initialItems = isShowcase

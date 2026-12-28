@@ -1,5 +1,1469 @@
 window.__GALLERY__ = [
   {
+    "src": "/assets/img/collection-2026/ribbed-01-01.webp",
+    "thumb": "/assets/img/collection-2026/ribbed-01-01-sm.webp",
+    "title": "XC-RIBBED-2026-001 · Ribbed Blanket · Folded view 01",
+    "category": "ribbed",
+    "year": 2026,
+    "alt": "Ribbed Blanket, folded view 1 of XC-RIBBED-2026-001 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/ribbed-01-02.webp",
+    "thumb": "/assets/img/collection-2026/ribbed-01-02-sm.webp",
+    "title": "XC-RIBBED-2026-001 · Ribbed Blanket · Folded view 02",
+    "category": "ribbed",
+    "year": 2026,
+    "alt": "Ribbed Blanket, folded view 2 of XC-RIBBED-2026-001 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/ribbed-01-04.webp",
+    "thumb": "/assets/img/collection-2026/ribbed-01-04-sm.webp",
+    "title": "XC-RIBBED-2026-001 · Ribbed Blanket · Reverse detail 04",
+    "category": "ribbed",
+    "year": 2026,
+    "alt": "Ribbed Blanket, reverse detail 4 of XC-RIBBED-2026-001 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/ribbed-01-05.webp",
+    "thumb": "/assets/img/collection-2026/ribbed-01-05-sm.webp",
+    "title": "XC-RIBBED-2026-001 · Ribbed Blanket · Reverse detail 05",
+    "category": "ribbed",
+    "year": 2026,
+    "alt": "Ribbed Blanket, reverse detail 5 of XC-RIBBED-2026-001 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/ribbed-01-03.webp",
+    "thumb": "/assets/img/collection-2026/ribbed-01-03-sm.webp",
+    "title": "XC-RIBBED-2026-001 · Ribbed Blanket · Detail 03",
+    "category": "ribbed",
+    "year": 2026,
+    "alt": "Ribbed Blanket, detail 3 of XC-RIBBED-2026-001 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/ribbed-02-01.webp",
+    "thumb": "/assets/img/collection-2026/ribbed-02-01-sm.webp",
+    "title": "XC-RIBBED-2026-002 · Ribbed Blanket · Detail 01",
+    "category": "ribbed",
+    "year": 2026,
+    "alt": "Ribbed Blanket, detail 1 of XC-RIBBED-2026-002 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/ribbed-02-02.webp",
+    "thumb": "/assets/img/collection-2026/ribbed-02-02-sm.webp",
+    "title": "XC-RIBBED-2026-002 · Ribbed Blanket · Detail 02",
+    "category": "ribbed",
+    "year": 2026,
+    "alt": "Ribbed Blanket, detail 2 of XC-RIBBED-2026-002 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/ribbed-02-03.webp",
+    "thumb": "/assets/img/collection-2026/ribbed-02-03-sm.webp",
+    "title": "XC-RIBBED-2026-002 · Ribbed Blanket · Detail 03",
+    "category": "ribbed",
+    "year": 2026,
+    "alt": "Ribbed Blanket, detail 3 of XC-RIBBED-2026-002 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/ribbed-03-01.webp",
+    "thumb": "/assets/img/collection-2026/ribbed-03-01-sm.webp",
+    "title": "XC-RIBBED-2026-003 · Ribbed Blanket · Folded view 01",
+    "category": "ribbed",
+    "year": 2026,
+    "alt": "Ribbed Blanket, folded view 1 of XC-RIBBED-2026-003 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/ribbed-03-02.webp",
+    "thumb": "/assets/img/collection-2026/ribbed-03-02-sm.webp",
+    "title": "XC-RIBBED-2026-003 · Ribbed Blanket · Folded view 02",
+    "category": "ribbed",
+    "year": 2026,
+    "alt": "Ribbed Blanket, folded view 2 of XC-RIBBED-2026-003 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/ribbed-03-03.webp",
+    "thumb": "/assets/img/collection-2026/ribbed-03-03-sm.webp",
+    "title": "XC-RIBBED-2026-003 · Ribbed Blanket · Label 03",
+    "category": "ribbed",
+    "year": 2026,
+    "alt": "Ribbed Blanket, label 3 of XC-RIBBED-2026-003 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/ribbed-03-04.webp",
+    "thumb": "/assets/img/collection-2026/ribbed-03-04-sm.webp",
+    "title": "XC-RIBBED-2026-003 · Ribbed Blanket · Detail 04",
+    "category": "ribbed",
+    "year": 2026,
+    "alt": "Ribbed Blanket, detail 4 of XC-RIBBED-2026-003 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/ribbed-03-05.webp",
+    "thumb": "/assets/img/collection-2026/ribbed-03-05-sm.webp",
+    "title": "XC-RIBBED-2026-003 · Ribbed Blanket · Detail 05",
+    "category": "ribbed",
+    "year": 2026,
+    "alt": "Ribbed Blanket, detail 5 of XC-RIBBED-2026-003 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/ribbed-03-06.webp",
+    "thumb": "/assets/img/collection-2026/ribbed-03-06-sm.webp",
+    "title": "XC-RIBBED-2026-003 · Ribbed Blanket · Detail 06",
+    "category": "ribbed",
+    "year": 2026,
+    "alt": "Ribbed Blanket, detail 6 of XC-RIBBED-2026-003 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/ribbed-04-01.webp",
+    "thumb": "/assets/img/collection-2026/ribbed-04-01-sm.webp",
+    "title": "XC-RIBBED-2026-004 · Ribbed Blanket · Folded view 01",
+    "category": "ribbed",
+    "year": 2026,
+    "alt": "Ribbed Blanket, folded view 1 of XC-RIBBED-2026-004 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/ribbed-04-02.webp",
+    "thumb": "/assets/img/collection-2026/ribbed-04-02-sm.webp",
+    "title": "XC-RIBBED-2026-004 · Ribbed Blanket · Folded view 02",
+    "category": "ribbed",
+    "year": 2026,
+    "alt": "Ribbed Blanket, folded view 2 of XC-RIBBED-2026-004 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/ribbed-04-04.webp",
+    "thumb": "/assets/img/collection-2026/ribbed-04-04-sm.webp",
+    "title": "XC-RIBBED-2026-004 · Ribbed Blanket · Reverse detail 04",
+    "category": "ribbed",
+    "year": 2026,
+    "alt": "Ribbed Blanket, reverse detail 4 of XC-RIBBED-2026-004 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/ribbed-04-05.webp",
+    "thumb": "/assets/img/collection-2026/ribbed-04-05-sm.webp",
+    "title": "XC-RIBBED-2026-004 · Ribbed Blanket · Reverse detail 05",
+    "category": "ribbed",
+    "year": 2026,
+    "alt": "Ribbed Blanket, reverse detail 5 of XC-RIBBED-2026-004 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/ribbed-04-03.webp",
+    "thumb": "/assets/img/collection-2026/ribbed-04-03-sm.webp",
+    "title": "XC-RIBBED-2026-004 · Ribbed Blanket · Detail 03",
+    "category": "ribbed",
+    "year": 2026,
+    "alt": "Ribbed Blanket, detail 3 of XC-RIBBED-2026-004 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/ribbed-05-01.webp",
+    "thumb": "/assets/img/collection-2026/ribbed-05-01-sm.webp",
+    "title": "XC-RIBBED-2026-005 · Ribbed Blanket · Open view 01",
+    "category": "ribbed",
+    "year": 2026,
+    "alt": "Ribbed Blanket, open view 1 of XC-RIBBED-2026-005 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/ribbed-05-02.webp",
+    "thumb": "/assets/img/collection-2026/ribbed-05-02-sm.webp",
+    "title": "XC-RIBBED-2026-005 · Ribbed Blanket · Open view 02",
+    "category": "ribbed",
+    "year": 2026,
+    "alt": "Ribbed Blanket, open view 2 of XC-RIBBED-2026-005 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/ribbed-05-03.webp",
+    "thumb": "/assets/img/collection-2026/ribbed-05-03-sm.webp",
+    "title": "XC-RIBBED-2026-005 · Ribbed Blanket · Open view 03",
+    "category": "ribbed",
+    "year": 2026,
+    "alt": "Ribbed Blanket, open view 3 of XC-RIBBED-2026-005 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/ribbed-05-04.webp",
+    "thumb": "/assets/img/collection-2026/ribbed-05-04-sm.webp",
+    "title": "XC-RIBBED-2026-005 · Ribbed Blanket · Detail 04",
+    "category": "ribbed",
+    "year": 2026,
+    "alt": "Ribbed Blanket, detail 4 of XC-RIBBED-2026-005 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/ribbed-05-05.webp",
+    "thumb": "/assets/img/collection-2026/ribbed-05-05-sm.webp",
+    "title": "XC-RIBBED-2026-005 · Ribbed Blanket · Detail 05",
+    "category": "ribbed",
+    "year": 2026,
+    "alt": "Ribbed Blanket, detail 5 of XC-RIBBED-2026-005 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/ribbed-05-06.webp",
+    "thumb": "/assets/img/collection-2026/ribbed-05-06-sm.webp",
+    "title": "XC-RIBBED-2026-005 · Ribbed Blanket · Detail 06",
+    "category": "ribbed",
+    "year": 2026,
+    "alt": "Ribbed Blanket, detail 6 of XC-RIBBED-2026-005 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/ribbed-06-01.webp",
+    "thumb": "/assets/img/collection-2026/ribbed-06-01-sm.webp",
+    "title": "XC-RIBBED-2026-006 · Ribbed Blanket · Detail 01",
+    "category": "ribbed",
+    "year": 2026,
+    "alt": "Ribbed Blanket, detail 1 of XC-RIBBED-2026-006 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/ribbed-07-01.webp",
+    "thumb": "/assets/img/collection-2026/ribbed-07-01-sm.webp",
+    "title": "XC-RIBBED-2026-007 · Ribbed Blanket · Detail 01",
+    "category": "ribbed",
+    "year": 2026,
+    "alt": "Ribbed Blanket, detail 1 of XC-RIBBED-2026-007 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/ribbed-08-01.webp",
+    "thumb": "/assets/img/collection-2026/ribbed-08-01-sm.webp",
+    "title": "XC-RIBBED-2026-008 · Ribbed Blanket · Folded view 01",
+    "category": "ribbed",
+    "year": 2026,
+    "alt": "Ribbed Blanket, folded view 1 of XC-RIBBED-2026-008 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/ribbed-08-02.webp",
+    "thumb": "/assets/img/collection-2026/ribbed-08-02-sm.webp",
+    "title": "XC-RIBBED-2026-008 · Ribbed Blanket · Folded view 02",
+    "category": "ribbed",
+    "year": 2026,
+    "alt": "Ribbed Blanket, folded view 2 of XC-RIBBED-2026-008 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/ribbed-08-03.webp",
+    "thumb": "/assets/img/collection-2026/ribbed-08-03-sm.webp",
+    "title": "XC-RIBBED-2026-008 · Ribbed Blanket · Folded view 03",
+    "category": "ribbed",
+    "year": 2026,
+    "alt": "Ribbed Blanket, folded view 3 of XC-RIBBED-2026-008 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/ribbed-08-04.webp",
+    "thumb": "/assets/img/collection-2026/ribbed-08-04-sm.webp",
+    "title": "XC-RIBBED-2026-008 · Ribbed Blanket · Detail 04",
+    "category": "ribbed",
+    "year": 2026,
+    "alt": "Ribbed Blanket, detail 4 of XC-RIBBED-2026-008 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/ribbed-08-05.webp",
+    "thumb": "/assets/img/collection-2026/ribbed-08-05-sm.webp",
+    "title": "XC-RIBBED-2026-008 · Ribbed Blanket · Detail 05",
+    "category": "ribbed",
+    "year": 2026,
+    "alt": "Ribbed Blanket, detail 5 of XC-RIBBED-2026-008 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/ribbed-08-06.webp",
+    "thumb": "/assets/img/collection-2026/ribbed-08-06-sm.webp",
+    "title": "XC-RIBBED-2026-008 · Ribbed Blanket · Detail 06",
+    "category": "ribbed",
+    "year": 2026,
+    "alt": "Ribbed Blanket, detail 6 of XC-RIBBED-2026-008 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/ribbed-08-07.webp",
+    "thumb": "/assets/img/collection-2026/ribbed-08-07-sm.webp",
+    "title": "XC-RIBBED-2026-008 · Ribbed Blanket · Detail 07",
+    "category": "ribbed",
+    "year": 2026,
+    "alt": "Ribbed Blanket, detail 7 of XC-RIBBED-2026-008 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/ribbed-08-08.webp",
+    "thumb": "/assets/img/collection-2026/ribbed-08-08-sm.webp",
+    "title": "XC-RIBBED-2026-008 · Ribbed Blanket · Detail 08",
+    "category": "ribbed",
+    "year": 2026,
+    "alt": "Ribbed Blanket, detail 8 of XC-RIBBED-2026-008 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/ribbed-08-09.webp",
+    "thumb": "/assets/img/collection-2026/ribbed-08-09-sm.webp",
+    "title": "XC-RIBBED-2026-008 · Ribbed Blanket · Detail 09",
+    "category": "ribbed",
+    "year": 2026,
+    "alt": "Ribbed Blanket, detail 9 of XC-RIBBED-2026-008 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/ribbed-09-01.webp",
+    "thumb": "/assets/img/collection-2026/ribbed-09-01-sm.webp",
+    "title": "XC-RIBBED-2026-009 · Ribbed Blanket · Open view 01",
+    "category": "ribbed",
+    "year": 2026,
+    "alt": "Ribbed Blanket, open view 1 of XC-RIBBED-2026-009 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/ribbed-09-02.webp",
+    "thumb": "/assets/img/collection-2026/ribbed-09-02-sm.webp",
+    "title": "XC-RIBBED-2026-009 · Ribbed Blanket · Open view 02",
+    "category": "ribbed",
+    "year": 2026,
+    "alt": "Ribbed Blanket, open view 2 of XC-RIBBED-2026-009 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/ribbed-09-03.webp",
+    "thumb": "/assets/img/collection-2026/ribbed-09-03-sm.webp",
+    "title": "XC-RIBBED-2026-009 · Ribbed Blanket · Detail 03",
+    "category": "ribbed",
+    "year": 2026,
+    "alt": "Ribbed Blanket, detail 3 of XC-RIBBED-2026-009 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/ribbed-10-01.webp",
+    "thumb": "/assets/img/collection-2026/ribbed-10-01-sm.webp",
+    "title": "XC-RIBBED-2026-010 · Ribbed Blanket · Folded view 01",
+    "category": "ribbed",
+    "year": 2026,
+    "alt": "Ribbed Blanket, folded view 1 of XC-RIBBED-2026-010 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/ribbed-10-02.webp",
+    "thumb": "/assets/img/collection-2026/ribbed-10-02-sm.webp",
+    "title": "XC-RIBBED-2026-010 · Ribbed Blanket · Folded view 02",
+    "category": "ribbed",
+    "year": 2026,
+    "alt": "Ribbed Blanket, folded view 2 of XC-RIBBED-2026-010 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/ribbed-10-03.webp",
+    "thumb": "/assets/img/collection-2026/ribbed-10-03-sm.webp",
+    "title": "XC-RIBBED-2026-010 · Ribbed Blanket · Detail 03",
+    "category": "ribbed",
+    "year": 2026,
+    "alt": "Ribbed Blanket, detail 3 of XC-RIBBED-2026-010 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/ribbed-10-04.webp",
+    "thumb": "/assets/img/collection-2026/ribbed-10-04-sm.webp",
+    "title": "XC-RIBBED-2026-010 · Ribbed Blanket · Detail 04",
+    "category": "ribbed",
+    "year": 2026,
+    "alt": "Ribbed Blanket, detail 4 of XC-RIBBED-2026-010 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/ribbed-10-05.webp",
+    "thumb": "/assets/img/collection-2026/ribbed-10-05-sm.webp",
+    "title": "XC-RIBBED-2026-010 · Ribbed Blanket · Detail 05",
+    "category": "ribbed",
+    "year": 2026,
+    "alt": "Ribbed Blanket, detail 5 of XC-RIBBED-2026-010 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/ribbed-10-06.webp",
+    "thumb": "/assets/img/collection-2026/ribbed-10-06-sm.webp",
+    "title": "XC-RIBBED-2026-010 · Ribbed Blanket · Detail 06",
+    "category": "ribbed",
+    "year": 2026,
+    "alt": "Ribbed Blanket, detail 6 of XC-RIBBED-2026-010 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/ribbed-11-01.webp",
+    "thumb": "/assets/img/collection-2026/ribbed-11-01-sm.webp",
+    "title": "XC-RIBBED-2026-011 · Ribbed Blanket · Open view 01",
+    "category": "ribbed",
+    "year": 2026,
+    "alt": "Ribbed Blanket, open view 1 of XC-RIBBED-2026-011 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/ribbed-11-02.webp",
+    "thumb": "/assets/img/collection-2026/ribbed-11-02-sm.webp",
+    "title": "XC-RIBBED-2026-011 · Ribbed Blanket · Detail 02",
+    "category": "ribbed",
+    "year": 2026,
+    "alt": "Ribbed Blanket, detail 2 of XC-RIBBED-2026-011 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/printed-01-01.webp",
+    "thumb": "/assets/img/collection-2026/printed-01-01-sm.webp",
+    "title": "XC-PRINTED-2026-001 · Printed Blanket · Packed view 01",
+    "category": "printed",
+    "year": 2026,
+    "alt": "Printed Blanket, packed view 1 of XC-PRINTED-2026-001 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/printed-02-01.webp",
+    "thumb": "/assets/img/collection-2026/printed-02-01-sm.webp",
+    "title": "XC-PRINTED-2026-002 · Printed Blanket · Packed view 01",
+    "category": "printed",
+    "year": 2026,
+    "alt": "Printed Blanket, packed view 1 of XC-PRINTED-2026-002 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/printed-03-01.webp",
+    "thumb": "/assets/img/collection-2026/printed-03-01-sm.webp",
+    "title": "XC-PRINTED-2026-003 · Printed Blanket · Open view 01",
+    "category": "printed",
+    "year": 2026,
+    "alt": "Printed Blanket, open view 1 of XC-PRINTED-2026-003 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/printed-03-02.webp",
+    "thumb": "/assets/img/collection-2026/printed-03-02-sm.webp",
+    "title": "XC-PRINTED-2026-003 · Printed Blanket · Open view 02",
+    "category": "printed",
+    "year": 2026,
+    "alt": "Printed Blanket, open view 2 of XC-PRINTED-2026-003 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/printed-03-03.webp",
+    "thumb": "/assets/img/collection-2026/printed-03-03-sm.webp",
+    "title": "XC-PRINTED-2026-003 · Printed Blanket · Open view 03",
+    "category": "printed",
+    "year": 2026,
+    "alt": "Printed Blanket, open view 3 of XC-PRINTED-2026-003 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/printed-03-04.webp",
+    "thumb": "/assets/img/collection-2026/printed-03-04-sm.webp",
+    "title": "XC-PRINTED-2026-003 · Printed Blanket · Open view 04",
+    "category": "printed",
+    "year": 2026,
+    "alt": "Printed Blanket, open view 4 of XC-PRINTED-2026-003 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/printed-04-01.webp",
+    "thumb": "/assets/img/collection-2026/printed-04-01-sm.webp",
+    "title": "XC-PRINTED-2026-004 · Printed Blanket · Packed view 01",
+    "category": "printed",
+    "year": 2026,
+    "alt": "Printed Blanket, packed view 1 of XC-PRINTED-2026-004 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/printed-04-02.webp",
+    "thumb": "/assets/img/collection-2026/printed-04-02-sm.webp",
+    "title": "XC-PRINTED-2026-004 · Printed Blanket · Packed view 02",
+    "category": "printed",
+    "year": 2026,
+    "alt": "Printed Blanket, packed view 2 of XC-PRINTED-2026-004 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/printed-04-03.webp",
+    "thumb": "/assets/img/collection-2026/printed-04-03-sm.webp",
+    "title": "XC-PRINTED-2026-004 · Printed Blanket · Packed view 03",
+    "category": "printed",
+    "year": 2026,
+    "alt": "Printed Blanket, packed view 3 of XC-PRINTED-2026-004 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/printed-05-01.webp",
+    "thumb": "/assets/img/collection-2026/printed-05-01-sm.webp",
+    "title": "XC-PRINTED-2026-005 · Printed Blanket · Packed view 01",
+    "category": "printed",
+    "year": 2026,
+    "alt": "Printed Blanket, packed view 1 of XC-PRINTED-2026-005 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/printed-05-02.webp",
+    "thumb": "/assets/img/collection-2026/printed-05-02-sm.webp",
+    "title": "XC-PRINTED-2026-005 · Printed Blanket · Packed view 02",
+    "category": "printed",
+    "year": 2026,
+    "alt": "Printed Blanket, packed view 2 of XC-PRINTED-2026-005 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/printed-06-01.webp",
+    "thumb": "/assets/img/collection-2026/printed-06-01-sm.webp",
+    "title": "XC-PRINTED-2026-006 · Printed Blanket · Packed view 01",
+    "category": "printed",
+    "year": 2026,
+    "alt": "Printed Blanket, packed view 1 of XC-PRINTED-2026-006 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/printed-07-01.webp",
+    "thumb": "/assets/img/collection-2026/printed-07-01-sm.webp",
+    "title": "XC-PRINTED-2026-007 · Printed Blanket · Packed view 01",
+    "category": "printed",
+    "year": 2026,
+    "alt": "Printed Blanket, packed view 1 of XC-PRINTED-2026-007 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/printed-08-01.webp",
+    "thumb": "/assets/img/collection-2026/printed-08-01-sm.webp",
+    "title": "XC-PRINTED-2026-008 · Printed Blanket · Packed view 01",
+    "category": "printed",
+    "year": 2026,
+    "alt": "Printed Blanket, packed view 1 of XC-PRINTED-2026-008 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/printed-09-01.webp",
+    "thumb": "/assets/img/collection-2026/printed-09-01-sm.webp",
+    "title": "XC-PRINTED-2026-009 · Printed Blanket · Packed view 01",
+    "category": "printed",
+    "year": 2026,
+    "alt": "Printed Blanket, packed view 1 of XC-PRINTED-2026-009 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/printed-10-01.webp",
+    "thumb": "/assets/img/collection-2026/printed-10-01-sm.webp",
+    "title": "XC-PRINTED-2026-010 · Printed Blanket · Packed view 01",
+    "category": "printed",
+    "year": 2026,
+    "alt": "Printed Blanket, packed view 1 of XC-PRINTED-2026-010 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/printed-11-01.webp",
+    "thumb": "/assets/img/collection-2026/printed-11-01-sm.webp",
+    "title": "XC-PRINTED-2026-011 · Printed Blanket · Packed view 01",
+    "category": "printed",
+    "year": 2026,
+    "alt": "Printed Blanket, packed view 1 of XC-PRINTED-2026-011 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/printed-12-01.webp",
+    "thumb": "/assets/img/collection-2026/printed-12-01-sm.webp",
+    "title": "XC-PRINTED-2026-012 · Printed Blanket · Packed view 01",
+    "category": "printed",
+    "year": 2026,
+    "alt": "Printed Blanket, packed view 1 of XC-PRINTED-2026-012 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/printed-12-02.webp",
+    "thumb": "/assets/img/collection-2026/printed-12-02-sm.webp",
+    "title": "XC-PRINTED-2026-012 · Printed Blanket · Packed view 02",
+    "category": "printed",
+    "year": 2026,
+    "alt": "Printed Blanket, packed view 2 of XC-PRINTED-2026-012 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/printed-12-03.webp",
+    "thumb": "/assets/img/collection-2026/printed-12-03-sm.webp",
+    "title": "XC-PRINTED-2026-012 · Printed Blanket · Packed view 03",
+    "category": "printed",
+    "year": 2026,
+    "alt": "Printed Blanket, packed view 3 of XC-PRINTED-2026-012 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/printed-13-01.webp",
+    "thumb": "/assets/img/collection-2026/printed-13-01-sm.webp",
+    "title": "XC-PRINTED-2026-013 · Printed Blanket · Packed view 01",
+    "category": "printed",
+    "year": 2026,
+    "alt": "Printed Blanket, packed view 1 of XC-PRINTED-2026-013 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/printed-14-01.webp",
+    "thumb": "/assets/img/collection-2026/printed-14-01-sm.webp",
+    "title": "XC-PRINTED-2026-014 · Printed Blanket · Packed view 01",
+    "category": "printed",
+    "year": 2026,
+    "alt": "Printed Blanket, packed view 1 of XC-PRINTED-2026-014 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/printed-15-01.webp",
+    "thumb": "/assets/img/collection-2026/printed-15-01-sm.webp",
+    "title": "XC-PRINTED-2026-015 · Printed Blanket · Packed view 01",
+    "category": "printed",
+    "year": 2026,
+    "alt": "Printed Blanket, packed view 1 of XC-PRINTED-2026-015 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/printed-15-02.webp",
+    "thumb": "/assets/img/collection-2026/printed-15-02-sm.webp",
+    "title": "XC-PRINTED-2026-015 · Printed Blanket · Packed view 02",
+    "category": "printed",
+    "year": 2026,
+    "alt": "Printed Blanket, packed view 2 of XC-PRINTED-2026-015 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/printed-16-01.webp",
+    "thumb": "/assets/img/collection-2026/printed-16-01-sm.webp",
+    "title": "XC-PRINTED-2026-016 · Printed Blanket · Open view 01",
+    "category": "printed",
+    "year": 2026,
+    "alt": "Printed Blanket, open view 1 of XC-PRINTED-2026-016 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/printed-16-02.webp",
+    "thumb": "/assets/img/collection-2026/printed-16-02-sm.webp",
+    "title": "XC-PRINTED-2026-016 · Printed Blanket · Open view 02",
+    "category": "printed",
+    "year": 2026,
+    "alt": "Printed Blanket, open view 2 of XC-PRINTED-2026-016 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/printed-16-03.webp",
+    "thumb": "/assets/img/collection-2026/printed-16-03-sm.webp",
+    "title": "XC-PRINTED-2026-016 · Printed Blanket · Detail 03",
+    "category": "printed",
+    "year": 2026,
+    "alt": "Printed Blanket, detail 3 of XC-PRINTED-2026-016 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/printed-16-04.webp",
+    "thumb": "/assets/img/collection-2026/printed-16-04-sm.webp",
+    "title": "XC-PRINTED-2026-016 · Printed Blanket · Detail 04",
+    "category": "printed",
+    "year": 2026,
+    "alt": "Printed Blanket, detail 4 of XC-PRINTED-2026-016 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/printed-17-01.webp",
+    "thumb": "/assets/img/collection-2026/printed-17-01-sm.webp",
+    "title": "XC-PRINTED-2026-017 · Printed Blanket · Packed view 01",
+    "category": "printed",
+    "year": 2026,
+    "alt": "Printed Blanket, packed view 1 of XC-PRINTED-2026-017 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/animal-print-01-01.webp",
+    "thumb": "/assets/img/collection-2026/animal-print-01-01-sm.webp",
+    "title": "XC-ANIMAL-PRINT-2026-001 · Animal Print Blanket · Folded view 01",
+    "category": "animal-print",
+    "year": 2026,
+    "alt": "Animal Print Blanket, folded view 1 of XC-ANIMAL-PRINT-2026-001 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/animal-print-01-02.webp",
+    "thumb": "/assets/img/collection-2026/animal-print-01-02-sm.webp",
+    "title": "XC-ANIMAL-PRINT-2026-001 · Animal Print Blanket · Folded view 02",
+    "category": "animal-print",
+    "year": 2026,
+    "alt": "Animal Print Blanket, folded view 2 of XC-ANIMAL-PRINT-2026-001 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/animal-print-01-06.webp",
+    "thumb": "/assets/img/collection-2026/animal-print-01-06-sm.webp",
+    "title": "XC-ANIMAL-PRINT-2026-001 · Animal Print Blanket · Reverse detail 06",
+    "category": "animal-print",
+    "year": 2026,
+    "alt": "Animal Print Blanket, reverse detail 6 of XC-ANIMAL-PRINT-2026-001 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/animal-print-01-07.webp",
+    "thumb": "/assets/img/collection-2026/animal-print-01-07-sm.webp",
+    "title": "XC-ANIMAL-PRINT-2026-001 · Animal Print Blanket · Reverse detail 07",
+    "category": "animal-print",
+    "year": 2026,
+    "alt": "Animal Print Blanket, reverse detail 7 of XC-ANIMAL-PRINT-2026-001 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/animal-print-01-03.webp",
+    "thumb": "/assets/img/collection-2026/animal-print-01-03-sm.webp",
+    "title": "XC-ANIMAL-PRINT-2026-001 · Animal Print Blanket · Detail 03",
+    "category": "animal-print",
+    "year": 2026,
+    "alt": "Animal Print Blanket, detail 3 of XC-ANIMAL-PRINT-2026-001 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/animal-print-01-04.webp",
+    "thumb": "/assets/img/collection-2026/animal-print-01-04-sm.webp",
+    "title": "XC-ANIMAL-PRINT-2026-001 · Animal Print Blanket · Detail 04",
+    "category": "animal-print",
+    "year": 2026,
+    "alt": "Animal Print Blanket, detail 4 of XC-ANIMAL-PRINT-2026-001 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/animal-print-01-05.webp",
+    "thumb": "/assets/img/collection-2026/animal-print-01-05-sm.webp",
+    "title": "XC-ANIMAL-PRINT-2026-001 · Animal Print Blanket · Detail 05",
+    "category": "animal-print",
+    "year": 2026,
+    "alt": "Animal Print Blanket, detail 5 of XC-ANIMAL-PRINT-2026-001 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/animal-print-02-01.webp",
+    "thumb": "/assets/img/collection-2026/animal-print-02-01-sm.webp",
+    "title": "XC-ANIMAL-PRINT-2026-002 · Animal Print Blanket · Folded view 01",
+    "category": "animal-print",
+    "year": 2026,
+    "alt": "Animal Print Blanket, folded view 1 of XC-ANIMAL-PRINT-2026-002 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/animal-print-02-02.webp",
+    "thumb": "/assets/img/collection-2026/animal-print-02-02-sm.webp",
+    "title": "XC-ANIMAL-PRINT-2026-002 · Animal Print Blanket · Folded view 02",
+    "category": "animal-print",
+    "year": 2026,
+    "alt": "Animal Print Blanket, folded view 2 of XC-ANIMAL-PRINT-2026-002 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/animal-print-02-05.webp",
+    "thumb": "/assets/img/collection-2026/animal-print-02-05-sm.webp",
+    "title": "XC-ANIMAL-PRINT-2026-002 · Animal Print Blanket · Reverse detail 05",
+    "category": "animal-print",
+    "year": 2026,
+    "alt": "Animal Print Blanket, reverse detail 5 of XC-ANIMAL-PRINT-2026-002 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/animal-print-02-06.webp",
+    "thumb": "/assets/img/collection-2026/animal-print-02-06-sm.webp",
+    "title": "XC-ANIMAL-PRINT-2026-002 · Animal Print Blanket · Reverse detail 06",
+    "category": "animal-print",
+    "year": 2026,
+    "alt": "Animal Print Blanket, reverse detail 6 of XC-ANIMAL-PRINT-2026-002 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/animal-print-02-03.webp",
+    "thumb": "/assets/img/collection-2026/animal-print-02-03-sm.webp",
+    "title": "XC-ANIMAL-PRINT-2026-002 · Animal Print Blanket · Detail 03",
+    "category": "animal-print",
+    "year": 2026,
+    "alt": "Animal Print Blanket, detail 3 of XC-ANIMAL-PRINT-2026-002 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/animal-print-02-04.webp",
+    "thumb": "/assets/img/collection-2026/animal-print-02-04-sm.webp",
+    "title": "XC-ANIMAL-PRINT-2026-002 · Animal Print Blanket · Detail 04",
+    "category": "animal-print",
+    "year": 2026,
+    "alt": "Animal Print Blanket, detail 4 of XC-ANIMAL-PRINT-2026-002 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/floral-01-01.webp",
+    "thumb": "/assets/img/collection-2026/floral-01-01-sm.webp",
+    "title": "XC-FLORAL-2026-001 · Floral Blanket · Packed view 01",
+    "category": "floral",
+    "year": 2026,
+    "alt": "Floral Blanket, packed view 1 of XC-FLORAL-2026-001 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/floral-01-02.webp",
+    "thumb": "/assets/img/collection-2026/floral-01-02-sm.webp",
+    "title": "XC-FLORAL-2026-001 · Floral Blanket · Packed view 02",
+    "category": "floral",
+    "year": 2026,
+    "alt": "Floral Blanket, packed view 2 of XC-FLORAL-2026-001 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/floral-01-03.webp",
+    "thumb": "/assets/img/collection-2026/floral-01-03-sm.webp",
+    "title": "XC-FLORAL-2026-001 · Floral Blanket · Packed view 03",
+    "category": "floral",
+    "year": 2026,
+    "alt": "Floral Blanket, packed view 3 of XC-FLORAL-2026-001 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/floral-02-01.webp",
+    "thumb": "/assets/img/collection-2026/floral-02-01-sm.webp",
+    "title": "XC-FLORAL-2026-002 · Floral Blanket · Open view 01",
+    "category": "floral",
+    "year": 2026,
+    "alt": "Floral Blanket, open view 1 of XC-FLORAL-2026-002 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/floral-02-02.webp",
+    "thumb": "/assets/img/collection-2026/floral-02-02-sm.webp",
+    "title": "XC-FLORAL-2026-002 · Floral Blanket · Open view 02",
+    "category": "floral",
+    "year": 2026,
+    "alt": "Floral Blanket, open view 2 of XC-FLORAL-2026-002 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/floral-02-03.webp",
+    "thumb": "/assets/img/collection-2026/floral-02-03-sm.webp",
+    "title": "XC-FLORAL-2026-002 · Floral Blanket · Open view 03",
+    "category": "floral",
+    "year": 2026,
+    "alt": "Floral Blanket, open view 3 of XC-FLORAL-2026-002 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/floral-02-06.webp",
+    "thumb": "/assets/img/collection-2026/floral-02-06-sm.webp",
+    "title": "XC-FLORAL-2026-002 · Floral Blanket · Reverse detail 06",
+    "category": "floral",
+    "year": 2026,
+    "alt": "Floral Blanket, reverse detail 6 of XC-FLORAL-2026-002 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/floral-02-07.webp",
+    "thumb": "/assets/img/collection-2026/floral-02-07-sm.webp",
+    "title": "XC-FLORAL-2026-002 · Floral Blanket · Reverse detail 07",
+    "category": "floral",
+    "year": 2026,
+    "alt": "Floral Blanket, reverse detail 7 of XC-FLORAL-2026-002 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/floral-02-04.webp",
+    "thumb": "/assets/img/collection-2026/floral-02-04-sm.webp",
+    "title": "XC-FLORAL-2026-002 · Floral Blanket · Detail 04",
+    "category": "floral",
+    "year": 2026,
+    "alt": "Floral Blanket, detail 4 of XC-FLORAL-2026-002 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/floral-02-05.webp",
+    "thumb": "/assets/img/collection-2026/floral-02-05-sm.webp",
+    "title": "XC-FLORAL-2026-002 · Floral Blanket · Detail 05",
+    "category": "floral",
+    "year": 2026,
+    "alt": "Floral Blanket, detail 5 of XC-FLORAL-2026-002 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/floral-03-01.webp",
+    "thumb": "/assets/img/collection-2026/floral-03-01-sm.webp",
+    "title": "XC-FLORAL-2026-003 · Floral Blanket · Open view 01",
+    "category": "floral",
+    "year": 2026,
+    "alt": "Floral Blanket, open view 1 of XC-FLORAL-2026-003 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/floral-03-02.webp",
+    "thumb": "/assets/img/collection-2026/floral-03-02-sm.webp",
+    "title": "XC-FLORAL-2026-003 · Floral Blanket · Open view 02",
+    "category": "floral",
+    "year": 2026,
+    "alt": "Floral Blanket, open view 2 of XC-FLORAL-2026-003 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/floral-03-08.webp",
+    "thumb": "/assets/img/collection-2026/floral-03-08-sm.webp",
+    "title": "XC-FLORAL-2026-003 · Floral Blanket · Reverse detail 08",
+    "category": "floral",
+    "year": 2026,
+    "alt": "Floral Blanket, reverse detail 8 of XC-FLORAL-2026-003 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/floral-03-03.webp",
+    "thumb": "/assets/img/collection-2026/floral-03-03-sm.webp",
+    "title": "XC-FLORAL-2026-003 · Floral Blanket · Detail 03",
+    "category": "floral",
+    "year": 2026,
+    "alt": "Floral Blanket, detail 3 of XC-FLORAL-2026-003 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/floral-03-04.webp",
+    "thumb": "/assets/img/collection-2026/floral-03-04-sm.webp",
+    "title": "XC-FLORAL-2026-003 · Floral Blanket · Detail 04",
+    "category": "floral",
+    "year": 2026,
+    "alt": "Floral Blanket, detail 4 of XC-FLORAL-2026-003 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/floral-03-05.webp",
+    "thumb": "/assets/img/collection-2026/floral-03-05-sm.webp",
+    "title": "XC-FLORAL-2026-003 · Floral Blanket · Detail 05",
+    "category": "floral",
+    "year": 2026,
+    "alt": "Floral Blanket, detail 5 of XC-FLORAL-2026-003 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/floral-03-06.webp",
+    "thumb": "/assets/img/collection-2026/floral-03-06-sm.webp",
+    "title": "XC-FLORAL-2026-003 · Floral Blanket · Detail 06",
+    "category": "floral",
+    "year": 2026,
+    "alt": "Floral Blanket, detail 6 of XC-FLORAL-2026-003 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/floral-03-07.webp",
+    "thumb": "/assets/img/collection-2026/floral-03-07-sm.webp",
+    "title": "XC-FLORAL-2026-003 · Floral Blanket · Detail 07",
+    "category": "floral",
+    "year": 2026,
+    "alt": "Floral Blanket, detail 7 of XC-FLORAL-2026-003 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/lined-01-01.webp",
+    "thumb": "/assets/img/collection-2026/lined-01-01-sm.webp",
+    "title": "XC-LINED-2026-001 · Rolled Lined Blanket · Packed view 01",
+    "category": "lined",
+    "year": 2026,
+    "alt": "Rolled Lined Blanket, packed view 1 of XC-LINED-2026-001 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/lined-01-02.webp",
+    "thumb": "/assets/img/collection-2026/lined-01-02-sm.webp",
+    "title": "XC-LINED-2026-001 · Rolled Lined Blanket · Packed view 02",
+    "category": "lined",
+    "year": 2026,
+    "alt": "Rolled Lined Blanket, packed view 2 of XC-LINED-2026-001 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/lined-02-01.webp",
+    "thumb": "/assets/img/collection-2026/lined-02-01-sm.webp",
+    "title": "XC-LINED-2026-002 · Rolled Lined Blanket · Packed view 01",
+    "category": "lined",
+    "year": 2026,
+    "alt": "Rolled Lined Blanket, packed view 1 of XC-LINED-2026-002 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/lined-02-02.webp",
+    "thumb": "/assets/img/collection-2026/lined-02-02-sm.webp",
+    "title": "XC-LINED-2026-002 · Rolled Lined Blanket · Packed view 02",
+    "category": "lined",
+    "year": 2026,
+    "alt": "Rolled Lined Blanket, packed view 2 of XC-LINED-2026-002 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/lined-03-01.webp",
+    "thumb": "/assets/img/collection-2026/lined-03-01-sm.webp",
+    "title": "XC-LINED-2026-003 · Rolled Lined Blanket · Packed view 01",
+    "category": "lined",
+    "year": 2026,
+    "alt": "Rolled Lined Blanket, packed view 1 of XC-LINED-2026-003 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/lined-04-01.webp",
+    "thumb": "/assets/img/collection-2026/lined-04-01-sm.webp",
+    "title": "XC-LINED-2026-004 · Rolled Lined Blanket · Packed view 01",
+    "category": "lined",
+    "year": 2026,
+    "alt": "Rolled Lined Blanket, packed view 1 of XC-LINED-2026-004 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/lined-04-02.webp",
+    "thumb": "/assets/img/collection-2026/lined-04-02-sm.webp",
+    "title": "XC-LINED-2026-004 · Rolled Lined Blanket · Packed view 02",
+    "category": "lined",
+    "year": 2026,
+    "alt": "Rolled Lined Blanket, packed view 2 of XC-LINED-2026-004 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/lined-05-01.webp",
+    "thumb": "/assets/img/collection-2026/lined-05-01-sm.webp",
+    "title": "XC-LINED-2026-005 · Rolled Lined Blanket · Packed view 01",
+    "category": "lined",
+    "year": 2026,
+    "alt": "Rolled Lined Blanket, packed view 1 of XC-LINED-2026-005 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/outdoor-01-01.webp",
+    "thumb": "/assets/img/collection-2026/outdoor-01-01-sm.webp",
+    "title": "XC-OUTDOOR-2026-001 · Outdoor Roll-Up Blanket · Packed view 01",
+    "category": "outdoor",
+    "year": 2026,
+    "alt": "Outdoor Roll-Up Blanket, packed view 1 of XC-OUTDOOR-2026-001 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/outdoor-01-02.webp",
+    "thumb": "/assets/img/collection-2026/outdoor-01-02-sm.webp",
+    "title": "XC-OUTDOOR-2026-001 · Outdoor Roll-Up Blanket · Packed view 02",
+    "category": "outdoor",
+    "year": 2026,
+    "alt": "Outdoor Roll-Up Blanket, packed view 2 of XC-OUTDOOR-2026-001 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/outdoor-01-03.webp",
+    "thumb": "/assets/img/collection-2026/outdoor-01-03-sm.webp",
+    "title": "XC-OUTDOOR-2026-001 · Outdoor Roll-Up Blanket · Packed view 03",
+    "category": "outdoor",
+    "year": 2026,
+    "alt": "Outdoor Roll-Up Blanket, packed view 3 of XC-OUTDOOR-2026-001 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/packable-01-01.webp",
+    "thumb": "/assets/img/collection-2026/packable-01-01-sm.webp",
+    "title": "XC-PACKABLE-2026-001 · Pillow-Pack Textile · Storage 01",
+    "category": "packable",
+    "year": 2026,
+    "alt": "Pillow-Pack Textile, storage 1 of XC-PACKABLE-2026-001 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/packable-01-02.webp",
+    "thumb": "/assets/img/collection-2026/packable-01-02-sm.webp",
+    "title": "XC-PACKABLE-2026-001 · Pillow-Pack Textile · Storage 02",
+    "category": "packable",
+    "year": 2026,
+    "alt": "Pillow-Pack Textile, storage 2 of XC-PACKABLE-2026-001 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/packable-02-01.webp",
+    "thumb": "/assets/img/collection-2026/packable-02-01-sm.webp",
+    "title": "XC-PACKABLE-2026-002 · Pillow-Pack Textile · Storage 01",
+    "category": "packable",
+    "year": 2026,
+    "alt": "Pillow-Pack Textile, storage 1 of XC-PACKABLE-2026-002 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/packable-02-02.webp",
+    "thumb": "/assets/img/collection-2026/packable-02-02-sm.webp",
+    "title": "XC-PACKABLE-2026-002 · Pillow-Pack Textile · Storage 02",
+    "category": "packable",
+    "year": 2026,
+    "alt": "Pillow-Pack Textile, storage 2 of XC-PACKABLE-2026-002 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/packable-03-01.webp",
+    "thumb": "/assets/img/collection-2026/packable-03-01-sm.webp",
+    "title": "XC-PACKABLE-2026-003 · Pillow-Pack Textile · Storage 01",
+    "category": "packable",
+    "year": 2026,
+    "alt": "Pillow-Pack Textile, storage 1 of XC-PACKABLE-2026-003 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/packable-04-01.webp",
+    "thumb": "/assets/img/collection-2026/packable-04-01-sm.webp",
+    "title": "XC-PACKABLE-2026-004 · Pillow-Pack Textile · Storage 01",
+    "category": "packable",
+    "year": 2026,
+    "alt": "Pillow-Pack Textile, storage 1 of XC-PACKABLE-2026-004 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/packable-04-02.webp",
+    "thumb": "/assets/img/collection-2026/packable-04-02-sm.webp",
+    "title": "XC-PACKABLE-2026-004 · Pillow-Pack Textile · Storage 02",
+    "category": "packable",
+    "year": 2026,
+    "alt": "Pillow-Pack Textile, storage 2 of XC-PACKABLE-2026-004 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/packable-04-03.webp",
+    "thumb": "/assets/img/collection-2026/packable-04-03-sm.webp",
+    "title": "XC-PACKABLE-2026-004 · Pillow-Pack Textile · Storage 03",
+    "category": "packable",
+    "year": 2026,
+    "alt": "Pillow-Pack Textile, storage 3 of XC-PACKABLE-2026-004 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/packable-04-04.webp",
+    "thumb": "/assets/img/collection-2026/packable-04-04-sm.webp",
+    "title": "XC-PACKABLE-2026-004 · Pillow-Pack Textile · Storage 04",
+    "category": "packable",
+    "year": 2026,
+    "alt": "Pillow-Pack Textile, storage 4 of XC-PACKABLE-2026-004 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/plush-mat-01-01.webp",
+    "thumb": "/assets/img/collection-2026/plush-mat-01-01-sm.webp",
+    "title": "XC-PLUSH-MAT-2026-001 · Plush Mat · Open view 01",
+    "category": "plush-mat",
+    "year": 2026,
+    "alt": "Plush Mat, open view 1 of XC-PLUSH-MAT-2026-001 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/plush-mat-01-02.webp",
+    "thumb": "/assets/img/collection-2026/plush-mat-01-02-sm.webp",
+    "title": "XC-PLUSH-MAT-2026-001 · Plush Mat · Open view 02",
+    "category": "plush-mat",
+    "year": 2026,
+    "alt": "Plush Mat, open view 2 of XC-PLUSH-MAT-2026-001 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/plush-mat-01-03.webp",
+    "thumb": "/assets/img/collection-2026/plush-mat-01-03-sm.webp",
+    "title": "XC-PLUSH-MAT-2026-001 · Plush Mat · Detail 03",
+    "category": "plush-mat",
+    "year": 2026,
+    "alt": "Plush Mat, detail 3 of XC-PLUSH-MAT-2026-001 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/plush-mat-02-01.webp",
+    "thumb": "/assets/img/collection-2026/plush-mat-02-01-sm.webp",
+    "title": "XC-PLUSH-MAT-2026-002 · Plush Mat · Open view 01",
+    "category": "plush-mat",
+    "year": 2026,
+    "alt": "Plush Mat, open view 1 of XC-PLUSH-MAT-2026-002 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/plush-mat-02-02.webp",
+    "thumb": "/assets/img/collection-2026/plush-mat-02-02-sm.webp",
+    "title": "XC-PLUSH-MAT-2026-002 · Plush Mat · Open view 02",
+    "category": "plush-mat",
+    "year": 2026,
+    "alt": "Plush Mat, open view 2 of XC-PLUSH-MAT-2026-002 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/plush-mat-02-03.webp",
+    "thumb": "/assets/img/collection-2026/plush-mat-02-03-sm.webp",
+    "title": "XC-PLUSH-MAT-2026-002 · Plush Mat · Detail 03",
+    "category": "plush-mat",
+    "year": 2026,
+    "alt": "Plush Mat, detail 3 of XC-PLUSH-MAT-2026-002 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/plush-mat-03-01.webp",
+    "thumb": "/assets/img/collection-2026/plush-mat-03-01-sm.webp",
+    "title": "XC-PLUSH-MAT-2026-003 · Plush Mat · Open view 01",
+    "category": "plush-mat",
+    "year": 2026,
+    "alt": "Plush Mat, open view 1 of XC-PLUSH-MAT-2026-003 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/plush-mat-03-02.webp",
+    "thumb": "/assets/img/collection-2026/plush-mat-03-02-sm.webp",
+    "title": "XC-PLUSH-MAT-2026-003 · Plush Mat · Open view 02",
+    "category": "plush-mat",
+    "year": 2026,
+    "alt": "Plush Mat, open view 2 of XC-PLUSH-MAT-2026-003 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/plush-mat-03-03.webp",
+    "thumb": "/assets/img/collection-2026/plush-mat-03-03-sm.webp",
+    "title": "XC-PLUSH-MAT-2026-003 · Plush Mat · Detail 03",
+    "category": "plush-mat",
+    "year": 2026,
+    "alt": "Plush Mat, detail 3 of XC-PLUSH-MAT-2026-003 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/boxed-01-01.webp",
+    "thumb": "/assets/img/collection-2026/boxed-01-01-sm.webp",
+    "title": "XC-BOXED-2026-001 · Boxed Textile · Packaging 01",
+    "category": "boxed",
+    "year": 2026,
+    "alt": "Boxed Textile, packaging 1 of XC-BOXED-2026-001 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/boxed-01-02.webp",
+    "thumb": "/assets/img/collection-2026/boxed-01-02-sm.webp",
+    "title": "XC-BOXED-2026-001 · Boxed Textile · Packaging 02",
+    "category": "boxed",
+    "year": 2026,
+    "alt": "Boxed Textile, packaging 2 of XC-BOXED-2026-001 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/boxed-01-03.webp",
+    "thumb": "/assets/img/collection-2026/boxed-01-03-sm.webp",
+    "title": "XC-BOXED-2026-001 · Boxed Textile · Packaging 03",
+    "category": "boxed",
+    "year": 2026,
+    "alt": "Boxed Textile, packaging 3 of XC-BOXED-2026-001 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/boxed-02-01.webp",
+    "thumb": "/assets/img/collection-2026/boxed-02-01-sm.webp",
+    "title": "XC-BOXED-2026-002 · Boxed Textile · Packaging 01",
+    "category": "boxed",
+    "year": 2026,
+    "alt": "Boxed Textile, packaging 1 of XC-BOXED-2026-002 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/boxed-02-02.webp",
+    "thumb": "/assets/img/collection-2026/boxed-02-02-sm.webp",
+    "title": "XC-BOXED-2026-002 · Boxed Textile · Packaging 02",
+    "category": "boxed",
+    "year": 2026,
+    "alt": "Boxed Textile, packaging 2 of XC-BOXED-2026-002 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/picnic-01-01.webp",
+    "thumb": "/assets/img/collection-2026/picnic-01-01-sm.webp",
+    "title": "XC-PICNIC-2026-001 · Picnic Mat · Open view 01",
+    "category": "picnic",
+    "year": 2026,
+    "alt": "Picnic Mat, open view 1 of XC-PICNIC-2026-001 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/picnic-01-02.webp",
+    "thumb": "/assets/img/collection-2026/picnic-01-02-sm.webp",
+    "title": "XC-PICNIC-2026-001 · Picnic Mat · Open view 02",
+    "category": "picnic",
+    "year": 2026,
+    "alt": "Picnic Mat, open view 2 of XC-PICNIC-2026-001 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/picnic-01-03.webp",
+    "thumb": "/assets/img/collection-2026/picnic-01-03-sm.webp",
+    "title": "XC-PICNIC-2026-001 · Picnic Mat · Packed view 03",
+    "category": "picnic",
+    "year": 2026,
+    "alt": "Picnic Mat, packed view 3 of XC-PICNIC-2026-001 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/picnic-01-04.webp",
+    "thumb": "/assets/img/collection-2026/picnic-01-04-sm.webp",
+    "title": "XC-PICNIC-2026-001 · Picnic Mat · Detail 04",
+    "category": "picnic",
+    "year": 2026,
+    "alt": "Picnic Mat, detail 4 of XC-PICNIC-2026-001 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/picnic-02-01.webp",
+    "thumb": "/assets/img/collection-2026/picnic-02-01-sm.webp",
+    "title": "XC-PICNIC-2026-002 · Picnic Mat · Open view 01",
+    "category": "picnic",
+    "year": 2026,
+    "alt": "Picnic Mat, open view 1 of XC-PICNIC-2026-002 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/picnic-02-02.webp",
+    "thumb": "/assets/img/collection-2026/picnic-02-02-sm.webp",
+    "title": "XC-PICNIC-2026-002 · Picnic Mat · Packed view 02",
+    "category": "picnic",
+    "year": 2026,
+    "alt": "Picnic Mat, packed view 2 of XC-PICNIC-2026-002 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/picnic-02-03.webp",
+    "thumb": "/assets/img/collection-2026/picnic-02-03-sm.webp",
+    "title": "XC-PICNIC-2026-002 · Picnic Mat · Detail 03",
+    "category": "picnic",
+    "year": 2026,
+    "alt": "Picnic Mat, detail 3 of XC-PICNIC-2026-002 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/picnic-02-04.webp",
+    "thumb": "/assets/img/collection-2026/picnic-02-04-sm.webp",
+    "title": "XC-PICNIC-2026-002 · Picnic Mat · Detail 04",
+    "category": "picnic",
+    "year": 2026,
+    "alt": "Picnic Mat, detail 4 of XC-PICNIC-2026-002 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/picnic-03-01.webp",
+    "thumb": "/assets/img/collection-2026/picnic-03-01-sm.webp",
+    "title": "XC-PICNIC-2026-003 · Picnic Mat · Open view 01",
+    "category": "picnic",
+    "year": 2026,
+    "alt": "Picnic Mat, open view 1 of XC-PICNIC-2026-003 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/picnic-03-02.webp",
+    "thumb": "/assets/img/collection-2026/picnic-03-02-sm.webp",
+    "title": "XC-PICNIC-2026-003 · Picnic Mat · Open view 02",
+    "category": "picnic",
+    "year": 2026,
+    "alt": "Picnic Mat, open view 2 of XC-PICNIC-2026-003 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/picnic-03-03.webp",
+    "thumb": "/assets/img/collection-2026/picnic-03-03-sm.webp",
+    "title": "XC-PICNIC-2026-003 · Picnic Mat · Packed view 03",
+    "category": "picnic",
+    "year": 2026,
+    "alt": "Picnic Mat, packed view 3 of XC-PICNIC-2026-003 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/picnic-03-04.webp",
+    "thumb": "/assets/img/collection-2026/picnic-03-04-sm.webp",
+    "title": "XC-PICNIC-2026-003 · Picnic Mat · Detail 04",
+    "category": "picnic",
+    "year": 2026,
+    "alt": "Picnic Mat, detail 4 of XC-PICNIC-2026-003 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/picnic-04-01.webp",
+    "thumb": "/assets/img/collection-2026/picnic-04-01-sm.webp",
+    "title": "XC-PICNIC-2026-004 · Picnic Mat · Open view 01",
+    "category": "picnic",
+    "year": 2026,
+    "alt": "Picnic Mat, open view 1 of XC-PICNIC-2026-004 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/picnic-04-02.webp",
+    "thumb": "/assets/img/collection-2026/picnic-04-02-sm.webp",
+    "title": "XC-PICNIC-2026-004 · Picnic Mat · Open view 02",
+    "category": "picnic",
+    "year": 2026,
+    "alt": "Picnic Mat, open view 2 of XC-PICNIC-2026-004 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/picnic-04-03.webp",
+    "thumb": "/assets/img/collection-2026/picnic-04-03-sm.webp",
+    "title": "XC-PICNIC-2026-004 · Picnic Mat · Packed view 03",
+    "category": "picnic",
+    "year": 2026,
+    "alt": "Picnic Mat, packed view 3 of XC-PICNIC-2026-004 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/picnic-04-04.webp",
+    "thumb": "/assets/img/collection-2026/picnic-04-04-sm.webp",
+    "title": "XC-PICNIC-2026-004 · Picnic Mat · Detail 04",
+    "category": "picnic",
+    "year": 2026,
+    "alt": "Picnic Mat, detail 4 of XC-PICNIC-2026-004 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/picnic-05-01.webp",
+    "thumb": "/assets/img/collection-2026/picnic-05-01-sm.webp",
+    "title": "XC-PICNIC-2026-005 · Picnic Mat · Open view 01",
+    "category": "picnic",
+    "year": 2026,
+    "alt": "Picnic Mat, open view 1 of XC-PICNIC-2026-005 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/picnic-05-02.webp",
+    "thumb": "/assets/img/collection-2026/picnic-05-02-sm.webp",
+    "title": "XC-PICNIC-2026-005 · Picnic Mat · Open view 02",
+    "category": "picnic",
+    "year": 2026,
+    "alt": "Picnic Mat, open view 2 of XC-PICNIC-2026-005 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/picnic-05-03.webp",
+    "thumb": "/assets/img/collection-2026/picnic-05-03-sm.webp",
+    "title": "XC-PICNIC-2026-005 · Picnic Mat · Packed view 03",
+    "category": "picnic",
+    "year": 2026,
+    "alt": "Picnic Mat, packed view 3 of XC-PICNIC-2026-005 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/picnic-05-04.webp",
+    "thumb": "/assets/img/collection-2026/picnic-05-04-sm.webp",
+    "title": "XC-PICNIC-2026-005 · Picnic Mat · Detail 04",
+    "category": "picnic",
+    "year": 2026,
+    "alt": "Picnic Mat, detail 4 of XC-PICNIC-2026-005 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/picnic-06-01.webp",
+    "thumb": "/assets/img/collection-2026/picnic-06-01-sm.webp",
+    "title": "XC-PICNIC-2026-006 · Picnic Mat · Open view 01",
+    "category": "picnic",
+    "year": 2026,
+    "alt": "Picnic Mat, open view 1 of XC-PICNIC-2026-006 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/picnic-06-02.webp",
+    "thumb": "/assets/img/collection-2026/picnic-06-02-sm.webp",
+    "title": "XC-PICNIC-2026-006 · Picnic Mat · Packed view 02",
+    "category": "picnic",
+    "year": 2026,
+    "alt": "Picnic Mat, packed view 2 of XC-PICNIC-2026-006 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/picnic-06-03.webp",
+    "thumb": "/assets/img/collection-2026/picnic-06-03-sm.webp",
+    "title": "XC-PICNIC-2026-006 · Picnic Mat · Detail 03",
+    "category": "picnic",
+    "year": 2026,
+    "alt": "Picnic Mat, detail 3 of XC-PICNIC-2026-006 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/picnic-07-01.webp",
+    "thumb": "/assets/img/collection-2026/picnic-07-01-sm.webp",
+    "title": "XC-PICNIC-2026-007 · Picnic Mat · Open view 01",
+    "category": "picnic",
+    "year": 2026,
+    "alt": "Picnic Mat, open view 1 of XC-PICNIC-2026-007 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/picnic-07-02.webp",
+    "thumb": "/assets/img/collection-2026/picnic-07-02-sm.webp",
+    "title": "XC-PICNIC-2026-007 · Picnic Mat · Packed view 02",
+    "category": "picnic",
+    "year": 2026,
+    "alt": "Picnic Mat, packed view 2 of XC-PICNIC-2026-007 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/picnic-07-03.webp",
+    "thumb": "/assets/img/collection-2026/picnic-07-03-sm.webp",
+    "title": "XC-PICNIC-2026-007 · Picnic Mat · Detail 03",
+    "category": "picnic",
+    "year": 2026,
+    "alt": "Picnic Mat, detail 3 of XC-PICNIC-2026-007 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/picnic-08-01.webp",
+    "thumb": "/assets/img/collection-2026/picnic-08-01-sm.webp",
+    "title": "XC-PICNIC-2026-008 · Picnic Mat · Open view 01",
+    "category": "picnic",
+    "year": 2026,
+    "alt": "Picnic Mat, open view 1 of XC-PICNIC-2026-008 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/picnic-08-02.webp",
+    "thumb": "/assets/img/collection-2026/picnic-08-02-sm.webp",
+    "title": "XC-PICNIC-2026-008 · Picnic Mat · Open view 02",
+    "category": "picnic",
+    "year": 2026,
+    "alt": "Picnic Mat, open view 2 of XC-PICNIC-2026-008 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/picnic-08-03.webp",
+    "thumb": "/assets/img/collection-2026/picnic-08-03-sm.webp",
+    "title": "XC-PICNIC-2026-008 · Picnic Mat · Packed view 03",
+    "category": "picnic",
+    "year": 2026,
+    "alt": "Picnic Mat, packed view 3 of XC-PICNIC-2026-008 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/picnic-08-04.webp",
+    "thumb": "/assets/img/collection-2026/picnic-08-04-sm.webp",
+    "title": "XC-PICNIC-2026-008 · Picnic Mat · Detail 04",
+    "category": "picnic",
+    "year": 2026,
+    "alt": "Picnic Mat, detail 4 of XC-PICNIC-2026-008 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/picnic-08-05.webp",
+    "thumb": "/assets/img/collection-2026/picnic-08-05-sm.webp",
+    "title": "XC-PICNIC-2026-008 · Picnic Mat · Detail 05",
+    "category": "picnic",
+    "year": 2026,
+    "alt": "Picnic Mat, detail 5 of XC-PICNIC-2026-008 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/picnic-09-01.webp",
+    "thumb": "/assets/img/collection-2026/picnic-09-01-sm.webp",
+    "title": "XC-PICNIC-2026-009 · Picnic Mat · Display 01",
+    "category": "picnic",
+    "year": 2026,
+    "alt": "Picnic Mat, display 1 of XC-PICNIC-2026-009 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/picnic-09-02.webp",
+    "thumb": "/assets/img/collection-2026/picnic-09-02-sm.webp",
+    "title": "XC-PICNIC-2026-009 · Picnic Mat · Display 02",
+    "category": "picnic",
+    "year": 2026,
+    "alt": "Picnic Mat, display 2 of XC-PICNIC-2026-009 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/picnic-09-03.webp",
+    "thumb": "/assets/img/collection-2026/picnic-09-03-sm.webp",
+    "title": "XC-PICNIC-2026-009 · Picnic Mat · Display 03",
+    "category": "picnic",
+    "year": 2026,
+    "alt": "Picnic Mat, display 3 of XC-PICNIC-2026-009 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/picnic-09-04.webp",
+    "thumb": "/assets/img/collection-2026/picnic-09-04-sm.webp",
+    "title": "XC-PICNIC-2026-009 · Picnic Mat · Display 04",
+    "category": "picnic",
+    "year": 2026,
+    "alt": "Picnic Mat, display 4 of XC-PICNIC-2026-009 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/picnic-09-05.webp",
+    "thumb": "/assets/img/collection-2026/picnic-09-05-sm.webp",
+    "title": "XC-PICNIC-2026-009 · Picnic Mat · Display 05",
+    "category": "picnic",
+    "year": 2026,
+    "alt": "Picnic Mat, display 5 of XC-PICNIC-2026-009 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/picnic-09-06.webp",
+    "thumb": "/assets/img/collection-2026/picnic-09-06-sm.webp",
+    "title": "XC-PICNIC-2026-009 · Picnic Mat · Display 06",
+    "category": "picnic",
+    "year": 2026,
+    "alt": "Picnic Mat, display 6 of XC-PICNIC-2026-009 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/picnic-09-07.webp",
+    "thumb": "/assets/img/collection-2026/picnic-09-07-sm.webp",
+    "title": "XC-PICNIC-2026-009 · Picnic Mat · Display 07",
+    "category": "picnic",
+    "year": 2026,
+    "alt": "Picnic Mat, display 7 of XC-PICNIC-2026-009 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/picnic-09-08.webp",
+    "thumb": "/assets/img/collection-2026/picnic-09-08-sm.webp",
+    "title": "XC-PICNIC-2026-009 · Picnic Mat · Display 08",
+    "category": "picnic",
+    "year": 2026,
+    "alt": "Picnic Mat, display 8 of XC-PICNIC-2026-009 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/cushion-01-01.webp",
+    "thumb": "/assets/img/collection-2026/cushion-01-01-sm.webp",
+    "title": "XC-CUSHION-2026-001 · Round Cushion · Front 01",
+    "category": "cushion",
+    "year": 2026,
+    "alt": "Round Cushion, front 1 of XC-CUSHION-2026-001 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/cushion-01-02.webp",
+    "thumb": "/assets/img/collection-2026/cushion-01-02-sm.webp",
+    "title": "XC-CUSHION-2026-001 · Round Cushion · Front 02",
+    "category": "cushion",
+    "year": 2026,
+    "alt": "Round Cushion, front 2 of XC-CUSHION-2026-001 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/collection-2026/cushion-01-03.webp",
+    "thumb": "/assets/img/collection-2026/cushion-01-03-sm.webp",
+    "title": "XC-CUSHION-2026-001 · Round Cushion · Front 03",
+    "category": "cushion",
+    "year": 2026,
+    "alt": "Round Cushion, front 3 of XC-CUSHION-2026-001 by Xunchi Textiles"
+  },
+  {
     "src": "https://pub-2aa8e266fab94bb682da69d1da284cba.r2.dev/img/products/2019/others/172a785c812fb5b6782e2a838f01f1df.jpg",
     "title": "XC-OTH-2019-001 · Home Textile Item",
     "category": "others",
