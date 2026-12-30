@@ -287,7 +287,7 @@ def render(data, page):
     if page == 'products':
         body = (f'<section><h2 class="section-title">{e(data["nav"]["products"])}</h2>'
                 + families(data) + comparison_table(data, 'products')
-                + f'<p><a class="btn btn-ghost" href="/products#catalog" lang="en">{e(data["common"]["catalogLink"])}</a></p></section>'
+                + f'<p><a class="btn btn-ghost" href="/products?category=diy-blanket#catalog" lang="en">DIY Blanket</a> <a class="btn btn-ghost" href="/products#catalog" lang="en">{e(data["common"]["catalogLink"])}</a></p></section>'
                 + product_uses(data) + body)
     elif page == 'programs':
         body += program_documentation(c)

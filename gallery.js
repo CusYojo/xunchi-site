@@ -11921,5 +11921,815 @@ window.__GALLERY__ = [
     "category": "tv-blanket",
     "year": 2020,
     "alt": "TV Blanket design reference XC-TV-2020-005 by Xunchi Textiles"
+  },
+  {
+    "src": "/assets/img/diy-blanket/001-home.webp",
+    "thumb": "/assets/img/diy-blanket/001-home-thumb.webp",
+    "title": "XC-DIY-2026-001 · DIY Blanket · White blank 001 (AI preview)",
+    "category": "diy-blanket",
+    "year": 2026,
+    "alt": "DIY blanket white blank 001, AI illustration by Xunchi Textiles",
+    "productId": "XC-DIY-2026-001",
+    "viewOrder": 0
+  },
+  {
+    "src": "/assets/img/diy-blanket/001-print.webp",
+    "thumb": "/assets/img/diy-blanket/001-print-thumb.webp",
+    "title": "XC-DIY-2026-001 · DIY Blanket · Print example 001 (AI preview)",
+    "category": "diy-blanket",
+    "year": 2026,
+    "alt": "DIY blanket print example 001, AI illustration by Xunchi Textiles",
+    "productId": "XC-DIY-2026-001",
+    "viewOrder": 1
+  },
+  {
+    "src": "/assets/img/diy-blanket/002-home.webp",
+    "thumb": "/assets/img/diy-blanket/002-home-thumb.webp",
+    "title": "XC-DIY-2026-001 · DIY Blanket · White blank 002 (AI preview)",
+    "category": "diy-blanket",
+    "year": 2026,
+    "alt": "DIY blanket white blank 002, AI illustration by Xunchi Textiles",
+    "productId": "XC-DIY-2026-001",
+    "viewOrder": 2
+  },
+  {
+    "src": "/assets/img/diy-blanket/002-print.webp",
+    "thumb": "/assets/img/diy-blanket/002-print-thumb.webp",
+    "title": "XC-DIY-2026-001 · DIY Blanket · Print example 002 (AI preview)",
+    "category": "diy-blanket",
+    "year": 2026,
+    "alt": "DIY blanket print example 002, AI illustration by Xunchi Textiles",
+    "productId": "XC-DIY-2026-001",
+    "viewOrder": 3
+  },
+  {
+    "src": "/assets/img/diy-blanket/003-home.webp",
+    "thumb": "/assets/img/diy-blanket/003-home-thumb.webp",
+    "title": "XC-DIY-2026-002 · DIY Blanket · White blank 003 (AI preview)",
+    "category": "diy-blanket",
+    "year": 2026,
+    "alt": "DIY blanket white blank 003, AI illustration by Xunchi Textiles",
+    "productId": "XC-DIY-2026-002",
+    "viewOrder": 0
+  },
+  {
+    "src": "/assets/img/diy-blanket/003-print.webp",
+    "thumb": "/assets/img/diy-blanket/003-print-thumb.webp",
+    "title": "XC-DIY-2026-002 · DIY Blanket · Print example 003 (AI preview)",
+    "category": "diy-blanket",
+    "year": 2026,
+    "alt": "DIY blanket print example 003, AI illustration by Xunchi Textiles",
+    "productId": "XC-DIY-2026-002",
+    "viewOrder": 1
+  },
+  {
+    "src": "/assets/img/diy-blanket/004-detail.webp",
+    "thumb": "/assets/img/diy-blanket/004-detail-thumb.webp",
+    "title": "XC-DIY-2026-002 · DIY Blanket · Texture detail 004 (AI preview)",
+    "category": "diy-blanket",
+    "year": 2026,
+    "alt": "DIY blanket texture detail 004, AI illustration by Xunchi Textiles",
+    "productId": "XC-DIY-2026-002",
+    "viewOrder": 2
+  },
+  {
+    "src": "/assets/img/diy-blanket/005-home.webp",
+    "thumb": "/assets/img/diy-blanket/005-home-thumb.webp",
+    "title": "XC-DIY-2026-003 · DIY Blanket · White blank 005 (AI preview)",
+    "category": "diy-blanket",
+    "year": 2026,
+    "alt": "DIY blanket white blank 005, AI illustration by Xunchi Textiles",
+    "productId": "XC-DIY-2026-003",
+    "viewOrder": 0
+  },
+  {
+    "src": "/assets/img/diy-blanket/005-print.webp",
+    "thumb": "/assets/img/diy-blanket/005-print-thumb.webp",
+    "title": "XC-DIY-2026-003 · DIY Blanket · Print example 005 (AI preview)",
+    "category": "diy-blanket",
+    "year": 2026,
+    "alt": "DIY blanket print example 005, AI illustration by Xunchi Textiles",
+    "productId": "XC-DIY-2026-003",
+    "viewOrder": 1
+  },
+  {
+    "src": "/assets/img/diy-blanket/006-home.webp",
+    "thumb": "/assets/img/diy-blanket/006-home-thumb.webp",
+    "title": "XC-DIY-2026-003 · DIY Blanket · White blank 006 (AI preview)",
+    "category": "diy-blanket",
+    "year": 2026,
+    "alt": "DIY blanket white blank 006, AI illustration by Xunchi Textiles",
+    "productId": "XC-DIY-2026-003",
+    "viewOrder": 2
+  },
+  {
+    "src": "/assets/img/diy-blanket/006-print.webp",
+    "thumb": "/assets/img/diy-blanket/006-print-thumb.webp",
+    "title": "XC-DIY-2026-003 · DIY Blanket · Print example 006 (AI preview)",
+    "category": "diy-blanket",
+    "year": 2026,
+    "alt": "DIY blanket print example 006, AI illustration by Xunchi Textiles",
+    "productId": "XC-DIY-2026-003",
+    "viewOrder": 3
+  },
+  {
+    "src": "/assets/img/diy-blanket/007-home.webp",
+    "thumb": "/assets/img/diy-blanket/007-home-thumb.webp",
+    "title": "XC-DIY-2026-003 · DIY Blanket · White blank 007 (AI preview)",
+    "category": "diy-blanket",
+    "year": 2026,
+    "alt": "DIY blanket white blank 007, AI illustration by Xunchi Textiles",
+    "productId": "XC-DIY-2026-003",
+    "viewOrder": 4
+  },
+  {
+    "src": "/assets/img/diy-blanket/007-print.webp",
+    "thumb": "/assets/img/diy-blanket/007-print-thumb.webp",
+    "title": "XC-DIY-2026-003 · DIY Blanket · Print example 007 (AI preview)",
+    "category": "diy-blanket",
+    "year": 2026,
+    "alt": "DIY blanket print example 007, AI illustration by Xunchi Textiles",
+    "productId": "XC-DIY-2026-003",
+    "viewOrder": 5
+  },
+  {
+    "src": "/assets/img/diy-blanket/008-home.webp",
+    "thumb": "/assets/img/diy-blanket/008-home-thumb.webp",
+    "title": "XC-DIY-2026-003 · DIY Blanket · White blank 008 (AI preview)",
+    "category": "diy-blanket",
+    "year": 2026,
+    "alt": "DIY blanket white blank 008, AI illustration by Xunchi Textiles",
+    "productId": "XC-DIY-2026-003",
+    "viewOrder": 6
+  },
+  {
+    "src": "/assets/img/diy-blanket/008-print.webp",
+    "thumb": "/assets/img/diy-blanket/008-print-thumb.webp",
+    "title": "XC-DIY-2026-003 · DIY Blanket · Print example 008 (AI preview)",
+    "category": "diy-blanket",
+    "year": 2026,
+    "alt": "DIY blanket print example 008, AI illustration by Xunchi Textiles",
+    "productId": "XC-DIY-2026-003",
+    "viewOrder": 7
+  },
+  {
+    "src": "/assets/img/diy-blanket/009-home.webp",
+    "thumb": "/assets/img/diy-blanket/009-home-thumb.webp",
+    "title": "XC-DIY-2026-003 · DIY Blanket · White blank 009 (AI preview)",
+    "category": "diy-blanket",
+    "year": 2026,
+    "alt": "DIY blanket white blank 009, AI illustration by Xunchi Textiles",
+    "productId": "XC-DIY-2026-003",
+    "viewOrder": 8
+  },
+  {
+    "src": "/assets/img/diy-blanket/009-print.webp",
+    "thumb": "/assets/img/diy-blanket/009-print-thumb.webp",
+    "title": "XC-DIY-2026-003 · DIY Blanket · Print example 009 (AI preview)",
+    "category": "diy-blanket",
+    "year": 2026,
+    "alt": "DIY blanket print example 009, AI illustration by Xunchi Textiles",
+    "productId": "XC-DIY-2026-003",
+    "viewOrder": 9
+  },
+  {
+    "src": "/assets/img/diy-blanket/010-home.webp",
+    "thumb": "/assets/img/diy-blanket/010-home-thumb.webp",
+    "title": "XC-DIY-2026-004 · DIY Blanket · White blank 010 (AI preview)",
+    "category": "diy-blanket",
+    "year": 2026,
+    "alt": "DIY blanket white blank 010, AI illustration by Xunchi Textiles",
+    "productId": "XC-DIY-2026-004",
+    "viewOrder": 0
+  },
+  {
+    "src": "/assets/img/diy-blanket/010-print.webp",
+    "thumb": "/assets/img/diy-blanket/010-print-thumb.webp",
+    "title": "XC-DIY-2026-004 · DIY Blanket · Print example 010 (AI preview)",
+    "category": "diy-blanket",
+    "year": 2026,
+    "alt": "DIY blanket print example 010, AI illustration by Xunchi Textiles",
+    "productId": "XC-DIY-2026-004",
+    "viewOrder": 1
+  },
+  {
+    "src": "/assets/img/diy-blanket/011-home.webp",
+    "thumb": "/assets/img/diy-blanket/011-home-thumb.webp",
+    "title": "XC-DIY-2026-004 · DIY Blanket · White blank 011 (AI preview)",
+    "category": "diy-blanket",
+    "year": 2026,
+    "alt": "DIY blanket white blank 011, AI illustration by Xunchi Textiles",
+    "productId": "XC-DIY-2026-004",
+    "viewOrder": 2
+  },
+  {
+    "src": "/assets/img/diy-blanket/011-print.webp",
+    "thumb": "/assets/img/diy-blanket/011-print-thumb.webp",
+    "title": "XC-DIY-2026-004 · DIY Blanket · Print example 011 (AI preview)",
+    "category": "diy-blanket",
+    "year": 2026,
+    "alt": "DIY blanket print example 011, AI illustration by Xunchi Textiles",
+    "productId": "XC-DIY-2026-004",
+    "viewOrder": 3
+  },
+  {
+    "src": "/assets/img/diy-blanket/012-home.webp",
+    "thumb": "/assets/img/diy-blanket/012-home-thumb.webp",
+    "title": "XC-DIY-2026-004 · DIY Blanket · White blank 012 (AI preview)",
+    "category": "diy-blanket",
+    "year": 2026,
+    "alt": "DIY blanket white blank 012, AI illustration by Xunchi Textiles",
+    "productId": "XC-DIY-2026-004",
+    "viewOrder": 4
+  },
+  {
+    "src": "/assets/img/diy-blanket/012-print.webp",
+    "thumb": "/assets/img/diy-blanket/012-print-thumb.webp",
+    "title": "XC-DIY-2026-004 · DIY Blanket · Print example 012 (AI preview)",
+    "category": "diy-blanket",
+    "year": 2026,
+    "alt": "DIY blanket print example 012, AI illustration by Xunchi Textiles",
+    "productId": "XC-DIY-2026-004",
+    "viewOrder": 5
+  },
+  {
+    "src": "/assets/img/diy-blanket/013-home.webp",
+    "thumb": "/assets/img/diy-blanket/013-home-thumb.webp",
+    "title": "XC-DIY-2026-004 · DIY Blanket · White blank 013 (AI preview)",
+    "category": "diy-blanket",
+    "year": 2026,
+    "alt": "DIY blanket white blank 013, AI illustration by Xunchi Textiles",
+    "productId": "XC-DIY-2026-004",
+    "viewOrder": 6
+  },
+  {
+    "src": "/assets/img/diy-blanket/013-print.webp",
+    "thumb": "/assets/img/diy-blanket/013-print-thumb.webp",
+    "title": "XC-DIY-2026-004 · DIY Blanket · Print example 013 (AI preview)",
+    "category": "diy-blanket",
+    "year": 2026,
+    "alt": "DIY blanket print example 013, AI illustration by Xunchi Textiles",
+    "productId": "XC-DIY-2026-004",
+    "viewOrder": 7
+  },
+  {
+    "src": "/assets/img/diy-blanket/014-home.webp",
+    "thumb": "/assets/img/diy-blanket/014-home-thumb.webp",
+    "title": "XC-DIY-2026-004 · DIY Blanket · White blank 014 (AI preview)",
+    "category": "diy-blanket",
+    "year": 2026,
+    "alt": "DIY blanket white blank 014, AI illustration by Xunchi Textiles",
+    "productId": "XC-DIY-2026-004",
+    "viewOrder": 8
+  },
+  {
+    "src": "/assets/img/diy-blanket/014-print.webp",
+    "thumb": "/assets/img/diy-blanket/014-print-thumb.webp",
+    "title": "XC-DIY-2026-004 · DIY Blanket · Print example 014 (AI preview)",
+    "category": "diy-blanket",
+    "year": 2026,
+    "alt": "DIY blanket print example 014, AI illustration by Xunchi Textiles",
+    "productId": "XC-DIY-2026-004",
+    "viewOrder": 9
+  },
+  {
+    "src": "/assets/img/diy-blanket/015-home.webp",
+    "thumb": "/assets/img/diy-blanket/015-home-thumb.webp",
+    "title": "XC-DIY-2026-005 · DIY Blanket · White blank 015 (AI preview)",
+    "category": "diy-blanket",
+    "year": 2026,
+    "alt": "DIY blanket white blank 015, AI illustration by Xunchi Textiles",
+    "productId": "XC-DIY-2026-005",
+    "viewOrder": 0
+  },
+  {
+    "src": "/assets/img/diy-blanket/015-print.webp",
+    "thumb": "/assets/img/diy-blanket/015-print-thumb.webp",
+    "title": "XC-DIY-2026-005 · DIY Blanket · Print example 015 (AI preview)",
+    "category": "diy-blanket",
+    "year": 2026,
+    "alt": "DIY blanket print example 015, AI illustration by Xunchi Textiles",
+    "productId": "XC-DIY-2026-005",
+    "viewOrder": 1
+  },
+  {
+    "src": "/assets/img/diy-blanket/016-home.webp",
+    "thumb": "/assets/img/diy-blanket/016-home-thumb.webp",
+    "title": "XC-DIY-2026-005 · DIY Blanket · White blank 016 (AI preview)",
+    "category": "diy-blanket",
+    "year": 2026,
+    "alt": "DIY blanket white blank 016, AI illustration by Xunchi Textiles",
+    "productId": "XC-DIY-2026-005",
+    "viewOrder": 2
+  },
+  {
+    "src": "/assets/img/diy-blanket/016-print.webp",
+    "thumb": "/assets/img/diy-blanket/016-print-thumb.webp",
+    "title": "XC-DIY-2026-005 · DIY Blanket · Print example 016 (AI preview)",
+    "category": "diy-blanket",
+    "year": 2026,
+    "alt": "DIY blanket print example 016, AI illustration by Xunchi Textiles",
+    "productId": "XC-DIY-2026-005",
+    "viewOrder": 3
+  },
+  {
+    "src": "/assets/img/diy-blanket/017-detail.webp",
+    "thumb": "/assets/img/diy-blanket/017-detail-thumb.webp",
+    "title": "XC-DIY-2026-005 · DIY Blanket · Texture detail 017 (AI preview)",
+    "category": "diy-blanket",
+    "year": 2026,
+    "alt": "DIY blanket texture detail 017, AI illustration by Xunchi Textiles",
+    "productId": "XC-DIY-2026-005",
+    "viewOrder": 4
+  },
+  {
+    "src": "/assets/img/diy-blanket/018-detail.webp",
+    "thumb": "/assets/img/diy-blanket/018-detail-thumb.webp",
+    "title": "XC-DIY-2026-005 · DIY Blanket · Texture detail 018 (AI preview)",
+    "category": "diy-blanket",
+    "year": 2026,
+    "alt": "DIY blanket texture detail 018, AI illustration by Xunchi Textiles",
+    "productId": "XC-DIY-2026-005",
+    "viewOrder": 5
+  },
+  {
+    "src": "/assets/img/diy-blanket/019-detail.webp",
+    "thumb": "/assets/img/diy-blanket/019-detail-thumb.webp",
+    "title": "XC-DIY-2026-005 · DIY Blanket · Texture detail 019 (AI preview)",
+    "category": "diy-blanket",
+    "year": 2026,
+    "alt": "DIY blanket texture detail 019, AI illustration by Xunchi Textiles",
+    "productId": "XC-DIY-2026-005",
+    "viewOrder": 6
+  },
+  {
+    "src": "/assets/img/diy-blanket/020-home.webp",
+    "thumb": "/assets/img/diy-blanket/020-home-thumb.webp",
+    "title": "XC-DIY-2026-006 · DIY Blanket · White blank 020 (AI preview)",
+    "category": "diy-blanket",
+    "year": 2026,
+    "alt": "DIY blanket white blank 020, AI illustration by Xunchi Textiles",
+    "productId": "XC-DIY-2026-006",
+    "viewOrder": 0
+  },
+  {
+    "src": "/assets/img/diy-blanket/020-print.webp",
+    "thumb": "/assets/img/diy-blanket/020-print-thumb.webp",
+    "title": "XC-DIY-2026-006 · DIY Blanket · Print example 020 (AI preview)",
+    "category": "diy-blanket",
+    "year": 2026,
+    "alt": "DIY blanket print example 020, AI illustration by Xunchi Textiles",
+    "productId": "XC-DIY-2026-006",
+    "viewOrder": 1
+  },
+  {
+    "src": "/assets/img/diy-blanket/021-home.webp",
+    "thumb": "/assets/img/diy-blanket/021-home-thumb.webp",
+    "title": "XC-DIY-2026-006 · DIY Blanket · White blank 021 (AI preview)",
+    "category": "diy-blanket",
+    "year": 2026,
+    "alt": "DIY blanket white blank 021, AI illustration by Xunchi Textiles",
+    "productId": "XC-DIY-2026-006",
+    "viewOrder": 2
+  },
+  {
+    "src": "/assets/img/diy-blanket/021-print.webp",
+    "thumb": "/assets/img/diy-blanket/021-print-thumb.webp",
+    "title": "XC-DIY-2026-006 · DIY Blanket · Print example 021 (AI preview)",
+    "category": "diy-blanket",
+    "year": 2026,
+    "alt": "DIY blanket print example 021, AI illustration by Xunchi Textiles",
+    "productId": "XC-DIY-2026-006",
+    "viewOrder": 3
+  },
+  {
+    "src": "/assets/img/diy-blanket/022-home.webp",
+    "thumb": "/assets/img/diy-blanket/022-home-thumb.webp",
+    "title": "XC-DIY-2026-006 · DIY Blanket · White blank 022 (AI preview)",
+    "category": "diy-blanket",
+    "year": 2026,
+    "alt": "DIY blanket white blank 022, AI illustration by Xunchi Textiles",
+    "productId": "XC-DIY-2026-006",
+    "viewOrder": 4
+  },
+  {
+    "src": "/assets/img/diy-blanket/022-print.webp",
+    "thumb": "/assets/img/diy-blanket/022-print-thumb.webp",
+    "title": "XC-DIY-2026-006 · DIY Blanket · Print example 022 (AI preview)",
+    "category": "diy-blanket",
+    "year": 2026,
+    "alt": "DIY blanket print example 022, AI illustration by Xunchi Textiles",
+    "productId": "XC-DIY-2026-006",
+    "viewOrder": 5
+  },
+  {
+    "src": "/assets/img/diy-blanket/023-home.webp",
+    "thumb": "/assets/img/diy-blanket/023-home-thumb.webp",
+    "title": "XC-DIY-2026-006 · DIY Blanket · White blank 023 (AI preview)",
+    "category": "diy-blanket",
+    "year": 2026,
+    "alt": "DIY blanket white blank 023, AI illustration by Xunchi Textiles",
+    "productId": "XC-DIY-2026-006",
+    "viewOrder": 6
+  },
+  {
+    "src": "/assets/img/diy-blanket/023-print.webp",
+    "thumb": "/assets/img/diy-blanket/023-print-thumb.webp",
+    "title": "XC-DIY-2026-006 · DIY Blanket · Print example 023 (AI preview)",
+    "category": "diy-blanket",
+    "year": 2026,
+    "alt": "DIY blanket print example 023, AI illustration by Xunchi Textiles",
+    "productId": "XC-DIY-2026-006",
+    "viewOrder": 7
+  },
+  {
+    "src": "/assets/img/diy-blanket/024-home.webp",
+    "thumb": "/assets/img/diy-blanket/024-home-thumb.webp",
+    "title": "XC-DIY-2026-007 · DIY Blanket · White blank 024 (AI preview)",
+    "category": "diy-blanket",
+    "year": 2026,
+    "alt": "DIY blanket white blank 024, AI illustration by Xunchi Textiles",
+    "productId": "XC-DIY-2026-007",
+    "viewOrder": 0
+  },
+  {
+    "src": "/assets/img/diy-blanket/024-print.webp",
+    "thumb": "/assets/img/diy-blanket/024-print-thumb.webp",
+    "title": "XC-DIY-2026-007 · DIY Blanket · Print example 024 (AI preview)",
+    "category": "diy-blanket",
+    "year": 2026,
+    "alt": "DIY blanket print example 024, AI illustration by Xunchi Textiles",
+    "productId": "XC-DIY-2026-007",
+    "viewOrder": 1
+  },
+  {
+    "src": "/assets/img/diy-blanket/025-home.webp",
+    "thumb": "/assets/img/diy-blanket/025-home-thumb.webp",
+    "title": "XC-DIY-2026-007 · DIY Blanket · White blank 025 (AI preview)",
+    "category": "diy-blanket",
+    "year": 2026,
+    "alt": "DIY blanket white blank 025, AI illustration by Xunchi Textiles",
+    "productId": "XC-DIY-2026-007",
+    "viewOrder": 2
+  },
+  {
+    "src": "/assets/img/diy-blanket/025-print.webp",
+    "thumb": "/assets/img/diy-blanket/025-print-thumb.webp",
+    "title": "XC-DIY-2026-007 · DIY Blanket · Print example 025 (AI preview)",
+    "category": "diy-blanket",
+    "year": 2026,
+    "alt": "DIY blanket print example 025, AI illustration by Xunchi Textiles",
+    "productId": "XC-DIY-2026-007",
+    "viewOrder": 3
+  },
+  {
+    "src": "/assets/img/diy-blanket/026-home.webp",
+    "thumb": "/assets/img/diy-blanket/026-home-thumb.webp",
+    "title": "XC-DIY-2026-007 · DIY Blanket · White blank 026 (AI preview)",
+    "category": "diy-blanket",
+    "year": 2026,
+    "alt": "DIY blanket white blank 026, AI illustration by Xunchi Textiles",
+    "productId": "XC-DIY-2026-007",
+    "viewOrder": 4
+  },
+  {
+    "src": "/assets/img/diy-blanket/026-print.webp",
+    "thumb": "/assets/img/diy-blanket/026-print-thumb.webp",
+    "title": "XC-DIY-2026-007 · DIY Blanket · Print example 026 (AI preview)",
+    "category": "diy-blanket",
+    "year": 2026,
+    "alt": "DIY blanket print example 026, AI illustration by Xunchi Textiles",
+    "productId": "XC-DIY-2026-007",
+    "viewOrder": 5
+  },
+  {
+    "src": "/assets/img/diy-blanket/027-detail.webp",
+    "thumb": "/assets/img/diy-blanket/027-detail-thumb.webp",
+    "title": "XC-DIY-2026-007 · DIY Blanket · Texture detail 027 (AI preview)",
+    "category": "diy-blanket",
+    "year": 2026,
+    "alt": "DIY blanket texture detail 027, AI illustration by Xunchi Textiles",
+    "productId": "XC-DIY-2026-007",
+    "viewOrder": 6
+  },
+  {
+    "src": "/assets/img/diy-blanket/028-detail.webp",
+    "thumb": "/assets/img/diy-blanket/028-detail-thumb.webp",
+    "title": "XC-DIY-2026-007 · DIY Blanket · Texture detail 028 (AI preview)",
+    "category": "diy-blanket",
+    "year": 2026,
+    "alt": "DIY blanket texture detail 028, AI illustration by Xunchi Textiles",
+    "productId": "XC-DIY-2026-007",
+    "viewOrder": 7
+  },
+  {
+    "src": "/assets/img/diy-blanket/029-detail.webp",
+    "thumb": "/assets/img/diy-blanket/029-detail-thumb.webp",
+    "title": "XC-DIY-2026-007 · DIY Blanket · Texture detail 029 (AI preview)",
+    "category": "diy-blanket",
+    "year": 2026,
+    "alt": "DIY blanket texture detail 029, AI illustration by Xunchi Textiles",
+    "productId": "XC-DIY-2026-007",
+    "viewOrder": 8
+  },
+  {
+    "src": "/assets/img/diy-blanket/030-home.webp",
+    "thumb": "/assets/img/diy-blanket/030-home-thumb.webp",
+    "title": "XC-DIY-2026-008 · DIY Blanket · White blank 030 (AI preview)",
+    "category": "diy-blanket",
+    "year": 2026,
+    "alt": "DIY blanket white blank 030, AI illustration by Xunchi Textiles",
+    "productId": "XC-DIY-2026-008",
+    "viewOrder": 0
+  },
+  {
+    "src": "/assets/img/diy-blanket/030-print.webp",
+    "thumb": "/assets/img/diy-blanket/030-print-thumb.webp",
+    "title": "XC-DIY-2026-008 · DIY Blanket · Print example 030 (AI preview)",
+    "category": "diy-blanket",
+    "year": 2026,
+    "alt": "DIY blanket print example 030, AI illustration by Xunchi Textiles",
+    "productId": "XC-DIY-2026-008",
+    "viewOrder": 1
+  },
+  {
+    "src": "/assets/img/diy-blanket/031-home.webp",
+    "thumb": "/assets/img/diy-blanket/031-home-thumb.webp",
+    "title": "XC-DIY-2026-008 · DIY Blanket · White blank 031 (AI preview)",
+    "category": "diy-blanket",
+    "year": 2026,
+    "alt": "DIY blanket white blank 031, AI illustration by Xunchi Textiles",
+    "productId": "XC-DIY-2026-008",
+    "viewOrder": 2
+  },
+  {
+    "src": "/assets/img/diy-blanket/031-print.webp",
+    "thumb": "/assets/img/diy-blanket/031-print-thumb.webp",
+    "title": "XC-DIY-2026-008 · DIY Blanket · Print example 031 (AI preview)",
+    "category": "diy-blanket",
+    "year": 2026,
+    "alt": "DIY blanket print example 031, AI illustration by Xunchi Textiles",
+    "productId": "XC-DIY-2026-008",
+    "viewOrder": 3
+  },
+  {
+    "src": "/assets/img/diy-blanket/032-detail.webp",
+    "thumb": "/assets/img/diy-blanket/032-detail-thumb.webp",
+    "title": "XC-DIY-2026-008 · DIY Blanket · Texture detail 032 (AI preview)",
+    "category": "diy-blanket",
+    "year": 2026,
+    "alt": "DIY blanket texture detail 032, AI illustration by Xunchi Textiles",
+    "productId": "XC-DIY-2026-008",
+    "viewOrder": 4
+  },
+  {
+    "src": "/assets/img/diy-blanket/033-detail.webp",
+    "thumb": "/assets/img/diy-blanket/033-detail-thumb.webp",
+    "title": "XC-DIY-2026-008 · DIY Blanket · Texture detail 033 (AI preview)",
+    "category": "diy-blanket",
+    "year": 2026,
+    "alt": "DIY blanket texture detail 033, AI illustration by Xunchi Textiles",
+    "productId": "XC-DIY-2026-008",
+    "viewOrder": 5
+  },
+  {
+    "src": "/assets/img/diy-blanket/034-detail.webp",
+    "thumb": "/assets/img/diy-blanket/034-detail-thumb.webp",
+    "title": "XC-DIY-2026-008 · DIY Blanket · Texture detail 034 (AI preview)",
+    "category": "diy-blanket",
+    "year": 2026,
+    "alt": "DIY blanket texture detail 034, AI illustration by Xunchi Textiles",
+    "productId": "XC-DIY-2026-008",
+    "viewOrder": 6
+  },
+  {
+    "src": "/assets/img/diy-blanket/035-home.webp",
+    "thumb": "/assets/img/diy-blanket/035-home-thumb.webp",
+    "title": "XC-DIY-2026-009 · DIY Blanket · White blank 035 (AI preview)",
+    "category": "diy-blanket",
+    "year": 2026,
+    "alt": "DIY blanket white blank 035, AI illustration by Xunchi Textiles",
+    "productId": "XC-DIY-2026-009",
+    "viewOrder": 0
+  },
+  {
+    "src": "/assets/img/diy-blanket/035-print.webp",
+    "thumb": "/assets/img/diy-blanket/035-print-thumb.webp",
+    "title": "XC-DIY-2026-009 · DIY Blanket · Print example 035 (AI preview)",
+    "category": "diy-blanket",
+    "year": 2026,
+    "alt": "DIY blanket print example 035, AI illustration by Xunchi Textiles",
+    "productId": "XC-DIY-2026-009",
+    "viewOrder": 1
+  },
+  {
+    "src": "/assets/img/diy-blanket/036-home.webp",
+    "thumb": "/assets/img/diy-blanket/036-home-thumb.webp",
+    "title": "XC-DIY-2026-009 · DIY Blanket · White blank 036 (AI preview)",
+    "category": "diy-blanket",
+    "year": 2026,
+    "alt": "DIY blanket white blank 036, AI illustration by Xunchi Textiles",
+    "productId": "XC-DIY-2026-009",
+    "viewOrder": 2
+  },
+  {
+    "src": "/assets/img/diy-blanket/036-print.webp",
+    "thumb": "/assets/img/diy-blanket/036-print-thumb.webp",
+    "title": "XC-DIY-2026-009 · DIY Blanket · Print example 036 (AI preview)",
+    "category": "diy-blanket",
+    "year": 2026,
+    "alt": "DIY blanket print example 036, AI illustration by Xunchi Textiles",
+    "productId": "XC-DIY-2026-009",
+    "viewOrder": 3
+  },
+  {
+    "src": "/assets/img/diy-blanket/037-home.webp",
+    "thumb": "/assets/img/diy-blanket/037-home-thumb.webp",
+    "title": "XC-DIY-2026-009 · DIY Blanket · White blank 037 (AI preview)",
+    "category": "diy-blanket",
+    "year": 2026,
+    "alt": "DIY blanket white blank 037, AI illustration by Xunchi Textiles",
+    "productId": "XC-DIY-2026-009",
+    "viewOrder": 4
+  },
+  {
+    "src": "/assets/img/diy-blanket/037-print.webp",
+    "thumb": "/assets/img/diy-blanket/037-print-thumb.webp",
+    "title": "XC-DIY-2026-009 · DIY Blanket · Print example 037 (AI preview)",
+    "category": "diy-blanket",
+    "year": 2026,
+    "alt": "DIY blanket print example 037, AI illustration by Xunchi Textiles",
+    "productId": "XC-DIY-2026-009",
+    "viewOrder": 5
+  },
+  {
+    "src": "/assets/img/diy-blanket/038-home.webp",
+    "thumb": "/assets/img/diy-blanket/038-home-thumb.webp",
+    "title": "XC-DIY-2026-010 · DIY Blanket · White blank 038 (AI preview)",
+    "category": "diy-blanket",
+    "year": 2026,
+    "alt": "DIY blanket white blank 038, AI illustration by Xunchi Textiles",
+    "productId": "XC-DIY-2026-010",
+    "viewOrder": 0
+  },
+  {
+    "src": "/assets/img/diy-blanket/038-print.webp",
+    "thumb": "/assets/img/diy-blanket/038-print-thumb.webp",
+    "title": "XC-DIY-2026-010 · DIY Blanket · Print example 038 (AI preview)",
+    "category": "diy-blanket",
+    "year": 2026,
+    "alt": "DIY blanket print example 038, AI illustration by Xunchi Textiles",
+    "productId": "XC-DIY-2026-010",
+    "viewOrder": 1
+  },
+  {
+    "src": "/assets/img/diy-blanket/039-home.webp",
+    "thumb": "/assets/img/diy-blanket/039-home-thumb.webp",
+    "title": "XC-DIY-2026-010 · DIY Blanket · White blank 039 (AI preview)",
+    "category": "diy-blanket",
+    "year": 2026,
+    "alt": "DIY blanket white blank 039, AI illustration by Xunchi Textiles",
+    "productId": "XC-DIY-2026-010",
+    "viewOrder": 2
+  },
+  {
+    "src": "/assets/img/diy-blanket/039-print.webp",
+    "thumb": "/assets/img/diy-blanket/039-print-thumb.webp",
+    "title": "XC-DIY-2026-010 · DIY Blanket · Print example 039 (AI preview)",
+    "category": "diy-blanket",
+    "year": 2026,
+    "alt": "DIY blanket print example 039, AI illustration by Xunchi Textiles",
+    "productId": "XC-DIY-2026-010",
+    "viewOrder": 3
+  },
+  {
+    "src": "/assets/img/diy-blanket/040-home.webp",
+    "thumb": "/assets/img/diy-blanket/040-home-thumb.webp",
+    "title": "XC-DIY-2026-010 · DIY Blanket · White blank 040 (AI preview)",
+    "category": "diy-blanket",
+    "year": 2026,
+    "alt": "DIY blanket white blank 040, AI illustration by Xunchi Textiles",
+    "productId": "XC-DIY-2026-010",
+    "viewOrder": 4
+  },
+  {
+    "src": "/assets/img/diy-blanket/040-print.webp",
+    "thumb": "/assets/img/diy-blanket/040-print-thumb.webp",
+    "title": "XC-DIY-2026-010 · DIY Blanket · Print example 040 (AI preview)",
+    "category": "diy-blanket",
+    "year": 2026,
+    "alt": "DIY blanket print example 040, AI illustration by Xunchi Textiles",
+    "productId": "XC-DIY-2026-010",
+    "viewOrder": 5
+  },
+  {
+    "src": "/assets/img/diy-blanket/041-detail.webp",
+    "thumb": "/assets/img/diy-blanket/041-detail-thumb.webp",
+    "title": "XC-DIY-2026-010 · DIY Blanket · Texture detail 041 (AI preview)",
+    "category": "diy-blanket",
+    "year": 2026,
+    "alt": "DIY blanket texture detail 041, AI illustration by Xunchi Textiles",
+    "productId": "XC-DIY-2026-010",
+    "viewOrder": 6
+  },
+  {
+    "src": "/assets/img/diy-blanket/042-home.webp",
+    "thumb": "/assets/img/diy-blanket/042-home-thumb.webp",
+    "title": "XC-DIY-2026-011 · DIY Blanket · White blank 042 (AI preview)",
+    "category": "diy-blanket",
+    "year": 2026,
+    "alt": "DIY blanket white blank 042, AI illustration by Xunchi Textiles",
+    "productId": "XC-DIY-2026-011",
+    "viewOrder": 0
+  },
+  {
+    "src": "/assets/img/diy-blanket/042-print.webp",
+    "thumb": "/assets/img/diy-blanket/042-print-thumb.webp",
+    "title": "XC-DIY-2026-011 · DIY Blanket · Print example 042 (AI preview)",
+    "category": "diy-blanket",
+    "year": 2026,
+    "alt": "DIY blanket print example 042, AI illustration by Xunchi Textiles",
+    "productId": "XC-DIY-2026-011",
+    "viewOrder": 1
+  },
+  {
+    "src": "/assets/img/diy-blanket/043-home.webp",
+    "thumb": "/assets/img/diy-blanket/043-home-thumb.webp",
+    "title": "XC-DIY-2026-011 · DIY Blanket · White blank 043 (AI preview)",
+    "category": "diy-blanket",
+    "year": 2026,
+    "alt": "DIY blanket white blank 043, AI illustration by Xunchi Textiles",
+    "productId": "XC-DIY-2026-011",
+    "viewOrder": 2
+  },
+  {
+    "src": "/assets/img/diy-blanket/043-print.webp",
+    "thumb": "/assets/img/diy-blanket/043-print-thumb.webp",
+    "title": "XC-DIY-2026-011 · DIY Blanket · Print example 043 (AI preview)",
+    "category": "diy-blanket",
+    "year": 2026,
+    "alt": "DIY blanket print example 043, AI illustration by Xunchi Textiles",
+    "productId": "XC-DIY-2026-011",
+    "viewOrder": 3
+  },
+  {
+    "src": "/assets/img/diy-blanket/044-detail.webp",
+    "thumb": "/assets/img/diy-blanket/044-detail-thumb.webp",
+    "title": "XC-DIY-2026-011 · DIY Blanket · Texture detail 044 (AI preview)",
+    "category": "diy-blanket",
+    "year": 2026,
+    "alt": "DIY blanket texture detail 044, AI illustration by Xunchi Textiles",
+    "productId": "XC-DIY-2026-011",
+    "viewOrder": 4
+  },
+  {
+    "src": "/assets/img/diy-blanket/045-home.webp",
+    "thumb": "/assets/img/diy-blanket/045-home-thumb.webp",
+    "title": "XC-DIY-2026-012 · DIY Blanket · White blank 045 (AI preview)",
+    "category": "diy-blanket",
+    "year": 2026,
+    "alt": "DIY blanket white blank 045, AI illustration by Xunchi Textiles",
+    "productId": "XC-DIY-2026-012",
+    "viewOrder": 0
+  },
+  {
+    "src": "/assets/img/diy-blanket/045-print.webp",
+    "thumb": "/assets/img/diy-blanket/045-print-thumb.webp",
+    "title": "XC-DIY-2026-012 · DIY Blanket · Print example 045 (AI preview)",
+    "category": "diy-blanket",
+    "year": 2026,
+    "alt": "DIY blanket print example 045, AI illustration by Xunchi Textiles",
+    "productId": "XC-DIY-2026-012",
+    "viewOrder": 1
+  },
+  {
+    "src": "/assets/img/diy-blanket/046-home.webp",
+    "thumb": "/assets/img/diy-blanket/046-home-thumb.webp",
+    "title": "XC-DIY-2026-012 · DIY Blanket · White blank 046 (AI preview)",
+    "category": "diy-blanket",
+    "year": 2026,
+    "alt": "DIY blanket white blank 046, AI illustration by Xunchi Textiles",
+    "productId": "XC-DIY-2026-012",
+    "viewOrder": 2
+  },
+  {
+    "src": "/assets/img/diy-blanket/046-print.webp",
+    "thumb": "/assets/img/diy-blanket/046-print-thumb.webp",
+    "title": "XC-DIY-2026-012 · DIY Blanket · Print example 046 (AI preview)",
+    "category": "diy-blanket",
+    "year": 2026,
+    "alt": "DIY blanket print example 046, AI illustration by Xunchi Textiles",
+    "productId": "XC-DIY-2026-012",
+    "viewOrder": 3
+  },
+  {
+    "src": "/assets/img/diy-blanket/047-detail.webp",
+    "thumb": "/assets/img/diy-blanket/047-detail-thumb.webp",
+    "title": "XC-DIY-2026-012 · DIY Blanket · Texture detail 047 (AI preview)",
+    "category": "diy-blanket",
+    "year": 2026,
+    "alt": "DIY blanket texture detail 047, AI illustration by Xunchi Textiles",
+    "productId": "XC-DIY-2026-012",
+    "viewOrder": 4
   }
 ];

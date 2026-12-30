@@ -11,12 +11,12 @@ for (const width of [390, 1280]) {
     const page = await browser.newPage({ viewport: { width, height: 844 } });
     page.setDefaultTimeout(10000);
     await page.goto(catalog, { waitUntil: 'domcontentloaded' });
-    assert.match(await page.locator('#catalog-results').innerText(), /of 58 products/);
+    assert.match(await page.locator('#catalog-results').innerText(), /of 70 products/);
     const cards = page.locator('#grid button.tile');
     const more = page.locator('#catalog-more');
     await more.click();
     await more.click();
-    assert.equal(await cards.count(), 58);
+    assert.equal(await cards.count(), 70);
     assert.ok(await more.isHidden());
     const style = cards.filter({ hasText: 'XC-RIBBED-2026-005' });
     assert.equal(await style.count(), 1);
@@ -33,6 +33,6 @@ for (const width of [390, 1280]) {
     assert.equal(await selected(), first);
     await page.keyboard.press('Escape');
     assert.equal(await page.locator('#lightbox').getAttribute('aria-hidden'), 'true');
-    assert.equal(await cards.count(), 58);
+    assert.equal(await cards.count(), 70);
   });
 }
